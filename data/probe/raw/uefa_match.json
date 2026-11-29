@@ -139,6 +139,35 @@
    "type": "CUP"
   },
   "competitionPhase": "QUALIFYING",
+  "condition": {
+   "pitchCondition": "EXCELLENT",
+   "temperature": 1,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "excellent",
+     "FR": "impeccable",
+     "DE": "exzellent",
+     "ES": "excelente",
+     "PT": "excelente",
+     "IT": "eccellente",
+     "RU": "превосходное",
+     "ZH": "非常好",
+     "AR": "ممتاز"
+    },
+    "weatherConditionName": {
+     "EN": "Partly cloudy",
+     "FR": "partiellement couvert",
+     "DE": "teilweise bewölkt",
+     "ES": "Parcialmente nublado",
+     "PT": "Parcialmente nublado",
+     "IT": "Parzialmente nuvoloso",
+     "RU": "Частичная облачность",
+     "ZH": "部分多云",
+     "AR": "غائم جزئيا"
+    }
+   },
+   "weatherCondition": "PARTLY_CLOUDY"
+  },
   "group": {
    "competitionId": "25",
    "id": "2014234",
@@ -300,7 +329,7 @@
    "dateTime": "2026-11-29T10:00:00Z",
    "utcOffsetInHours": 1
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
   "matchday": {
    "competitionId": "25",
    "dateFrom": "2026-10-09T06:00:00+0000",
@@ -338,6 +367,121 @@
     }
    },
    "type": "MATCHDAY"
+  },
+  "minute": {
+   "normal": 16
+  },
+  "phase": "FIRST_HALF",
+  "playerEvents": {
+   "scorers": [
+    {
+     "goalType": "SCORED",
+     "id": "cebd6fd0-bde9-4d61-81b8-8d1eccdd7fd2",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-04-28",
+      "clubId": "2613217",
+      "clubShirtName": "Popeski",
+      "countryCode": "MKD",
+      "detailedFieldPosition": "UNKNOWN",
+      "fieldPosition": "FORWARD",
+      "gender": "FEMALE",
+      "id": "250191389",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/25/2027/324x324/250191389.jpg",
+      "internationalName": "Kalina Popeski",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "11",
+      "nationalShirtName": "Popeski",
+      "nationalTeamId": "559205",
+      "translations": {
+       "countryName": {
+        "EN": "North Macedonia",
+        "FR": "Macédoine du Nord",
+        "DE": "Nordmazedonien",
+        "ES": "Macedonia del Norte",
+        "PT": "Macedónia do Norte",
+        "IT": "Macedonia del Nord",
+        "RU": "Северная Македония",
+        "ZH": "前南斯拉夫马其顿共和国",
+        "AR": "مقدونيا الشمالية"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Kalina",
+        "FR": "Kalina",
+        "DE": "Kalina",
+        "ES": "Kalina",
+        "PT": "Kalina",
+        "IT": "Kalina",
+        "RU": "Калина",
+        "ZH": "Kalina",
+        "AR": "Kalina"
+       },
+       "lastName": {
+        "EN": "Popeski",
+        "FR": "Popeski",
+        "DE": "Popeski",
+        "ES": "Popeski",
+        "PT": "Popeski",
+        "IT": "Popeski",
+        "RU": "Попески",
+        "ZH": "Popeski",
+        "AR": "Popeski"
+       },
+       "name": {
+        "EN": "Kalina Popeski",
+        "FR": "Kalina Popeski",
+        "DE": "Kalina Popeski",
+        "ES": "Kalina Popeski",
+        "PT": "Kalina Popeski",
+        "IT": "Kalina Popeski",
+        "RU": "Калина Попески",
+        "ZH": "Kalina Popeski",
+        "AR": "Kalina Popeski"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Popeski",
+        "FR": "Popeski",
+        "DE": "Popeski",
+        "ES": "Popeski",
+        "PT": "Popeski",
+        "IT": "Popeski",
+        "RU": "Попески",
+        "ZH": "Popeski",
+        "AR": "Popeski"
+       }
+      }
+     },
+     "teamId": "659205",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 11,
+      "second": 25
+     }
+    }
+   ]
   },
   "referees": [
    {
@@ -423,87 +567,6 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/4949.jpg"
-    },
-    "person": {
-     "countryCode": "BUL",
-     "gender": "FEMALE",
-     "id": "4949",
-     "translations": {
-      "countryName": {
-       "EN": "Bulgaria",
-       "FR": "Bulgarie",
-       "DE": "Bulgarien",
-       "ES": "Bulgaria",
-       "PT": "Bulgária",
-       "IT": "Bulgaria",
-       "RU": "Болгария",
-       "ZH": "保加利亚",
-       "AR": "بلغاريا"
-      },
-      "firstName": {
-       "EN": "Galina",
-       "FR": "Galina",
-       "DE": "Galina",
-       "ES": "Galina",
-       "PT": "Galina",
-       "IT": "Galina",
-       "RU": "Galina",
-       "ZH": "Galina",
-       "AR": "Galina"
-      },
-      "lastName": {
-       "EN": "Doneva",
-       "FR": "Doneva",
-       "DE": "Doneva",
-       "ES": "Doneva",
-       "PT": "Doneva",
-       "IT": "Doneva",
-       "RU": "Doneva",
-       "ZH": "Doneva",
-       "AR": "Doneva"
-      },
-      "name": {
-       "EN": "Galina Doneva",
-       "FR": "Galina Doneva",
-       "DE": "Galina Doneva",
-       "ES": "Galina Doneva",
-       "PT": "Galina Doneva",
-       "IT": "Galina Doneva",
-       "RU": "Галина Донева",
-       "ZH": "Galina Doneva",
-       "AR": "Galina Doneva"
-      },
-      "shortName": {
-       "EN": "Doneva",
-       "FR": "Doneva",
-       "DE": "Doneva",
-       "ES": "Doneva",
-       "PT": "Doneva",
-       "IT": "Doneva",
-       "RU": "Донева",
-       "ZH": "Doneva",
-       "AR": "Doneva"
-      }
-     }
-    },
-    "role": "REFEREE_OBSERVER",
-    "translations": {
-     "roleName": {
-      "EN": "Referee Observer",
-      "FR": "Observateur ou observatrice d'arbitre",
-      "DE": "Schiedsrichterbeobachterin",
-      "ES": "Observadora arbitral",
-      "PT": "Observadora de Arbitragem",
-      "IT": "Osservatrice arbitrale",
-      "RU": "Судейский наблюдатель",
-      "ZH": "Referee observer",
-      "AR": "مراقب الحكم"
-     }
-    }
-   },
-   {
-    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250193367.jpg"
     },
     "person": {
@@ -580,6 +643,168 @@
       "RU": "Ассистенты рефери",
       "ZH": "Assistant referees",
       "AR": "الحكام المساعدون"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250177870.jpg"
+    },
+    "person": {
+     "countryCode": "FRA",
+     "gender": "FEMALE",
+     "id": "250177870",
+     "translations": {
+      "countryName": {
+       "EN": "France",
+       "FR": "France",
+       "DE": "Frankreich",
+       "ES": "Francia",
+       "PT": "França",
+       "IT": "Francia",
+       "RU": "Франция",
+       "ZH": "法国",
+       "AR": "فرنسا"
+      },
+      "firstName": {
+       "EN": "Audrey",
+       "FR": "Audrey",
+       "DE": "Audrey",
+       "ES": "Audrey",
+       "PT": "Audrey",
+       "IT": "Audrey",
+       "RU": "Одри",
+       "ZH": "Audrey",
+       "AR": "Audrey"
+      },
+      "lastName": {
+       "EN": "Gerbel",
+       "FR": "Gerbel",
+       "DE": "Gerbel",
+       "ES": "Gerbel",
+       "PT": "Gerbel",
+       "IT": "Gerbel",
+       "RU": "Гербель",
+       "ZH": "Gerbel",
+       "AR": "Gerbel"
+      },
+      "name": {
+       "EN": "Audrey Gerbel",
+       "FR": "Audrey Gerbel",
+       "DE": "Audrey Gerbel",
+       "ES": "Audrey Gerbel",
+       "PT": "Audrey Gerbel",
+       "IT": "Audrey Gerbel",
+       "RU": "Одри Гербель",
+       "ZH": "Audrey Gerbel",
+       "AR": "Audrey Gerbel"
+      },
+      "shortName": {
+       "EN": "Gerbel",
+       "FR": "Gerbel",
+       "DE": "Gerbel",
+       "ES": "Gerbel",
+       "PT": "Gerbel",
+       "IT": "Gerbel",
+       "RU": "Гербель",
+       "ZH": "Gerbel",
+       "AR": "Gerbel"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/4949.jpg"
+    },
+    "person": {
+     "countryCode": "BUL",
+     "gender": "FEMALE",
+     "id": "4949",
+     "translations": {
+      "countryName": {
+       "EN": "Bulgaria",
+       "FR": "Bulgarie",
+       "DE": "Bulgarien",
+       "ES": "Bulgaria",
+       "PT": "Bulgária",
+       "IT": "Bulgaria",
+       "RU": "Болгария",
+       "ZH": "保加利亚",
+       "AR": "بلغاريا"
+      },
+      "firstName": {
+       "EN": "Galina",
+       "FR": "Galina",
+       "DE": "Galina",
+       "ES": "Galina",
+       "PT": "Galina",
+       "IT": "Galina",
+       "RU": "Galina",
+       "ZH": "Galina",
+       "AR": "Galina"
+      },
+      "lastName": {
+       "EN": "Doneva",
+       "FR": "Doneva",
+       "DE": "Doneva",
+       "ES": "Doneva",
+       "PT": "Doneva",
+       "IT": "Doneva",
+       "RU": "Doneva",
+       "ZH": "Doneva",
+       "AR": "Doneva"
+      },
+      "name": {
+       "EN": "Galina Doneva",
+       "FR": "Galina Doneva",
+       "DE": "Galina Doneva",
+       "ES": "Galina Doneva",
+       "PT": "Galina Doneva",
+       "IT": "Galina Doneva",
+       "RU": "Галина Донева",
+       "ZH": "Galina Doneva",
+       "AR": "Galina Doneva"
+      },
+      "shortName": {
+       "EN": "Doneva",
+       "FR": "Doneva",
+       "DE": "Doneva",
+       "ES": "Doneva",
+       "PT": "Doneva",
+       "IT": "Doneva",
+       "RU": "Донева",
+       "ZH": "Doneva",
+       "AR": "Doneva"
+      }
+     }
+    },
+    "role": "REFEREE_OBSERVER",
+    "translations": {
+     "roleName": {
+      "EN": "Referee Observer",
+      "FR": "Observateur ou observatrice d'arbitre",
+      "DE": "Schiedsrichterbeobachterin",
+      "ES": "Observadora arbitral",
+      "PT": "Observadora de Arbitragem",
+      "IT": "Osservatrice arbitrale",
+      "RU": "Судейский наблюдатель",
+      "ZH": "Referee observer",
+      "AR": "مراقب الحكم"
      }
     }
    },
@@ -744,87 +969,6 @@
       "AR": "مندوب UEFA"
      }
     }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250177870.jpg"
-    },
-    "person": {
-     "countryCode": "FRA",
-     "gender": "FEMALE",
-     "id": "250177870",
-     "translations": {
-      "countryName": {
-       "EN": "France",
-       "FR": "France",
-       "DE": "Frankreich",
-       "ES": "Francia",
-       "PT": "França",
-       "IT": "Francia",
-       "RU": "Франция",
-       "ZH": "法国",
-       "AR": "فرنسا"
-      },
-      "firstName": {
-       "EN": "Audrey",
-       "FR": "Audrey",
-       "DE": "Audrey",
-       "ES": "Audrey",
-       "PT": "Audrey",
-       "IT": "Audrey",
-       "RU": "Одри",
-       "ZH": "Audrey",
-       "AR": "Audrey"
-      },
-      "lastName": {
-       "EN": "Gerbel",
-       "FR": "Gerbel",
-       "DE": "Gerbel",
-       "ES": "Gerbel",
-       "PT": "Gerbel",
-       "IT": "Gerbel",
-       "RU": "Гербель",
-       "ZH": "Gerbel",
-       "AR": "Gerbel"
-      },
-      "name": {
-       "EN": "Audrey Gerbel",
-       "FR": "Audrey Gerbel",
-       "DE": "Audrey Gerbel",
-       "ES": "Audrey Gerbel",
-       "PT": "Audrey Gerbel",
-       "IT": "Audrey Gerbel",
-       "RU": "Одри Гербель",
-       "ZH": "Audrey Gerbel",
-       "AR": "Audrey Gerbel"
-      },
-      "shortName": {
-       "EN": "Gerbel",
-       "FR": "Gerbel",
-       "DE": "Gerbel",
-       "ES": "Gerbel",
-       "PT": "Gerbel",
-       "IT": "Gerbel",
-       "RU": "Гербель",
-       "ZH": "Gerbel",
-       "AR": "Gerbel"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
    }
   ],
   "round": {
@@ -943,6 +1087,16 @@
     }
    }
   },
+  "score": {
+   "regular": {
+    "away": 0,
+    "home": 1
+   },
+   "total": {
+    "away": 0,
+    "home": 1
+   }
+  },
   "seasonYear": "2027",
   "sessionNumber": 10,
   "stadium": {
@@ -1038,7 +1192,20 @@
     }
    }
   },
-  "status": "UPCOMING",
+  "status": "LIVE",
+  "translations": {
+   "phaseName": {
+    "EN": "First half",
+    "FR": "Première période",
+    "DE": "Erste Halbzeit",
+    "ES": "Primera parte",
+    "PT": "Primeira parte",
+    "IT": "Primo tempo",
+    "RU": "Первый тайм",
+    "ZH": "上半场",
+    "AR": "الشوط الأول"
+   }
+  },
   "type": "GROUP_STAGE"
  },
  {
@@ -1342,7 +1509,7 @@
    "dateTime": "2026-11-29T11:00:00Z",
    "utcOffsetInHours": 0
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
   "matchday": {
    "competitionId": "25",
    "dateFrom": "2026-10-06T06:00:00+0000",
@@ -1382,168 +1549,6 @@
    "type": "MATCHDAY"
   },
   "referees": [
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250184289.jpg"
-    },
-    "person": {
-     "countryCode": "NIR",
-     "gender": "MALE",
-     "id": "250184289",
-     "translations": {
-      "countryName": {
-       "EN": "Northern Ireland",
-       "FR": "Irlande du Nord",
-       "DE": "Nordirland",
-       "ES": "Irlanda del Norte",
-       "PT": "Irlanda do Norte",
-       "IT": "Irlanda del Nord",
-       "RU": "Северная Ирландия",
-       "ZH": "北爱尔兰",
-       "AR": "أيرلندا الشمالية"
-      },
-      "firstName": {
-       "EN": "Paul",
-       "FR": "Paul",
-       "DE": "Paul",
-       "ES": "Paul",
-       "PT": "Paul",
-       "IT": "Paul",
-       "RU": "Paul",
-       "ZH": "Paul",
-       "AR": "Paul"
-      },
-      "lastName": {
-       "EN": "Larkin",
-       "FR": "Larkin",
-       "DE": "Larkin",
-       "ES": "Larkin",
-       "PT": "Larkin",
-       "IT": "Larkin",
-       "RU": "Larkin",
-       "ZH": "Larkin",
-       "AR": "Larkin"
-      },
-      "name": {
-       "EN": "Paul Larkin",
-       "FR": "Paul Larkin",
-       "DE": "Paul Larkin",
-       "ES": "Paul Larkin",
-       "PT": "Paul Larkin",
-       "IT": "Paul Larkin",
-       "RU": "Paul Larkin",
-       "ZH": "Paul Larkin",
-       "AR": "Paul Larkin"
-      },
-      "shortName": {
-       "EN": "Larkin",
-       "FR": "Larkin",
-       "DE": "Larkin",
-       "ES": "Larkin",
-       "PT": "Larkin",
-       "IT": "Larkin",
-       "RU": "Larkin",
-       "ZH": "Larkin",
-       "AR": "Larkin"
-      }
-     }
-    },
-    "role": "UEFA_DELEGATE",
-    "translations": {
-     "roleName": {
-      "EN": "UEFA Delegate",
-      "FR": "Délégué ou déléguée UEFA",
-      "DE": "UEFA-Delegierter",
-      "ES": "Delegado UEFA",
-      "PT": "Delegado da UEFA",
-      "IT": "Delegata UEFA",
-      "RU": "Делегат УЕФА",
-      "ZH": "UEFA delegate",
-      "AR": "مندوب UEFA"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/102597.jpg"
-    },
-    "person": {
-     "countryCode": "CRO",
-     "gender": "FEMALE",
-     "id": "102597",
-     "translations": {
-      "countryName": {
-       "EN": "Croatia",
-       "FR": "Croatie",
-       "DE": "Kroatien",
-       "ES": "Croacia",
-       "PT": "Croácia",
-       "IT": "Croazia",
-       "RU": "Хорватия",
-       "ZH": "克罗地亚",
-       "AR": "كرواتيا"
-      },
-      "firstName": {
-       "EN": "Sabina",
-       "FR": "Sabina",
-       "DE": "Sabina",
-       "ES": "Sabina",
-       "PT": "Sabina",
-       "IT": "Sabina",
-       "RU": "Sabina",
-       "ZH": "Sabina",
-       "AR": "Sabina"
-      },
-      "lastName": {
-       "EN": "Bolic",
-       "FR": "Bolic",
-       "DE": "Bolic",
-       "ES": "Bolic",
-       "PT": "Bolic",
-       "IT": "Bolic",
-       "RU": "Bolic",
-       "ZH": "Bolic",
-       "AR": "Bolic"
-      },
-      "name": {
-       "EN": "Sabina Bolic",
-       "FR": "Sabina Bolic",
-       "DE": "Sabina Bolic",
-       "ES": "Sabina Bolic",
-       "PT": "Sabina Bolic",
-       "IT": "Sabina Bolic",
-       "RU": "Сабина Болич",
-       "ZH": "Sabina Bolic",
-       "AR": "Sabina Bolic"
-      },
-      "shortName": {
-       "EN": "Bolic",
-       "FR": "Bolic",
-       "DE": "Bolic",
-       "ES": "Bolic",
-       "PT": "Bolic",
-       "IT": "Bolic",
-       "RU": "Болич",
-       "ZH": "Bolic",
-       "AR": "Bolic"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
-   },
    {
     "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/267163.jpg"
@@ -1622,6 +1627,87 @@
       "RU": "Судейский наблюдатель",
       "ZH": "Referee observer",
       "AR": "مراقب الحكم"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250184289.jpg"
+    },
+    "person": {
+     "countryCode": "NIR",
+     "gender": "MALE",
+     "id": "250184289",
+     "translations": {
+      "countryName": {
+       "EN": "Northern Ireland",
+       "FR": "Irlande du Nord",
+       "DE": "Nordirland",
+       "ES": "Irlanda del Norte",
+       "PT": "Irlanda do Norte",
+       "IT": "Irlanda del Nord",
+       "RU": "Северная Ирландия",
+       "ZH": "北爱尔兰",
+       "AR": "أيرلندا الشمالية"
+      },
+      "firstName": {
+       "EN": "Paul",
+       "FR": "Paul",
+       "DE": "Paul",
+       "ES": "Paul",
+       "PT": "Paul",
+       "IT": "Paul",
+       "RU": "Paul",
+       "ZH": "Paul",
+       "AR": "Paul"
+      },
+      "lastName": {
+       "EN": "Larkin",
+       "FR": "Larkin",
+       "DE": "Larkin",
+       "ES": "Larkin",
+       "PT": "Larkin",
+       "IT": "Larkin",
+       "RU": "Larkin",
+       "ZH": "Larkin",
+       "AR": "Larkin"
+      },
+      "name": {
+       "EN": "Paul Larkin",
+       "FR": "Paul Larkin",
+       "DE": "Paul Larkin",
+       "ES": "Paul Larkin",
+       "PT": "Paul Larkin",
+       "IT": "Paul Larkin",
+       "RU": "Paul Larkin",
+       "ZH": "Paul Larkin",
+       "AR": "Paul Larkin"
+      },
+      "shortName": {
+       "EN": "Larkin",
+       "FR": "Larkin",
+       "DE": "Larkin",
+       "ES": "Larkin",
+       "PT": "Larkin",
+       "IT": "Larkin",
+       "RU": "Larkin",
+       "ZH": "Larkin",
+       "AR": "Larkin"
+      }
+     }
+    },
+    "role": "UEFA_DELEGATE",
+    "translations": {
+     "roleName": {
+      "EN": "UEFA Delegate",
+      "FR": "Délégué ou déléguée UEFA",
+      "DE": "UEFA-Delegierter",
+      "ES": "Delegado UEFA",
+      "PT": "Delegado da UEFA",
+      "IT": "Delegata UEFA",
+      "RU": "Делегат УЕФА",
+      "ZH": "UEFA delegate",
+      "AR": "مندوب UEFA"
      }
     }
    },
@@ -1708,87 +1794,6 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250171306.jpg"
-    },
-    "person": {
-     "countryCode": "POR",
-     "gender": "FEMALE",
-     "id": "250171306",
-     "translations": {
-      "countryName": {
-       "EN": "Portugal",
-       "FR": "Portugal",
-       "DE": "Portugal",
-       "ES": "Portugal",
-       "PT": "Portugal",
-       "IT": "Portogallo",
-       "RU": "Португалия",
-       "ZH": "葡萄牙",
-       "AR": "البرتغال"
-      },
-      "firstName": {
-       "EN": "Patricia Isabel",
-       "FR": "Patricia Isabel",
-       "DE": "Patricia Isabel",
-       "ES": "Patricia Isabel",
-       "PT": "Patricia Isabel",
-       "IT": "Patricia Isabel",
-       "RU": "Patricia Isabel",
-       "ZH": "Patricia Isabel",
-       "AR": "Patricia Isabel"
-      },
-      "lastName": {
-       "EN": "Gomes Carneiro",
-       "FR": "Gomes Carneiro",
-       "DE": "Gomes Carneiro",
-       "ES": "Gomes Carneiro",
-       "PT": "Gomes Carneiro",
-       "IT": "Gomes Carneiro",
-       "RU": "Gomes Carneiro",
-       "ZH": "Gomes Carneiro",
-       "AR": "Gomes Carneiro"
-      },
-      "name": {
-       "EN": "Patricia Isabel Gomes Carneiro",
-       "FR": "Patricia Isabel Gomes Carneiro",
-       "DE": "Patricia Isabel Gomes Carneiro",
-       "ES": "Patricia Isabel Gomes Carneiro",
-       "PT": "Patricia Isabel Gomes Carneiro",
-       "IT": "Patricia Isabel Gomes Carneiro",
-       "RU": "Patricia Isabel Gomes Carneiro",
-       "ZH": "Patricia Isabel Gomes Carneiro",
-       "AR": "Patricia Isabel Gomes Carneiro"
-      },
-      "shortName": {
-       "EN": "Gomes Carneiro",
-       "FR": "Gomes Carneiro",
-       "DE": "Gomes Carneiro",
-       "ES": "Gomes Carneiro",
-       "PT": "Gomes Carneiro",
-       "IT": "Gomes Carneiro",
-       "RU": "Gomes Carneiro",
-       "ZH": "Gomes Carneiro",
-       "AR": "Gomes Carneiro"
-      }
-     }
-    },
-    "role": "FOURTH_OFFICIAL",
-    "translations": {
-     "roleName": {
-      "EN": "Fourth Official",
-      "FR": "Quatrième officiel ou officielle",
-      "DE": "Vierte Offizielle",
-      "ES": "Cuarta árbitra",
-      "PT": "Quarta Árbitra",
-      "IT": "Quarto ufficiale",
-      "RU": "Четвертый рефери",
-      "ZH": "Fourth official",
-      "AR": "المسؤول الرابع"
-     }
-    }
-   },
-   {
-    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250193614.jpg"
     },
     "person": {
@@ -1865,6 +1870,168 @@
       "RU": "Ассистенты рефери",
       "ZH": "Assistant referees",
       "AR": "الحكام المساعدون"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/102597.jpg"
+    },
+    "person": {
+     "countryCode": "CRO",
+     "gender": "FEMALE",
+     "id": "102597",
+     "translations": {
+      "countryName": {
+       "EN": "Croatia",
+       "FR": "Croatie",
+       "DE": "Kroatien",
+       "ES": "Croacia",
+       "PT": "Croácia",
+       "IT": "Croazia",
+       "RU": "Хорватия",
+       "ZH": "克罗地亚",
+       "AR": "كرواتيا"
+      },
+      "firstName": {
+       "EN": "Sabina",
+       "FR": "Sabina",
+       "DE": "Sabina",
+       "ES": "Sabina",
+       "PT": "Sabina",
+       "IT": "Sabina",
+       "RU": "Sabina",
+       "ZH": "Sabina",
+       "AR": "Sabina"
+      },
+      "lastName": {
+       "EN": "Bolic",
+       "FR": "Bolic",
+       "DE": "Bolic",
+       "ES": "Bolic",
+       "PT": "Bolic",
+       "IT": "Bolic",
+       "RU": "Bolic",
+       "ZH": "Bolic",
+       "AR": "Bolic"
+      },
+      "name": {
+       "EN": "Sabina Bolic",
+       "FR": "Sabina Bolic",
+       "DE": "Sabina Bolic",
+       "ES": "Sabina Bolic",
+       "PT": "Sabina Bolic",
+       "IT": "Sabina Bolic",
+       "RU": "Сабина Болич",
+       "ZH": "Sabina Bolic",
+       "AR": "Sabina Bolic"
+      },
+      "shortName": {
+       "EN": "Bolic",
+       "FR": "Bolic",
+       "DE": "Bolic",
+       "ES": "Bolic",
+       "PT": "Bolic",
+       "IT": "Bolic",
+       "RU": "Болич",
+       "ZH": "Bolic",
+       "AR": "Bolic"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250171306.jpg"
+    },
+    "person": {
+     "countryCode": "POR",
+     "gender": "FEMALE",
+     "id": "250171306",
+     "translations": {
+      "countryName": {
+       "EN": "Portugal",
+       "FR": "Portugal",
+       "DE": "Portugal",
+       "ES": "Portugal",
+       "PT": "Portugal",
+       "IT": "Portogallo",
+       "RU": "Португалия",
+       "ZH": "葡萄牙",
+       "AR": "البرتغال"
+      },
+      "firstName": {
+       "EN": "Patricia Isabel",
+       "FR": "Patricia Isabel",
+       "DE": "Patricia Isabel",
+       "ES": "Patricia Isabel",
+       "PT": "Patricia Isabel",
+       "IT": "Patricia Isabel",
+       "RU": "Patricia Isabel",
+       "ZH": "Patricia Isabel",
+       "AR": "Patricia Isabel"
+      },
+      "lastName": {
+       "EN": "Gomes Carneiro",
+       "FR": "Gomes Carneiro",
+       "DE": "Gomes Carneiro",
+       "ES": "Gomes Carneiro",
+       "PT": "Gomes Carneiro",
+       "IT": "Gomes Carneiro",
+       "RU": "Gomes Carneiro",
+       "ZH": "Gomes Carneiro",
+       "AR": "Gomes Carneiro"
+      },
+      "name": {
+       "EN": "Patricia Isabel Gomes Carneiro",
+       "FR": "Patricia Isabel Gomes Carneiro",
+       "DE": "Patricia Isabel Gomes Carneiro",
+       "ES": "Patricia Isabel Gomes Carneiro",
+       "PT": "Patricia Isabel Gomes Carneiro",
+       "IT": "Patricia Isabel Gomes Carneiro",
+       "RU": "Patricia Isabel Gomes Carneiro",
+       "ZH": "Patricia Isabel Gomes Carneiro",
+       "AR": "Patricia Isabel Gomes Carneiro"
+      },
+      "shortName": {
+       "EN": "Gomes Carneiro",
+       "FR": "Gomes Carneiro",
+       "DE": "Gomes Carneiro",
+       "ES": "Gomes Carneiro",
+       "PT": "Gomes Carneiro",
+       "IT": "Gomes Carneiro",
+       "RU": "Gomes Carneiro",
+       "ZH": "Gomes Carneiro",
+       "AR": "Gomes Carneiro"
+      }
+     }
+    },
+    "role": "FOURTH_OFFICIAL",
+    "translations": {
+     "roleName": {
+      "EN": "Fourth Official",
+      "FR": "Quatrième officiel ou officielle",
+      "DE": "Vierte Offizielle",
+      "ES": "Cuarta árbitra",
+      "PT": "Quarta Árbitra",
+      "IT": "Quarto ufficiale",
+      "RU": "Четвертый рефери",
+      "ZH": "Fourth official",
+      "AR": "المسؤول الرابع"
      }
     }
    }
