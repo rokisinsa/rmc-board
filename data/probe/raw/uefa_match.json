@@ -140,6 +140,36 @@
    "type": "CUP"
   },
   "competitionPhase": "QUALIFYING",
+  "condition": {
+   "pitchCondition": "EXCELLENT",
+   "temperature": 19,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "excellent",
+     "FR": "impeccable",
+     "DE": "exzellent",
+     "ES": "excelente",
+     "PT": "excelente",
+     "IT": "eccellente",
+     "RU": "превосходное",
+     "ZH": "非常好",
+     "AR": "ممتاز"
+    },
+    "weatherConditionName": {
+     "EN": "Cloudy",
+     "FR": "nuageux",
+     "DE": "bewölkt",
+     "ES": "Nublado",
+     "PT": "Nublado",
+     "IT": "Nuvoloso",
+     "RU": "Облачно",
+     "ZH": "多云",
+     "AR": "غائم"
+    }
+   },
+   "weatherCondition": "CLOUDY"
+  },
+  "fullTimeAt": "2026-11-30T10:20:42.417Z",
   "group": {
    "competitionId": "25",
    "id": "2014226",
@@ -301,7 +331,8 @@
    "dateTime": "2026-11-30T08:30:00Z",
    "utcOffsetInHours": 2
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
+  "matchAttendance": 40,
   "matchday": {
    "competitionId": "25",
    "dateFrom": "2026-10-09T06:00:00+0000",
@@ -340,7 +371,305 @@
    },
    "type": "MATCHDAY"
   },
+  "playerEvents": {
+   "scorers": [
+    {
+     "goalType": "SCORED",
+     "id": "4db4b8ce-97da-4a0f-8598-f26952a66c13",
+     "phase": "SECOND_HALF",
+     "player": {
+      "age": "16",
+      "birthDate": "2010-01-16",
+      "clubId": "2614427",
+      "clubJerseyNumber": "15",
+      "clubShirtName": "בן צבי",
+      "countryCode": "ISR",
+      "detailedFieldPosition": "UNKNOWN",
+      "fieldPosition": "FORWARD",
+      "gender": "FEMALE",
+      "id": "250206017",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/25/2027/324x324/250206017.jpg",
+      "internationalName": "Ella Ben Zvi",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "8",
+      "nationalShirtName": "Ben Zvi",
+      "nationalTeamId": "600065",
+      "translations": {
+       "countryName": {
+        "EN": "Israel",
+        "FR": "Israël",
+        "DE": "Israel",
+        "ES": "Israel",
+        "PT": "Israel",
+        "IT": "Israele",
+        "RU": "Израиль",
+        "ZH": "以色列",
+        "AR": "إسرائيل"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Ella",
+        "FR": "Ella",
+        "DE": "Ella",
+        "ES": "Ella",
+        "PT": "Ella",
+        "IT": "Ella",
+        "RU": "Ella",
+        "ZH": "Ella",
+        "AR": "Ella"
+       },
+       "lastName": {
+        "EN": "Ben Zvi",
+        "FR": "Ben Zvi",
+        "DE": "Ben Zvi",
+        "ES": "Ben Zvi",
+        "PT": "Ben Zvi",
+        "IT": "Ben Zvi",
+        "RU": "Ben Zvi",
+        "ZH": "Ben Zvi",
+        "AR": "Ben Zvi"
+       },
+       "name": {
+        "EN": "Ella Ben Zvi",
+        "FR": "Ella Ben Zvi",
+        "DE": "Ella Ben Zvi",
+        "ES": "Ella Ben Zvi",
+        "PT": "Ella Ben Zvi",
+        "IT": "Ella Ben Zvi",
+        "RU": "Ella Ben Zvi",
+        "ZH": "Ella Ben Zvi",
+        "AR": "Ella Ben Zvi"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Ben Zvi",
+        "FR": "Ben Zvi",
+        "DE": "Ben Zvi",
+        "ES": "Ben Zvi",
+        "PT": "Ben Zvi",
+        "IT": "Ben Zvi",
+        "RU": "Ben Zvi",
+        "ZH": "Ben Zvi",
+        "AR": "Ben Zvi"
+       }
+      }
+     },
+     "teamId": "600065",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 66,
+      "second": 52
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "c7c348db-8e84-4a83-8fa8-2f9d179f42ee",
+     "phase": "SECOND_HALF",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-10-22",
+      "clubShirtName": "Williams",
+      "countryCode": "WAL",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "FEMALE",
+      "id": "250229168",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/25/2027/324x324/250229168.jpg",
+      "internationalName": "Erin Williams",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalJerseyNumber": "18",
+      "nationalShirtName": "Williams",
+      "nationalTeamId": "600144",
+      "translations": {
+       "countryName": {
+        "EN": "Wales",
+        "FR": "Pays de Galles",
+        "DE": "Wales",
+        "ES": "Gales",
+        "PT": "País de Gales",
+        "IT": "Galles",
+        "RU": "Уэльс",
+        "ZH": "威尔士",
+        "AR": "ويلز"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieue",
+        "DE": "Mittelfeldspielerin",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "MIDFIELDER",
+        "AR": "وسط"
+       },
+       "firstName": {
+        "EN": "Erin",
+        "FR": "Erin",
+        "DE": "Erin",
+        "ES": "Erin",
+        "PT": "Erin",
+        "IT": "Erin",
+        "RU": "Erin",
+        "ZH": "Erin",
+        "AR": "Erin"
+       },
+       "lastName": {
+        "EN": "Williams",
+        "FR": "Williams",
+        "DE": "Williams",
+        "ES": "Williams",
+        "PT": "Williams",
+        "IT": "Williams",
+        "RU": "Williams",
+        "ZH": "Williams",
+        "AR": "Williams"
+       },
+       "name": {
+        "EN": "Erin Williams",
+        "FR": "Erin Williams",
+        "DE": "Erin Williams",
+        "ES": "Erin Williams",
+        "PT": "Erin Williams",
+        "IT": "Erin Williams",
+        "RU": "Erin Williams",
+        "ZH": "Erin Williams",
+        "AR": "Erin Williams"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieue",
+        "DE": "Mittelfeldspielerin",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "MIDFIELDER",
+        "AR": "وسط"
+       },
+       "shortName": {
+        "EN": "Williams",
+        "FR": "Williams",
+        "DE": "Williams",
+        "ES": "Williams",
+        "PT": "Williams",
+        "IT": "Williams",
+        "RU": "Williams",
+        "ZH": "Williams",
+        "AR": "Williams"
+       }
+      }
+     },
+     "teamId": "600144",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 87,
+      "second": 59
+     }
+    }
+   ]
+  },
   "referees": [
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250138170.jpg"
+    },
+    "person": {
+     "countryCode": "GRE",
+     "gender": "FEMALE",
+     "id": "250138170",
+     "translations": {
+      "countryName": {
+       "EN": "Greece",
+       "FR": "Grèce",
+       "DE": "Griechenland",
+       "ES": "Grecia",
+       "PT": "Grécia",
+       "IT": "Grecia",
+       "RU": "Греция",
+       "ZH": "希腊",
+       "AR": "اليونان"
+      },
+      "firstName": {
+       "EN": "Anastasia",
+       "FR": "Anastasia",
+       "DE": "Anastasia",
+       "ES": "Anastasia",
+       "PT": "Anastasia",
+       "IT": "Anastasia",
+       "RU": "Anastasia",
+       "ZH": "Anastasia",
+       "AR": "Anastasia"
+      },
+      "lastName": {
+       "EN": "Mylopoulou",
+       "FR": "Mylopoulou",
+       "DE": "Mylopoulou",
+       "ES": "Mylopoulou",
+       "PT": "Mylopoulou",
+       "IT": "Mylopoulou",
+       "RU": "Mylopoulou",
+       "ZH": "Mylopoulou",
+       "AR": "Mylopoulou"
+      },
+      "name": {
+       "EN": "Anastasia Mylopoulou",
+       "FR": "Anastasia Mylopoulou",
+       "DE": "Anastasia Mylopoulou",
+       "ES": "Anastasia Mylopoulou",
+       "PT": "Anastasia Mylopoulou",
+       "IT": "Anastasia Mylopoulou",
+       "RU": "Анастасия Милопулу",
+       "ZH": "Anastasia Mylopoulou",
+       "AR": "Anastasia Mylopoulou"
+      },
+      "shortName": {
+       "EN": "Mylopoulou",
+       "FR": "Mylopoulou",
+       "DE": "Mylopoulou",
+       "ES": "Mylopoulou",
+       "PT": "Mylopoulou",
+       "IT": "Mylopoulou",
+       "RU": "Милопулу",
+       "ZH": "Mylopoulou",
+       "AR": "Mylopoulou"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
+     }
+    }
+   },
    {
     "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250192598.jpg"
@@ -424,87 +753,6 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250127724.jpg"
-    },
-    "person": {
-     "countryCode": "GRE",
-     "gender": "FEMALE",
-     "id": "250127724",
-     "translations": {
-      "countryName": {
-       "EN": "Greece",
-       "FR": "Grèce",
-       "DE": "Griechenland",
-       "ES": "Grecia",
-       "PT": "Grécia",
-       "IT": "Grecia",
-       "RU": "Греция",
-       "ZH": "希腊",
-       "AR": "اليونان"
-      },
-      "firstName": {
-       "EN": "Zoi",
-       "FR": "Zoi",
-       "DE": "Zoi",
-       "ES": "Zoi",
-       "PT": "Zoi",
-       "IT": "Zoi",
-       "RU": "Zoi",
-       "ZH": "Zoi",
-       "AR": "Zoi"
-      },
-      "lastName": {
-       "EN": "Papadopoulou",
-       "FR": "Papadopoulou",
-       "DE": "Papadopoulou",
-       "ES": "Papadopoulou",
-       "PT": "Papadopoulou",
-       "IT": "Papadopoulou",
-       "RU": "Papadopoulou",
-       "ZH": "Papadopoulou",
-       "AR": "Papadopoulou"
-      },
-      "name": {
-       "EN": "Zoi Papadopoulou",
-       "FR": "Zoi Papadopoulou",
-       "DE": "Zoi Papadopoulou",
-       "ES": "Zoi Papadopoulou",
-       "PT": "Zoi Papadopoulou",
-       "IT": "Zoi Papadopoulou",
-       "RU": "Зои Пападопулу",
-       "ZH": "Zoi Papadopoulou",
-       "AR": "Zoi Papadopoulou"
-      },
-      "shortName": {
-       "EN": "Papadopoulou",
-       "FR": "Papadopoulou",
-       "DE": "Papadopoulou",
-       "ES": "Papadopoulou",
-       "PT": "Papadopoulou",
-       "IT": "Papadopoulou",
-       "RU": "Пападопулу",
-       "ZH": "Papadopoulou",
-       "AR": "Papadopoulou"
-      }
-     }
-    },
-    "role": "ASSISTANT_REFEREE_ONE",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Referees",
-      "FR": "Arbitres assistant(e)s",
-      "DE": "Schiedsrichterassistenten",
-      "ES": "Árbitros/as Asistentes",
-      "PT": "Árbitros(as) assistentes",
-      "IT": "Assistente arbitrale",
-      "RU": "Ассистенты рефери",
-      "ZH": "Assistant referees",
-      "AR": "الحكام المساعدون"
-     }
-    }
-   },
-   {
-    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250191735.jpg"
     },
     "person": {
@@ -581,6 +829,87 @@
       "RU": "Четвертый рефери",
       "ZH": "Fourth official",
       "AR": "المسؤول الرابع"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250127724.jpg"
+    },
+    "person": {
+     "countryCode": "GRE",
+     "gender": "FEMALE",
+     "id": "250127724",
+     "translations": {
+      "countryName": {
+       "EN": "Greece",
+       "FR": "Grèce",
+       "DE": "Griechenland",
+       "ES": "Grecia",
+       "PT": "Grécia",
+       "IT": "Grecia",
+       "RU": "Греция",
+       "ZH": "希腊",
+       "AR": "اليونان"
+      },
+      "firstName": {
+       "EN": "Zoi",
+       "FR": "Zoi",
+       "DE": "Zoi",
+       "ES": "Zoi",
+       "PT": "Zoi",
+       "IT": "Zoi",
+       "RU": "Zoi",
+       "ZH": "Zoi",
+       "AR": "Zoi"
+      },
+      "lastName": {
+       "EN": "Papadopoulou",
+       "FR": "Papadopoulou",
+       "DE": "Papadopoulou",
+       "ES": "Papadopoulou",
+       "PT": "Papadopoulou",
+       "IT": "Papadopoulou",
+       "RU": "Papadopoulou",
+       "ZH": "Papadopoulou",
+       "AR": "Papadopoulou"
+      },
+      "name": {
+       "EN": "Zoi Papadopoulou",
+       "FR": "Zoi Papadopoulou",
+       "DE": "Zoi Papadopoulou",
+       "ES": "Zoi Papadopoulou",
+       "PT": "Zoi Papadopoulou",
+       "IT": "Zoi Papadopoulou",
+       "RU": "Зои Пападопулу",
+       "ZH": "Zoi Papadopoulou",
+       "AR": "Zoi Papadopoulou"
+      },
+      "shortName": {
+       "EN": "Papadopoulou",
+       "FR": "Papadopoulou",
+       "DE": "Papadopoulou",
+       "ES": "Papadopoulou",
+       "PT": "Papadopoulou",
+       "IT": "Papadopoulou",
+       "RU": "Пападопулу",
+       "ZH": "Papadopoulou",
+       "AR": "Papadopoulou"
+      }
+     }
+    },
+    "role": "ASSISTANT_REFEREE_ONE",
+    "translations": {
+     "roleName": {
+      "EN": "Assistant Referees",
+      "FR": "Arbitres assistant(e)s",
+      "DE": "Schiedsrichterassistenten",
+      "ES": "Árbitros/as Asistentes",
+      "PT": "Árbitros(as) assistentes",
+      "IT": "Assistente arbitrale",
+      "RU": "Ассистенты рефери",
+      "ZH": "Assistant referees",
+      "AR": "الحكام المساعدون"
      }
     }
    },
@@ -745,87 +1074,6 @@
       "AR": "مندوب UEFA"
      }
     }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250138170.jpg"
-    },
-    "person": {
-     "countryCode": "GRE",
-     "gender": "FEMALE",
-     "id": "250138170",
-     "translations": {
-      "countryName": {
-       "EN": "Greece",
-       "FR": "Grèce",
-       "DE": "Griechenland",
-       "ES": "Grecia",
-       "PT": "Grécia",
-       "IT": "Grecia",
-       "RU": "Греция",
-       "ZH": "希腊",
-       "AR": "اليونان"
-      },
-      "firstName": {
-       "EN": "Anastasia",
-       "FR": "Anastasia",
-       "DE": "Anastasia",
-       "ES": "Anastasia",
-       "PT": "Anastasia",
-       "IT": "Anastasia",
-       "RU": "Anastasia",
-       "ZH": "Anastasia",
-       "AR": "Anastasia"
-      },
-      "lastName": {
-       "EN": "Mylopoulou",
-       "FR": "Mylopoulou",
-       "DE": "Mylopoulou",
-       "ES": "Mylopoulou",
-       "PT": "Mylopoulou",
-       "IT": "Mylopoulou",
-       "RU": "Mylopoulou",
-       "ZH": "Mylopoulou",
-       "AR": "Mylopoulou"
-      },
-      "name": {
-       "EN": "Anastasia Mylopoulou",
-       "FR": "Anastasia Mylopoulou",
-       "DE": "Anastasia Mylopoulou",
-       "ES": "Anastasia Mylopoulou",
-       "PT": "Anastasia Mylopoulou",
-       "IT": "Anastasia Mylopoulou",
-       "RU": "Анастасия Милопулу",
-       "ZH": "Anastasia Mylopoulou",
-       "AR": "Anastasia Mylopoulou"
-      },
-      "shortName": {
-       "EN": "Mylopoulou",
-       "FR": "Mylopoulou",
-       "DE": "Mylopoulou",
-       "ES": "Mylopoulou",
-       "PT": "Mylopoulou",
-       "IT": "Mylopoulou",
-       "RU": "Милопулу",
-       "ZH": "Mylopoulou",
-       "AR": "Mylopoulou"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
    }
   ],
   "round": {
@@ -944,6 +1192,16 @@
     }
    }
   },
+  "score": {
+   "regular": {
+    "away": 1,
+    "home": 1
+   },
+   "total": {
+    "away": 1,
+    "home": 1
+   }
+  },
   "seasonYear": "2027",
   "sessionNumber": 2,
   "stadium": {
@@ -1039,8 +1297,13 @@
     }
    }
   },
-  "status": "UPCOMING",
-  "type": "GROUP_STAGE"
+  "status": "FINISHED",
+  "type": "GROUP_STAGE",
+  "winner": {
+   "match": {
+    "reason": "DRAW"
+   }
+  }
  },
  {
   "awayTeam": {
@@ -1183,6 +1446,35 @@
    "type": "CUP"
   },
   "competitionPhase": "QUALIFYING",
+  "condition": {
+   "pitchCondition": "EXCELLENT",
+   "temperature": -1,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "excellent",
+     "FR": "impeccable",
+     "DE": "exzellent",
+     "ES": "excelente",
+     "PT": "excelente",
+     "IT": "eccellente",
+     "RU": "превосходное",
+     "ZH": "非常好",
+     "AR": "ممتاز"
+    },
+    "weatherConditionName": {
+     "EN": "Sunny",
+     "FR": "ensoleillé",
+     "DE": "Sonnig",
+     "ES": "Soleado",
+     "PT": "Sol",
+     "IT": "Soleggiato",
+     "RU": "Солнечно",
+     "ZH": "晴天",
+     "AR": "مشمس"
+    }
+   },
+   "weatherCondition": "SUNNY"
+  },
   "group": {
    "competitionId": "25",
    "id": "2014227",
@@ -1344,7 +1636,7 @@
    "dateTime": "2026-11-30T10:30:00Z",
    "utcOffsetInHours": 1
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
   "matchday": {
    "competitionId": "25",
    "dateFrom": "2026-10-09T06:00:00+0000",
@@ -1382,6 +1674,224 @@
     }
    },
    "type": "MATCHDAY"
+  },
+  "minute": {
+   "normal": 46
+  },
+  "phase": "SECOND_HALF",
+  "playerEvents": {
+   "scorers": [
+    {
+     "goalType": "SCORED",
+     "id": "0736f0d0-42c9-4357-81fa-89f9cf018757",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-09-16",
+      "clubShirtName": "Ostrowska",
+      "countryCode": "POL",
+      "fieldPosition": "FORWARD",
+      "gender": "FEMALE",
+      "id": "250182238",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/25/2027/324x324/250182238.jpg",
+      "internationalName": "Julia Ostrowska",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalJerseyNumber": "7",
+      "nationalShirtName": "Ostrowska",
+      "nationalTeamId": "600109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Julia",
+        "FR": "Julia",
+        "DE": "Julia",
+        "ES": "Julia",
+        "PT": "Julia",
+        "IT": "Julia",
+        "RU": "Юлия",
+        "ZH": "Julia",
+        "AR": "Julia"
+       },
+       "lastName": {
+        "EN": "Ostrowska",
+        "FR": "Ostrowska",
+        "DE": "Ostrowska",
+        "ES": "Ostrowska",
+        "PT": "Ostrowska",
+        "IT": "Ostrowska",
+        "RU": "Островска",
+        "ZH": "Ostrowska",
+        "AR": "Ostrowska"
+       },
+       "name": {
+        "EN": "Julia Ostrowska",
+        "FR": "Julia Ostrowska",
+        "DE": "Julia Ostrowska",
+        "ES": "Julia Ostrowska",
+        "PT": "Julia Ostrowska",
+        "IT": "Julia Ostrowska",
+        "RU": "Юлия Островска",
+        "ZH": "Julia Ostrowska",
+        "AR": "Julia Ostrowska"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieue",
+        "DE": "Mittelfeldspielerin",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "MIDFIELDER",
+        "AR": "وسط"
+       },
+       "shortName": {
+        "EN": "Ostrowska",
+        "FR": "Ostrowska",
+        "DE": "Ostrowska",
+        "ES": "Ostrowska",
+        "PT": "Ostrowska",
+        "IT": "Ostrowska",
+        "RU": "Островска",
+        "ZH": "Ostrowska",
+        "AR": "Ostrowska"
+       }
+      }
+     },
+     "teamId": "600109",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 6,
+      "second": 50
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "40b7b7c5-28b8-42e9-b8f8-8da69ce04023",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "17",
+      "birthDate": "2008-12-11",
+      "clubShirtName": "Madejczyk",
+      "countryCode": "POL",
+      "fieldPosition": "FORWARD",
+      "gender": "FEMALE",
+      "id": "250202928",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/25/2027/324x324/250202928.jpg",
+      "internationalName": "Nicola Madejczyk",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "10",
+      "nationalShirtName": "Madejczyk",
+      "nationalTeamId": "600109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Nicola",
+        "FR": "Nicola",
+        "DE": "Nicola",
+        "ES": "Nicola",
+        "PT": "Nicola",
+        "IT": "Nicola",
+        "RU": "Nicola",
+        "ZH": "Nicola",
+        "AR": "Nicola"
+       },
+       "lastName": {
+        "EN": "Madejczyk",
+        "FR": "Madejczyk",
+        "DE": "Madejczyk",
+        "ES": "Madejczyk",
+        "PT": "Madejczyk",
+        "IT": "Madejczyk",
+        "RU": "Madejczyk",
+        "ZH": "Madejczyk",
+        "AR": "Madejczyk"
+       },
+       "name": {
+        "EN": "Nicola Madejczyk",
+        "FR": "Nicola Madejczyk",
+        "DE": "Nicola Madejczyk",
+        "ES": "Nicola Madejczyk",
+        "PT": "Nicola Madejczyk",
+        "IT": "Nicola Madejczyk",
+        "RU": "Nicola Madejczyk",
+        "ZH": "Nicola Madejczyk",
+        "AR": "Nicola Madejczyk"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquante",
+        "DE": "Stürmerin",
+        "ES": "Delantera",
+        "PT": "Avançada",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "FORWARD",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Madejczyk",
+        "FR": "Madejczyk",
+        "DE": "Madejczyk",
+        "ES": "Madejczyk",
+        "PT": "Madejczyk",
+        "IT": "Madejczyk",
+        "RU": "Madejczyk",
+        "ZH": "Madejczyk",
+        "AR": "Madejczyk"
+       }
+      }
+     },
+     "teamId": "600109",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 25,
+      "second": 29
+     }
+    }
+   ]
   },
   "referees": [
    {
@@ -1462,168 +1972,6 @@
       "RU": "Ассистент рефери 2",
       "ZH": "Assistant referee two",
       "AR": "الحكم المساعد الثاني"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250082089.jpg"
-    },
-    "person": {
-     "countryCode": "ITA",
-     "gender": "FEMALE",
-     "id": "250082089",
-     "translations": {
-      "countryName": {
-       "EN": "Italy",
-       "FR": "Italie",
-       "DE": "Italien",
-       "ES": "Italia",
-       "PT": "Itália",
-       "IT": "Italia",
-       "RU": "Италия",
-       "ZH": "意大利",
-       "AR": "إيطاليا"
-      },
-      "firstName": {
-       "EN": "Maria",
-       "FR": "Maria",
-       "DE": "Maria",
-       "ES": "Maria",
-       "PT": "Maria",
-       "IT": "Maria",
-       "RU": "Maria",
-       "ZH": "Maria",
-       "AR": "Maria"
-      },
-      "lastName": {
-       "EN": "Marotta",
-       "FR": "Marotta",
-       "DE": "Marotta",
-       "ES": "Marotta",
-       "PT": "Marotta",
-       "IT": "Marotta",
-       "RU": "Marotta",
-       "ZH": "Marotta",
-       "AR": "Marotta"
-      },
-      "name": {
-       "EN": "Maria Marotta",
-       "FR": "Maria Marotta",
-       "DE": "Maria Marotta",
-       "ES": "Maria Marotta",
-       "PT": "Maria Marotta",
-       "IT": "Maria Marotta",
-       "RU": "Мария Маротта",
-       "ZH": "Maria Marotta",
-       "AR": "Maria Marotta"
-      },
-      "shortName": {
-       "EN": "Marotta",
-       "FR": "Marotta",
-       "DE": "Marotta",
-       "ES": "Marotta",
-       "PT": "Marotta",
-       "IT": "Marotta",
-       "RU": "Маротта",
-       "ZH": "Marotta",
-       "AR": "Marotta"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/271684.jpg"
-    },
-    "person": {
-     "countryCode": "ROU",
-     "gender": "FEMALE",
-     "id": "271684",
-     "translations": {
-      "countryName": {
-       "EN": "Romania",
-       "FR": "Roumanie",
-       "DE": "Rumänien",
-       "ES": "Rumanía",
-       "PT": "Roménia",
-       "IT": "Romania",
-       "RU": "Румыния",
-       "ZH": "罗马尼亚",
-       "AR": "رومانيا"
-      },
-      "firstName": {
-       "EN": "Floarea Cristina",
-       "FR": "Floarea Cristina",
-       "DE": "Floarea Cristina",
-       "ES": "Floarea Cristina",
-       "PT": "Floarea Cristina",
-       "IT": "Floarea Cristina",
-       "RU": "Floarea Cristina",
-       "ZH": "Floarea Cristina",
-       "AR": "Floarea Cristina"
-      },
-      "lastName": {
-       "EN": "Babadac",
-       "FR": "Babadac",
-       "DE": "Babadac",
-       "ES": "Babadac",
-       "PT": "Babadac",
-       "IT": "Babadac",
-       "RU": "Babadac",
-       "ZH": "Babadac-Ionescu",
-       "AR": "Babadac"
-      },
-      "name": {
-       "EN": "Floarea Babadac",
-       "FR": "Floarea Babadac",
-       "DE": "Floarea Babadac",
-       "ES": "Floarea Babadac",
-       "PT": "Floarea Babadac",
-       "IT": "Floarea Babadac",
-       "RU": "Флоаря Бабадак",
-       "ZH": "Floarea Cristina Babadac",
-       "AR": "Floarea Babadac"
-      },
-      "shortName": {
-       "EN": "Babadac",
-       "FR": "Babadac",
-       "DE": "Babadac",
-       "ES": "Babadac",
-       "PT": "Babadac",
-       "IT": "Babadac",
-       "RU": "Бабадак",
-       "ZH": "Babadac",
-       "AR": "Babadac"
-      }
-     }
-    },
-    "role": "REFEREE_OBSERVER",
-    "translations": {
-     "roleName": {
-      "EN": "Referee Observer",
-      "FR": "Observateur ou observatrice d'arbitre",
-      "DE": "Schiedsrichterbeobachterin",
-      "ES": "Observadora arbitral",
-      "PT": "Observadora de Arbitragem",
-      "IT": "Osservatrice arbitrale",
-      "RU": "Судейский наблюдатель",
-      "ZH": "Referee observer",
-      "AR": "مراقب الحكم"
      }
     }
    },
@@ -1710,6 +2058,87 @@
    },
    {
     "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250077835.jpg"
+    },
+    "person": {
+     "countryCode": "SWE",
+     "gender": "FEMALE",
+     "id": "250077835",
+     "translations": {
+      "countryName": {
+       "EN": "Sweden",
+       "FR": "Suède",
+       "DE": "Schweden",
+       "ES": "Suecia",
+       "PT": "Suécia",
+       "IT": "Svezia",
+       "RU": "Швеция",
+       "ZH": "瑞典",
+       "AR": "السويد"
+      },
+      "firstName": {
+       "EN": "Lovisa",
+       "FR": "Lovisa",
+       "DE": "Lovisa",
+       "ES": "Lovisa",
+       "PT": "Lovisa",
+       "IT": "Lovisa",
+       "RU": "Lovisa",
+       "ZH": "Lovisa",
+       "AR": "Lovisa"
+      },
+      "lastName": {
+       "EN": "Johansson",
+       "FR": "Johansson",
+       "DE": "Johansson",
+       "ES": "Johansson",
+       "PT": "Johansson",
+       "IT": "Johansson",
+       "RU": "Johansson",
+       "ZH": "Johansson",
+       "AR": "Johansson"
+      },
+      "name": {
+       "EN": "Lovisa Johansson",
+       "FR": "Lovisa Johansson",
+       "DE": "Lovisa Johansson",
+       "ES": "Lovisa Johansson",
+       "PT": "Lovisa Johansson",
+       "IT": "Lovisa Johansson",
+       "RU": "Ловиса Юханссон",
+       "ZH": "Lovisa Johansson",
+       "AR": "Lovisa Johansson"
+      },
+      "shortName": {
+       "EN": "Johansson",
+       "FR": "Johansson",
+       "DE": "Johansson",
+       "ES": "Johansson",
+       "PT": "Johansson",
+       "IT": "Johansson",
+       "RU": "Юханссон",
+       "ZH": "Johansson",
+       "AR": "Johansson"
+      }
+     }
+    },
+    "role": "FOURTH_OFFICIAL",
+    "translations": {
+     "roleName": {
+      "EN": "Fourth Official",
+      "FR": "Quatrième officiel ou officielle",
+      "DE": "Vierte Offizielle",
+      "ES": "Cuarta árbitra",
+      "PT": "Quarta Árbitra",
+      "IT": "Quarto ufficiale",
+      "RU": "Четвертый рефери",
+      "ZH": "Fourth official",
+      "AR": "المسؤول الرابع"
+     }
+    }
+   },
+   {
+    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/50099461.jpg"
     },
     "person": {
@@ -1791,82 +2220,163 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250077835.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/271684.jpg"
     },
     "person": {
-     "countryCode": "SWE",
+     "countryCode": "ROU",
      "gender": "FEMALE",
-     "id": "250077835",
+     "id": "271684",
      "translations": {
       "countryName": {
-       "EN": "Sweden",
-       "FR": "Suède",
-       "DE": "Schweden",
-       "ES": "Suecia",
-       "PT": "Suécia",
-       "IT": "Svezia",
-       "RU": "Швеция",
-       "ZH": "瑞典",
-       "AR": "السويد"
+       "EN": "Romania",
+       "FR": "Roumanie",
+       "DE": "Rumänien",
+       "ES": "Rumanía",
+       "PT": "Roménia",
+       "IT": "Romania",
+       "RU": "Румыния",
+       "ZH": "罗马尼亚",
+       "AR": "رومانيا"
       },
       "firstName": {
-       "EN": "Lovisa",
-       "FR": "Lovisa",
-       "DE": "Lovisa",
-       "ES": "Lovisa",
-       "PT": "Lovisa",
-       "IT": "Lovisa",
-       "RU": "Lovisa",
-       "ZH": "Lovisa",
-       "AR": "Lovisa"
+       "EN": "Floarea Cristina",
+       "FR": "Floarea Cristina",
+       "DE": "Floarea Cristina",
+       "ES": "Floarea Cristina",
+       "PT": "Floarea Cristina",
+       "IT": "Floarea Cristina",
+       "RU": "Floarea Cristina",
+       "ZH": "Floarea Cristina",
+       "AR": "Floarea Cristina"
       },
       "lastName": {
-       "EN": "Johansson",
-       "FR": "Johansson",
-       "DE": "Johansson",
-       "ES": "Johansson",
-       "PT": "Johansson",
-       "IT": "Johansson",
-       "RU": "Johansson",
-       "ZH": "Johansson",
-       "AR": "Johansson"
+       "EN": "Babadac",
+       "FR": "Babadac",
+       "DE": "Babadac",
+       "ES": "Babadac",
+       "PT": "Babadac",
+       "IT": "Babadac",
+       "RU": "Babadac",
+       "ZH": "Babadac-Ionescu",
+       "AR": "Babadac"
       },
       "name": {
-       "EN": "Lovisa Johansson",
-       "FR": "Lovisa Johansson",
-       "DE": "Lovisa Johansson",
-       "ES": "Lovisa Johansson",
-       "PT": "Lovisa Johansson",
-       "IT": "Lovisa Johansson",
-       "RU": "Ловиса Юханссон",
-       "ZH": "Lovisa Johansson",
-       "AR": "Lovisa Johansson"
+       "EN": "Floarea Babadac",
+       "FR": "Floarea Babadac",
+       "DE": "Floarea Babadac",
+       "ES": "Floarea Babadac",
+       "PT": "Floarea Babadac",
+       "IT": "Floarea Babadac",
+       "RU": "Флоаря Бабадак",
+       "ZH": "Floarea Cristina Babadac",
+       "AR": "Floarea Babadac"
       },
       "shortName": {
-       "EN": "Johansson",
-       "FR": "Johansson",
-       "DE": "Johansson",
-       "ES": "Johansson",
-       "PT": "Johansson",
-       "IT": "Johansson",
-       "RU": "Юханссон",
-       "ZH": "Johansson",
-       "AR": "Johansson"
+       "EN": "Babadac",
+       "FR": "Babadac",
+       "DE": "Babadac",
+       "ES": "Babadac",
+       "PT": "Babadac",
+       "IT": "Babadac",
+       "RU": "Бабадак",
+       "ZH": "Babadac",
+       "AR": "Babadac"
       }
      }
     },
-    "role": "FOURTH_OFFICIAL",
+    "role": "REFEREE_OBSERVER",
     "translations": {
      "roleName": {
-      "EN": "Fourth Official",
-      "FR": "Quatrième officiel ou officielle",
-      "DE": "Vierte Offizielle",
-      "ES": "Cuarta árbitra",
-      "PT": "Quarta Árbitra",
-      "IT": "Quarto ufficiale",
-      "RU": "Четвертый рефери",
-      "ZH": "Fourth official",
-      "AR": "المسؤول الرابع"
+      "EN": "Referee Observer",
+      "FR": "Observateur ou observatrice d'arbitre",
+      "DE": "Schiedsrichterbeobachterin",
+      "ES": "Observadora arbitral",
+      "PT": "Observadora de Arbitragem",
+      "IT": "Osservatrice arbitrale",
+      "RU": "Судейский наблюдатель",
+      "ZH": "Referee observer",
+      "AR": "مراقب الحكم"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250082089.jpg"
+    },
+    "person": {
+     "countryCode": "ITA",
+     "gender": "FEMALE",
+     "id": "250082089",
+     "translations": {
+      "countryName": {
+       "EN": "Italy",
+       "FR": "Italie",
+       "DE": "Italien",
+       "ES": "Italia",
+       "PT": "Itália",
+       "IT": "Italia",
+       "RU": "Италия",
+       "ZH": "意大利",
+       "AR": "إيطاليا"
+      },
+      "firstName": {
+       "EN": "Maria",
+       "FR": "Maria",
+       "DE": "Maria",
+       "ES": "Maria",
+       "PT": "Maria",
+       "IT": "Maria",
+       "RU": "Maria",
+       "ZH": "Maria",
+       "AR": "Maria"
+      },
+      "lastName": {
+       "EN": "Marotta",
+       "FR": "Marotta",
+       "DE": "Marotta",
+       "ES": "Marotta",
+       "PT": "Marotta",
+       "IT": "Marotta",
+       "RU": "Marotta",
+       "ZH": "Marotta",
+       "AR": "Marotta"
+      },
+      "name": {
+       "EN": "Maria Marotta",
+       "FR": "Maria Marotta",
+       "DE": "Maria Marotta",
+       "ES": "Maria Marotta",
+       "PT": "Maria Marotta",
+       "IT": "Maria Marotta",
+       "RU": "Мария Маротта",
+       "ZH": "Maria Marotta",
+       "AR": "Maria Marotta"
+      },
+      "shortName": {
+       "EN": "Marotta",
+       "FR": "Marotta",
+       "DE": "Marotta",
+       "ES": "Marotta",
+       "PT": "Marotta",
+       "IT": "Marotta",
+       "RU": "Маротта",
+       "ZH": "Marotta",
+       "AR": "Marotta"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
      }
     }
    }
@@ -1987,6 +2497,16 @@
     }
    }
   },
+  "score": {
+   "regular": {
+    "away": 0,
+    "home": 2
+   },
+   "total": {
+    "away": 0,
+    "home": 2
+   }
+  },
   "seasonYear": "2027",
   "sessionNumber": 3,
   "stadium": {
@@ -2081,7 +2601,20 @@
     }
    }
   },
-  "status": "UPCOMING",
+  "status": "LIVE",
+  "translations": {
+   "phaseName": {
+    "EN": "Second half",
+    "FR": "Deuxième période",
+    "DE": "Zweite Halbzeit",
+    "ES": "Segunda parte",
+    "PT": "Segunda parte",
+    "IT": "Secondo tempo",
+    "RU": "Второй тайм",
+    "ZH": "下半场",
+    "AR": "الشوط الثاني"
+   }
+  },
   "type": "GROUP_STAGE"
  }
 ]
