@@ -1,369 +1,337 @@
 [
  {
   "awayTeam": {
-   "associationId": "200057",
-   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/HUN.svg",
-   "bigLogoUrl": "https://img.uefa.com/imgml/flags/700x700/HUN.png",
+   "associationId": "200039",
+   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/ENG.svg",
+   "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2605445.png",
    "confederationType": "UEFA",
-   "countryCode": "HUN",
-   "id": "600057",
+   "countryCode": "ENG",
+   "id": "2605445",
    "idProvider": "FAME",
-   "internationalName": "Hungary",
+   "internationalName": "Man City",
    "isPlaceHolder": false,
-   "logoUrl": "https://img.uefa.com/imgml/flags/70x70/HUN.png",
-   "mediumLogoUrl": "https://img.uefa.com/imgml/flags/240x240/HUN.png",
-   "organizationId": "200057",
-   "teamCode": "HUN",
-   "teamTypeDetail": "NATIONAL_WOMEN_U19",
+   "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2605445.png",
+   "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2605445.png",
+   "organizationId": "252919",
+   "teamCode": "MCI",
+   "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
    "translations": {
     "countryName": {
-     "EN": "Hungary",
-     "FR": "Hongrie",
-     "DE": "Ungarn",
-     "ES": "Hungría",
-     "PT": "Hungria",
-     "IT": "Ungheria",
-     "RU": "Венгрия",
-     "ZH": "匈牙利",
-     "AR": "المجر"
+     "EN": "England",
+     "FR": "Angleterre",
+     "DE": "England",
+     "ES": "Inglaterra",
+     "PT": "Inglaterra",
+     "IT": "Inghilterra",
+     "RU": "Англия",
+     "ZH": "英格兰",
+     "AR": "إنجلترا"
     },
     "displayName": {
-     "EN": "Hungary",
-     "FR": "Hongrie",
-     "DE": "Ungarn",
-     "ES": "Hungría",
-     "PT": "Hungria",
-     "IT": "Ungheria",
-     "RU": "Венгрия",
-     "ZH": "匈牙利",
-     "AR": "Hungary"
+     "EN": "Man City",
+     "FR": "Man City",
+     "DE": "Man City",
+     "ES": "Man City",
+     "PT": "Man City",
+     "IT": "Man City",
+     "RU": "Манчестер Сити",
+     "ZH": "曼城",
+     "AR": "Man City"
     },
     "displayOfficialName": {
-     "EN": "Hungary",
-     "FR": "Hongrie",
-     "DE": "Ungarn",
-     "ES": "Hungría",
-     "PT": "Hungria",
-     "IT": "Ungheria",
-     "RU": "Венгрия",
-     "ZH": "匈牙利",
-     "AR": "Hungary"
+     "EN": "Manchester City",
+     "FR": "Manchester City",
+     "DE": "Manchester City",
+     "ES": "Manchester City",
+     "PT": "Manchester City",
+     "IT": "Manchester City",
+     "RU": "Манчестер Сити",
+     "ZH": "曼城",
+     "AR": "Manchester City"
     },
     "displayTeamCode": {
-     "EN": "HUN",
-     "FR": "HUN",
-     "DE": "HUN",
-     "ES": "HUN",
-     "PT": "HUN",
-     "IT": "HUN",
-     "RU": "HUN",
-     "ZH": "HUN",
-     "AR": "HUN"
+     "EN": "MCI",
+     "FR": "MCI",
+     "DE": "MCI",
+     "ES": "MCI",
+     "PT": "MCI",
+     "IT": "MCI",
+     "RU": "MCI",
+     "ZH": "MCI",
+     "AR": "MCI"
     },
     "shortName": {
-     "EN": "MLSZ",
-     "FR": "MLSZ",
-     "DE": "MLSZ",
-     "ES": "MLSZ",
-     "PT": "MLSZ",
-     "IT": "MLSZ",
-     "RU": "MLSZ",
-     "ZH": "MLSZ",
-     "AR": "MLSZ"
+     "EN": "Man City",
+     "FR": "Man City",
+     "DE": "Man City",
+     "ES": "Man City",
+     "PT": "Man City",
+     "IT": "Man City",
+     "RU": "Манчестер Сити",
+     "ZH": "曼城",
+     "AR": "Man. City"
     }
    },
-   "typeIsNational": true,
-   "typeTeam": "NATIONAL"
+   "typeIsNational": false,
+   "typeTeam": "DOMESTIC"
   },
+  "behindClosedDoors": false,
   "competition": {
    "age": "YOUTH",
-   "code": "WU19",
-   "id": "25",
+   "code": "UYL",
+   "id": "2008",
    "images": {
-    "FULL_LOGO": "https://img.uefa.com/imgml/uefacom/elements/logos/competitions/color/full/25.svg"
+    "FULL_LOGO": "https://img.uefa.com/imgml/uefacom/elements/logos/competitions/color/full/2008.svg"
    },
    "metaData": {
-    "name": "European Women's Under-19 Championship"
+    "name": "UEFA Youth League"
    },
    "region": "CONTINENTAL",
-   "sex": "FEMALE",
+   "sex": "MALE",
    "sportsType": "FOOTBALL",
-   "teamCategory": "NATIONAL",
+   "teamCategory": "CLUB",
    "translations": {
     "name": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     },
     "prequalifyingName": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     },
     "qualifyingName": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     },
     "shortName": {},
     "tournamentName": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     }
    },
    "type": "CUP"
   },
-  "competitionPhase": "QUALIFYING",
-  "condition": {
-   "pitchCondition": "EXCELLENT",
-   "temperature": -2,
-   "translations": {
-    "pitchConditionName": {
-     "EN": "excellent",
-     "FR": "impeccable",
-     "DE": "exzellent",
-     "ES": "excelente",
-     "PT": "excelente",
-     "IT": "eccellente",
-     "RU": "превосходное",
-     "ZH": "非常好",
-     "AR": "ممتاز"
-    },
-    "weatherConditionName": {
-     "EN": "Cloudy",
-     "FR": "nuageux",
-     "DE": "bewölkt",
-     "ES": "Nublado",
-     "PT": "Nublado",
-     "IT": "Nuvoloso",
-     "RU": "Облачно",
-     "ZH": "多云",
-     "AR": "غائم"
-    }
-   },
-   "weatherCondition": "CLOUDY"
-  },
+  "competitionPhase": "TOURNAMENT",
   "group": {
-   "competitionId": "25",
-   "id": "2014236",
-   "league": {
-    "competitionId": "25",
-    "id": "134",
-    "metaData": {
-     "leagueName": "League B",
-     "leagueShortName": "LB"
-    },
-    "order": 2,
-    "phase": "QUALIFYING",
-    "roundId": "2002283",
-    "seasonYear": "2027",
-    "translations": {
-     "name": {
-      "EN": "League B",
-      "FR": "Ligue B",
-      "DE": "Liga B",
-      "ES": "Liga B",
-      "PT": "Liga B",
-      "IT": "Lega B",
-      "RU": "Лига B",
-      "ZH": "League B",
-      "AR": "المستوى الثاني"
-     },
-     "shortName": {
-      "EN": "LB",
-      "FR": "LB",
-      "DE": "LB",
-      "ES": "LB",
-      "PT": "LB",
-      "IT": "LB",
-      "RU": "B",
-      "ZH": "LB",
-      "AR": "ب"
-     }
-    }
-   },
+   "competitionId": "2008",
+   "id": "2014112",
    "metaData": {
-    "groupName": "Group B5",
-    "groupShortName": "GrpB5"
+    "groupName": "League Phase",
+    "groupShortName": "LP"
    },
-   "order": 12,
-   "phase": "QUALIFYING",
-   "roundId": "2002283",
+   "order": 1,
+   "phase": "TOURNAMENT",
+   "roundId": "2002265",
    "seasonYear": "2027",
    "teams": [
-    "600081",
-    "600082",
-    "656556",
-    "600057"
+    "2610782",
+    "2611772",
+    "2606419",
+    "2613279",
+    "2605449",
+    "2607408",
+    "2606417",
+    "2613251",
+    "2605443",
+    "2605444",
+    "2609209",
+    "2602410",
+    "2605447",
+    "2605448",
+    "2605445",
+    "2609007",
+    "2605545",
+    "2609686",
+    "2605462",
+    "2605460",
+    "2613260",
+    "2614479",
+    "2610551",
+    "2606429",
+    "2613242",
+    "2614052",
+    "2605454",
+    "2605532",
+    "2612814",
+    "2607378",
+    "2605453",
+    "2606420",
+    "2605456",
+    "2609631",
+    "2605450",
+    "2606483"
    ],
-   "teamsQualifiedNumber": 1,
+   "teamsQualifiedNumber": 22,
    "translations": {
     "name": {
-     "EN": "Group B5",
-     "FR": "Groupe B5",
-     "DE": "Gruppe B5",
-     "ES": "Grupo B5",
-     "PT": "Grupo B5",
-     "IT": "Gruppo B5",
-     "RU": "Группа B5",
-     "ZH": "Group B5",
-     "AR": "المجموعة B5"
+     "EN": "League Phase",
+     "FR": "League Phase",
+     "DE": "League Phase",
+     "ES": "League Phase",
+     "PT": "League Phase",
+     "IT": "League Phase",
+     "RU": "League Phase",
+     "ZH": "League Phase",
+     "AR": "League Phase"
     },
     "shortName": {
-     "EN": "B5",
-     "FR": "B5",
-     "DE": "B5",
-     "ES": "B5",
-     "PT": "B5",
-     "IT": "B5",
-     "RU": "B5",
-     "ZH": "B5",
-     "AR": "B5"
+     "EN": "LP",
+     "FR": "LP",
+     "DE": "LP",
+     "ES": "LP",
+     "PT": "LP",
+     "IT": "LP",
+     "RU": "LP",
+     "ZH": "LP",
+     "AR": "LP"
     }
    },
    "type": "STANDARD"
   },
   "homeTeam": {
-   "associationId": "256556",
-   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/EST.svg",
-   "bigLogoUrl": "https://img.uefa.com/imgml/flags/700x700/EST.png",
+   "associationId": "200122",
+   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/ESP.svg",
+   "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2605447.png",
    "confederationType": "UEFA",
-   "countryCode": "EST",
-   "id": "656556",
+   "countryCode": "ESP",
+   "id": "2605447",
    "idProvider": "FAME",
-   "internationalName": "Estonia",
+   "internationalName": "Barcelona",
    "isPlaceHolder": false,
-   "logoUrl": "https://img.uefa.com/imgml/flags/70x70/EST.png",
-   "mediumLogoUrl": "https://img.uefa.com/imgml/flags/240x240/EST.png",
-   "organizationId": "256556",
-   "teamCode": "EST",
-   "teamTypeDetail": "NATIONAL_WOMEN_U19",
+   "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2605447.png",
+   "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2605447.png",
+   "organizationId": "250080",
+   "teamCode": "BAR",
+   "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
    "translations": {
     "countryName": {
-     "EN": "Estonia",
-     "FR": "Estonie",
-     "DE": "Estland",
-     "ES": "Estonia",
-     "PT": "Estónia",
-     "IT": "Estonia",
-     "RU": "Эстония",
-     "ZH": "爱沙尼亚",
-     "AR": "إستونيا"
+     "EN": "Spain",
+     "FR": "Espagne",
+     "DE": "Spanien",
+     "ES": "España",
+     "PT": "Espanha",
+     "IT": "Spagna",
+     "RU": "Испания",
+     "ZH": "西班牙",
+     "AR": "إسبانيا"
     },
     "displayName": {
-     "EN": "Estonia",
-     "FR": "Estonie",
-     "DE": "Estland",
-     "ES": "Estonia",
-     "PT": "Estónia",
-     "IT": "Estonia",
-     "RU": "Эстония",
-     "ZH": "爱沙尼亚",
-     "AR": "Estonia"
+     "EN": "Barcelona",
+     "FR": "Barcelona",
+     "DE": "Barcelona",
+     "ES": "Barcelona",
+     "PT": "Barcelona",
+     "IT": "Barcelona",
+     "RU": "Барселона",
+     "ZH": "巴塞罗那",
+     "AR": "Barcelona"
     },
     "displayOfficialName": {
-     "EN": "Estonia",
-     "FR": "Estonie",
-     "DE": "Estland",
-     "ES": "Estonia",
-     "PT": "Estónia",
-     "IT": "Estonia",
-     "RU": "Эстония",
-     "ZH": "爱沙尼亚",
-     "AR": "Estonia"
+     "EN": "FC Barcelona",
+     "FR": "FC Barcelona",
+     "DE": "FC Barcelona",
+     "ES": "FC Barcelona",
+     "PT": "FC Barcelona",
+     "IT": "FC Barcelona",
+     "RU": "Барселона",
+     "ZH": "巴塞罗那",
+     "AR": "FC Barcelona"
     },
     "displayTeamCode": {
-     "EN": "EST",
-     "FR": "EST",
-     "DE": "EST",
-     "ES": "EST",
-     "PT": "EST",
-     "IT": "EST",
-     "RU": "EST",
-     "ZH": "EST",
-     "AR": "EST"
+     "EN": "BAR",
+     "FR": "BAR",
+     "DE": "BAR",
+     "ES": "BAR",
+     "PT": "BAR",
+     "IT": "BAR",
+     "RU": "BAR",
+     "ZH": "BAR",
+     "AR": "BAR"
     },
     "shortName": {
-     "EN": "EJL",
-     "FR": "EJL",
-     "DE": "EJL",
-     "ES": "EJL",
-     "PT": "EJL",
-     "IT": "EJL",
-     "RU": "EJL",
-     "ZH": "EJL",
-     "AR": "EJL"
+     "EN": "Barcelona",
+     "FR": "Barcelona",
+     "DE": "Barcelona",
+     "ES": "Barcelona",
+     "PT": "Barcelona",
+     "IT": "Barcelona",
+     "RU": "Барселона",
+     "ZH": "巴塞罗那",
+     "AR": "Barcelona"
     }
    },
-   "typeIsNational": true,
-   "typeTeam": "NATIONAL"
+   "typeIsNational": false,
+   "typeTeam": "DOMESTIC"
   },
-  "id": "2048467",
+  "id": "2049896",
   "kickOffTime": {
-   "date": "2026-12-05",
-   "dateTime": "2026-12-05T11:00:00Z",
+   "date": "2026-12-08",
+   "dateTime": "2026-12-08T11:00:00Z",
    "utcOffsetInHours": 1
   },
-  "lineupStatus": "TACTICAL_AVAILABLE",
+  "lineupStatus": "NOT_AVAILABLE",
   "matchday": {
-   "competitionId": "25",
-   "dateFrom": "2026-10-12T06:00:00+0000",
-   "dateTo": "2026-12-05T22:59:59+0000",
-   "format": "PENALTIES_WITHOUT_EXTRA_TIME",
-   "id": "36706",
-   "longName": "Matchday 3",
-   "name": "MD3",
-   "phase": "QUALIFYING",
-   "roundId": "2002283",
+   "competitionId": "2008",
+   "dateFrom": "2026-12-08T07:00:00+0000",
+   "dateTo": "2026-12-09T22:59:59+0000",
+   "format": "REGULAR",
+   "id": "36668",
+   "longName": "Matchday 6",
+   "name": "MD6",
+   "phase": "TOURNAMENT",
+   "roundId": "2002265",
    "seasonYear": "2027",
-   "sequenceNumber": "3",
+   "sequenceNumber": "6",
    "translations": {
     "longName": {
-     "EN": "Matchday 3",
-     "FR": "Journée 3",
-     "DE": "Spieltag 3",
-     "ES": "Jornada 3",
-     "PT": "Jornada 3",
-     "IT": "Giornata 3",
-     "RU": "Тур 3",
-     "ZH": "比赛日 3",
-     "AR": "الجولة 3"
+     "EN": "Matchday 6",
+     "FR": "Journée 6",
+     "DE": "Spieltag 6",
+     "ES": "Jornada 6",
+     "PT": "Jornada 6",
+     "IT": "Giornata 6",
+     "RU": "Тур 6",
+     "ZH": "比赛日 6",
+     "AR": "الجولة 6"
     },
     "name": {
-     "EN": "MD 3",
-     "FR": "J 3",
-     "DE": "ST 3",
-     "ES": "JOR 3",
-     "PT": "J 3",
-     "IT": "G 3",
-     "RU": "Тур 3",
-     "ZH": "比赛日 3",
-     "AR": "MD 3"
+     "EN": "MD 6",
+     "FR": "J 6",
+     "DE": "ST 6",
+     "ES": "JOR 6",
+     "PT": "J 6",
+     "IT": "G 6",
+     "RU": "Тур 6",
+     "ZH": "比赛日 6",
+     "AR": "MD 6"
     }
    },
    "type": "MATCHDAY"
@@ -371,67 +339,67 @@
   "referees": [
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250082339.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/1908619.jpg"
     },
     "person": {
-     "countryCode": "NED",
+     "countryCode": "CYP",
      "gender": "MALE",
-     "id": "250082339",
+     "id": "1908619",
      "translations": {
       "countryName": {
-       "EN": "Netherlands",
-       "FR": "Pays-Bas",
-       "DE": "Niederlande",
-       "ES": "Holanda",
-       "PT": "Holanda",
-       "IT": "Olanda",
-       "RU": "Нидерланды",
-       "ZH": "荷兰",
-       "AR": "هولندا"
+       "EN": "Cyprus",
+       "FR": "Chypre",
+       "DE": "Zypern",
+       "ES": "Chipre",
+       "PT": "Chipre",
+       "IT": "Cipro",
+       "RU": "Кипр",
+       "ZH": "塞浦路斯",
+       "AR": "قبرص"
       },
       "firstName": {
-       "EN": "Tammo",
-       "FR": "Tammo",
-       "DE": "Tammo",
-       "ES": "Tammo",
-       "PT": "Tammo",
-       "IT": "Tammo",
-       "RU": "Tammo",
-       "ZH": "Tammo",
-       "AR": "تامو "
+       "EN": "George",
+       "FR": "George",
+       "DE": "George",
+       "ES": "George",
+       "PT": "George",
+       "IT": "George",
+       "RU": "George",
+       "ZH": "George",
+       "AR": "جورج "
       },
       "lastName": {
-       "EN": "Beishuizen",
-       "FR": "Beishuizen",
-       "DE": "Beishuizen",
-       "ES": "Beishuizen",
-       "PT": "Beishuizen",
-       "IT": "Beishuizen",
-       "RU": "Beishuizen",
-       "ZH": "Beishuizen",
-       "AR": "بيشوزن"
+       "EN": "Fantaros",
+       "FR": "Fantaros",
+       "DE": "Fantaros",
+       "ES": "Fantaros",
+       "PT": "Fantaros",
+       "IT": "Fantaros",
+       "RU": "Fantaros",
+       "ZH": "Fantaros",
+       "AR": "فانتاروس"
       },
       "name": {
-       "EN": "Tammo Beishuizen",
-       "FR": "Tammo Beishuizen",
-       "DE": "Tammo Beishuizen",
-       "ES": "Tammo Beishuizen",
-       "PT": "Tammo Beishuizen",
-       "IT": "Tammo Beishuizen",
-       "RU": "Таммо Бейсхейзен",
-       "ZH": "Tammo Beishuizen",
-       "AR": "تامو بيشوزن"
+       "EN": "George Fantaros",
+       "FR": "George Fantaros",
+       "DE": "George Fantaros",
+       "ES": "George Fantaros",
+       "PT": "George Fantaros",
+       "IT": "George Fantaros",
+       "RU": "Джордж Фантарос",
+       "ZH": "乔治·凡塔洛斯",
+       "AR": "جورج فانتاروس"
       },
       "shortName": {
-       "EN": "Beishuizen",
-       "FR": "Beishuizen",
-       "DE": "Beishuizen",
-       "ES": "Beishuizen",
-       "PT": "Beishuizen",
-       "IT": "Beishuizen",
-       "RU": "Бейсхейзен",
-       "ZH": "Beishuizen",
-       "AR": "بيشوزن"
+       "EN": "Fantaros",
+       "FR": "Fantaros",
+       "DE": "Fantaros",
+       "ES": "Fantaros",
+       "PT": "Fantaros",
+       "IT": "Fantaros",
+       "RU": "Фантарос",
+       "ZH": "凡塔洛斯",
+       "AR": "فانتاروس"
       }
      }
     },
@@ -449,411 +417,6 @@
       "AR": "مندوب UEFA"
      }
     }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/50026022.jpg"
-    },
-    "person": {
-     "countryCode": "UKR",
-     "gender": "FEMALE",
-     "id": "50026022",
-     "translations": {
-      "countryName": {
-       "EN": "Ukraine",
-       "FR": "Ukraine",
-       "DE": "Ukraine",
-       "ES": "Ucrania",
-       "PT": "Ucrânia",
-       "IT": "Ucraina",
-       "RU": "Украина",
-       "ZH": "乌克兰",
-       "AR": "أوكرانيا"
-      },
-      "firstName": {
-       "EN": "Iryna",
-       "FR": "Iryna",
-       "DE": "Iryna",
-       "ES": "Iryna",
-       "PT": "Iryna",
-       "IT": "Iryna",
-       "RU": "Ирина",
-       "ZH": "Iryna",
-       "AR": "Iryna"
-      },
-      "lastName": {
-       "EN": "Chaika",
-       "FR": "Chaika",
-       "DE": "Chaika",
-       "ES": "Chaika",
-       "PT": "Chaika",
-       "IT": "Chaika",
-       "RU": "Чайка",
-       "ZH": "Chaika",
-       "AR": "Chaika"
-      },
-      "name": {
-       "EN": "Iryna Chaika",
-       "FR": "Iryna Chaika",
-       "DE": "Iryna Chaika",
-       "ES": "Iryna Chaika",
-       "PT": "Iryna Chaika",
-       "IT": "Iryna Chaika",
-       "RU": "Ирина Чайка",
-       "ZH": "Iryna Chaika",
-       "AR": "Iryna Chaika"
-      },
-      "shortName": {
-       "EN": "Chaika",
-       "FR": "Chaika",
-       "DE": "Chaika",
-       "ES": "Chaika",
-       "PT": "Chaika",
-       "IT": "Chaika",
-       "RU": "Чайка",
-       "ZH": "Chaika",
-       "AR": "Chaika"
-      }
-     }
-    },
-    "role": "ASSISTANT_REFEREE_ONE",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Referees",
-      "FR": "Arbitres assistant(e)s",
-      "DE": "Schiedsrichterassistenten",
-      "ES": "Árbitros/as Asistentes",
-      "PT": "Árbitros(as) assistentes",
-      "IT": "Assistente arbitrale",
-      "RU": "Ассистенты рефери",
-      "ZH": "Assistant referees",
-      "AR": "الحكام المساعدون"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250216716.jpg"
-    },
-    "person": {
-     "countryCode": "UKR",
-     "gender": "FEMALE",
-     "id": "250216716",
-     "translations": {
-      "countryName": {
-       "EN": "Ukraine",
-       "FR": "Ukraine",
-       "DE": "Ukraine",
-       "ES": "Ucrania",
-       "PT": "Ucrânia",
-       "IT": "Ucraina",
-       "RU": "Украина",
-       "ZH": "乌克兰",
-       "AR": "أوكرانيا"
-      },
-      "firstName": {
-       "EN": "Veronika",
-       "FR": "Veronika",
-       "DE": "Veronika",
-       "ES": "Veronika",
-       "PT": "Veronika",
-       "IT": "Veronika",
-       "RU": "Вероника",
-       "ZH": "Veronika",
-       "AR": "Veronika"
-      },
-      "lastName": {
-       "EN": "Vasylchenko",
-       "FR": "Vasylchenko",
-       "DE": "Vasylchenko",
-       "ES": "Vasylchenko",
-       "PT": "Vasylchenko",
-       "IT": "Vasylchenko",
-       "RU": "Васильченко",
-       "ZH": "Vasylchenko",
-       "AR": "Vasylchenko"
-      },
-      "name": {
-       "EN": "Veronika Vasylchenko",
-       "FR": "Veronika Vasylchenko",
-       "DE": "Veronika Vasylchenko",
-       "ES": "Veronika Vasylchenko",
-       "PT": "Veronika Vasylchenko",
-       "IT": "Veronika Vasylchenko",
-       "RU": "Вероника Васильченко",
-       "ZH": "Veronika Vasylchenko",
-       "AR": "Veronika Vasylchenko"
-      },
-      "shortName": {
-       "EN": "Vasylchenko",
-       "FR": "Vasylchenko",
-       "DE": "Vasylchenko",
-       "ES": "Vasylchenko",
-       "PT": "Vasylchenko",
-       "IT": "Vasylchenko",
-       "RU": "Васильченко",
-       "ZH": "Vasylchenko",
-       "AR": "Vasylchenko"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/24181.jpg"
-    },
-    "person": {
-     "countryCode": "CRO",
-     "gender": "FEMALE",
-     "id": "24181",
-     "translations": {
-      "countryName": {
-       "EN": "Croatia",
-       "FR": "Croatie",
-       "DE": "Kroatien",
-       "ES": "Croacia",
-       "PT": "Croácia",
-       "IT": "Croazia",
-       "RU": "Хорватия",
-       "ZH": "克罗地亚",
-       "AR": "كرواتيا"
-      },
-      "firstName": {
-       "EN": "Snjezana",
-       "FR": "Snjezana",
-       "DE": "Snjezana",
-       "ES": "Snjezana",
-       "PT": "Snjezana",
-       "IT": "Snjezana",
-       "RU": "Snjezana",
-       "ZH": "Snjezana",
-       "AR": "Snjezana"
-      },
-      "lastName": {
-       "EN": "Focic",
-       "FR": "Focic",
-       "DE": "Focic",
-       "ES": "Focic",
-       "PT": "Focic",
-       "IT": "Focic",
-       "RU": "Focic",
-       "ZH": "Focic",
-       "AR": "Focic"
-      },
-      "name": {
-       "EN": "Snjezana Focic",
-       "FR": "Snjezana Focic",
-       "DE": "Snjezana Focic",
-       "ES": "Snjezana Focic",
-       "PT": "Snjezana Focic",
-       "IT": "Snjezana Focic",
-       "RU": "Снежана Фочич",
-       "ZH": "斯内詹纳·甫西奇",
-       "AR": "Snjezana Focic"
-      },
-      "shortName": {
-       "EN": "Focic",
-       "FR": "Focic",
-       "DE": "Focic",
-       "ES": "Focic",
-       "PT": "Focic",
-       "IT": "Focic",
-       "RU": "Фочич",
-       "ZH": "甫西奇",
-       "AR": "Focic"
-      }
-     }
-    },
-    "role": "REFEREE_OBSERVER",
-    "translations": {
-     "roleName": {
-      "EN": "Referee Observer",
-      "FR": "Observateur ou observatrice d'arbitre",
-      "DE": "Schiedsrichterbeobachterin",
-      "ES": "Observadora arbitral",
-      "PT": "Observadora de Arbitragem",
-      "IT": "Osservatrice arbitrale",
-      "RU": "Судейский наблюдатель",
-      "ZH": "Referee observer",
-      "AR": "مراقب الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250168133.jpg"
-    },
-    "person": {
-     "countryCode": "POR",
-     "gender": "FEMALE",
-     "id": "250168133",
-     "translations": {
-      "countryName": {
-       "EN": "Portugal",
-       "FR": "Portugal",
-       "DE": "Portugal",
-       "ES": "Portugal",
-       "PT": "Portugal",
-       "IT": "Portogallo",
-       "RU": "Португалия",
-       "ZH": "葡萄牙",
-       "AR": "البرتغال"
-      },
-      "firstName": {
-       "EN": "Cristiana",
-       "FR": "Cristiana",
-       "DE": "Cristiana",
-       "ES": "Cristiana",
-       "PT": "Cristiana",
-       "IT": "Cristiana",
-       "RU": "Криштиана",
-       "ZH": "Cristiana",
-       "AR": "Cristiana"
-      },
-      "lastName": {
-       "EN": "Moreira Costa",
-       "FR": "Moreira Costa",
-       "DE": "Moreira Costa",
-       "ES": "Moreira Costa",
-       "PT": "Moreira Costa",
-       "IT": "Moreira Costa",
-       "RU": "Кошта",
-       "ZH": "Moreira Costa",
-       "AR": "Moreira Costa"
-      },
-      "name": {
-       "EN": "Cristiana Moreira Costa",
-       "FR": "Cristiana Moreira Costa",
-       "DE": "Cristiana Moreira Costa",
-       "ES": "Cristiana Moreira Costa",
-       "PT": "Cristiana Moreira Costa",
-       "IT": "Cristiana Moreira Costa",
-       "RU": "Криштиана Кошта",
-       "ZH": "Cristiana Moreira Costa",
-       "AR": "Cristiana Moreira Costa"
-      },
-      "shortName": {
-       "EN": "Moreira Costa",
-       "FR": "Moreira Costa",
-       "DE": "Moreira Costa",
-       "ES": "Moreira Costa",
-       "PT": "Moreira Costa",
-       "IT": "Moreira Costa",
-       "RU": "Кошта",
-       "ZH": "Moreira Costa",
-       "AR": "Moreira Costa"
-      }
-     }
-    },
-    "role": "ASSISTANT_REFEREE_TWO",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Referee Two",
-      "FR": "2e arbitre assistant(e)",
-      "DE": "Schiedsrichterassistent zwei",
-      "ES": "Árbitro/a Asistente Dos",
-      "PT": "Árbitro(a)-assistente 2",
-      "IT": "Assistente arbitrale due",
-      "RU": "Ассистент рефери 2",
-      "ZH": "Assistant referee two",
-      "AR": "الحكم المساعد الثاني"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250176049.jpg"
-    },
-    "person": {
-     "countryCode": "POR",
-     "gender": "FEMALE",
-     "id": "250176049",
-     "translations": {
-      "countryName": {
-       "EN": "Portugal",
-       "FR": "Portugal",
-       "DE": "Portugal",
-       "ES": "Portugal",
-       "PT": "Portugal",
-       "IT": "Portogallo",
-       "RU": "Португалия",
-       "ZH": "葡萄牙",
-       "AR": "البرتغال"
-      },
-      "firstName": {
-       "EN": "Ines",
-       "FR": "Ines",
-       "DE": "Ines",
-       "ES": "Ines",
-       "PT": "Ines",
-       "IT": "Ines",
-       "RU": "Инеш",
-       "ZH": "Maria Ines",
-       "AR": "Ines"
-      },
-      "lastName": {
-       "EN": "Andrada",
-       "FR": "Andrada",
-       "DE": "Andrada",
-       "ES": "Andrada",
-       "PT": "Andrada",
-       "IT": "Andrada",
-       "RU": "Андрада",
-       "ZH": "Mota Paiva Andrada",
-       "AR": "Andrada"
-      },
-      "name": {
-       "EN": "Ines Andrada",
-       "FR": "Ines Andrada",
-       "DE": "Ines Andrada",
-       "ES": "Ines Andrada",
-       "PT": "Ines Andrada",
-       "IT": "Ines Andrada",
-       "RU": "Инеш Андрада",
-       "ZH": "Maria Ines Mota Paiva Andrada",
-       "AR": "Ines Andrada"
-      },
-      "shortName": {
-       "EN": "Ines Andrada",
-       "FR": "Ines Andrada",
-       "DE": "Ines Andrada",
-       "ES": "Ines Andrada",
-       "PT": "Ines Andrada",
-       "IT": "Ines Andrada",
-       "RU": "Андрада",
-       "ZH": "Mota Paiva Andrada",
-       "AR": "Ines Andrada"
-      }
-     }
-    },
-    "role": "FOURTH_OFFICIAL",
-    "translations": {
-     "roleName": {
-      "EN": "Fourth Official",
-      "FR": "Quatrième officiel ou officielle",
-      "DE": "Vierte Offizielle",
-      "ES": "Cuarta árbitra",
-      "PT": "Quarta Árbitra",
-      "IT": "Quarto ufficiale",
-      "RU": "Четвертый рефери",
-      "ZH": "Fourth official",
-      "AR": "المسؤول الرابع"
-     }
-    }
    }
   ],
   "round": {
@@ -862,208 +425,192 @@
    "benchPlayersCount": 9,
    "benchStaffCount": 11,
    "coefficientWinnerBonus": 0.0,
-   "competitionId": "25",
-   "dateFrom": "2026-10-05T06:00:00+0000",
-   "dateTo": "2026-12-05T22:59:59+0000",
+   "competitionId": "2008",
+   "dateFrom": "2026-09-08T06:00:00+0000",
+   "dateTo": "2026-12-09T22:59:59+0000",
    "fieldPlayersCount": 11,
-   "groupCount": 13,
-   "id": "2002283",
+   "groupCount": 1,
+   "id": "2002265",
    "metaData": {
-    "name": "Round 1",
-    "type": "QUALIFYING"
+    "name": "League Phase",
+    "type": "GROUP_STANDINGS"
    },
    "mode": "GROUP",
    "modeDetail": "GROUP",
    "orderInCompetition": 1,
-   "phase": "QUALIFYING",
+   "phase": "TOURNAMENT",
    "seasonYear": "2027",
+   "secondaryType": "GROUP_PHASE",
    "stadiumNameType": "OFFICIAL_NAME",
-   "standingsRankingFormulaId": "628",
    "status": "CURRENT",
    "substitutionCount": 5,
-   "teamCount": 52,
+   "teamCount": 36,
    "teams": [
-    "658836",
-    "658837",
-    "657157",
-    "657154",
-    "657155",
-    "600063",
-    "600020",
-    "600064",
-    "600065",
-    "600066",
-    "600144",
-    "600101",
-    "600147",
-    "600127",
-    "600128",
-    "600008",
-    "657419",
-    "600095",
-    "659205",
-    "600013",
-    "600057",
-    "656370",
-    "600058",
-    "600135",
-    "600039",
-    "600117",
-    "692853",
-    "656558",
-    "656557",
-    "600081",
-    "600082",
-    "600042",
-    "660618",
-    "600043",
-    "600088",
-    "600122",
-    "600002",
-    "600047",
-    "2608651",
-    "600049",
-    "651218",
-    "600109",
-    "665146",
-    "660094",
-    "657166",
-    "656556",
-    "657160",
-    "600033",
-    "600110",
-    "600035",
-    "657163",
-    "600113"
+    "2610782",
+    "2611772",
+    "2606419",
+    "2613279",
+    "2605449",
+    "2607408",
+    "2606417",
+    "2613251",
+    "2605443",
+    "2605444",
+    "2609209",
+    "2602410",
+    "2605447",
+    "2605448",
+    "2605445",
+    "2609007",
+    "2605545",
+    "2609686",
+    "2605462",
+    "2605460",
+    "2613260",
+    "2614479",
+    "2610551",
+    "2606429",
+    "2613242",
+    "2614052",
+    "2605454",
+    "2605532",
+    "2612814",
+    "2607378",
+    "2605453",
+    "2606420",
+    "2605456",
+    "2609631",
+    "2605450",
+    "2606483"
    ],
    "translations": {
     "abbreviation": {
-     "EN": "R1",
-     "FR": "1er tr.",
-     "DE": "R1",
-     "ES": "R1",
-     "PT": "R1",
-     "IT": "1TU",
-     "RU": "P1",
-     "ZH": "R1",
-     "AR": "جولة 1"
+     "EN": "LP",
+     "FR": "Ph. lig.",
+     "DE": "Ligaphase",
+     "ES": "FL",
+     "PT": "FL",
+     "IT": "FC",
+     "RU": "ОЭ",
+     "ZH": "LP",
+     "AR": "LP"
     },
     "name": {
-     "EN": "Round 1",
-     "FR": "Tour 1",
-     "DE": "Runde 1",
-     "ES": "Ronda 1",
-     "PT": "Ronda 1",
-     "IT": "Turno 1",
-     "RU": "Раунд 1",
-     "ZH": "Round 1",
-     "AR": "جولة 1"
+     "EN": "League phase",
+     "FR": "Phase de ligue",
+     "DE": "Ligaphase",
+     "ES": "Fase liga",
+     "PT": "Fase das Ligas",
+     "IT": "Fase campionato",
+     "RU": "Общий этап",
+     "ZH": "League phase",
+     "AR": "مرحلة الدوري"
     },
     "shortName": {
-     "EN": "Round 1",
-     "FR": "Tour 1",
-     "DE": "Runde 1",
-     "ES": "Ronda 1",
-     "PT": "Ronda 1",
-     "IT": "Turno 1",
-     "RU": "Раунд 1",
-     "ZH": "Round 1",
-     "AR": "جولة 1"
+     "EN": "League phase",
+     "FR": "Phase de ligue",
+     "DE": "Ligaphase",
+     "ES": "Fase liga",
+     "PT": "Fase das Ligas",
+     "IT": "Fase campionato",
+     "RU": "Общий этап",
+     "ZH": "League phase",
+     "AR": "مرحلة الدوري"
     }
    }
   },
   "seasonYear": "2027",
-  "sessionNumber": 4,
+  "sessionNumber": 1,
   "stadium": {
-   "address": "Szajkó u. 39.",
-   "capacity": 450,
+   "address": "Ciudad Deportiva Joan Gamper",
+   "capacity": 6089,
    "city": {
-    "countryCode": "HUN",
-    "id": "250000119",
+    "countryCode": "ESP",
+    "id": "50000438",
     "translations": {
      "name": {
-      "EN": "Telki",
-      "FR": "Telki",
-      "DE": "Telki",
-      "ES": "Telki",
-      "PT": "Telki",
-      "IT": "Telki",
-      "RU": "Тельки",
-      "ZH": "Telki",
-      "AR": "Telki"
+      "EN": "Sant Joan Despí",
+      "FR": "Sant Joan Despí",
+      "DE": "Sant Joan Despí",
+      "ES": "Sant Joan Despí",
+      "PT": "Sant Joan Despí",
+      "IT": "Sant Joan Despí",
+      "RU": "Сан-Жоан-Деспи",
+      "ZH": "Sant Joan Despí",
+      "AR": "Sant Joan Despí"
      }
     }
    },
-   "countryCode": "HUN",
+   "countryCode": "ESP",
    "geolocation": {
-    "latitude": 47.548262,
-    "longitude": 18.828421
+    "latitude": 41.376129,
+    "longitude": 2.052037
    },
-   "id": "250000392",
+   "id": "75214",
    "images": {
-    "MEDIUM_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/w1/250000392.jpg",
-    "LARGE_ULTRA_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/uw/250000392.jpg"
+    "MEDIUM_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/w1/75214.jpg",
+    "LARGE_ULTRA_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/uw/75214.jpg"
    },
-   "openingDate": "2008-01-01",
+   "openingDate": "2019-01-01",
    "pitch": {
     "length": 105,
     "width": 68
    },
    "translations": {
     "mediaName": {
-     "EN": "Globall Football Park",
-     "FR": "Globall Football Park",
-     "DE": "Globall Football Park",
-     "ES": "Globall Football Park",
-     "PT": "Globall Football Park",
-     "IT": "Globall Football Park",
-     "RU": "Футбольный парк Глобалль",
-     "ZH": "Globall Football Park",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Estadi Johan Cruyff",
+     "FR": "Estadi Johan Cruyff",
+     "DE": "Estadi Johan Cruyff",
+     "ES": "Estadi Johan Cruyff",
+     "PT": "Estadi Johan Cruyff",
+     "IT": "Estadi Johan Cruyff",
+     "RU": "Johan Cruyff",
+     "ZH": "Johan Cruyff",
+     "AR": "استاد يوهان كرويف"
     },
     "name": {
-     "EN": "Globall Football Park",
-     "FR": "Globall Football Park",
-     "DE": "Globall Football Park",
-     "ES": "Globall Football Park",
-     "PT": "Globall Football Park",
-     "IT": "Globall Football Park",
-     "RU": "Футбольный парк Глобалль",
-     "ZH": "Globall Football Park",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Estadi Johan Cruyff",
+     "FR": "Estadi Johan Cruyff",
+     "DE": "Estadi Johan Cruyff",
+     "ES": "Estadi Johan Cruyff",
+     "PT": "Estadi Johan Cruyff",
+     "IT": "Estadi Johan Cruyff",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi",
+     "AR": "استاد يوهان كرويف"
     },
     "officialName": {
-     "EN": "Globall Football Park",
-     "FR": "Globall Football Park",
-     "DE": "Globall Football Park",
-     "ES": "Globall Football Park",
-     "PT": "Globall Football Park",
-     "IT": "Globall Football Park",
-     "RU": "Футбольный парк Глобалль",
-     "ZH": "Globall Football Park",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Estadi Johan Cruyff",
+     "FR": "Estadi Johan Cruyff",
+     "DE": "Estadi Johan Cruyff",
+     "ES": "Estadi Johan Cruyff",
+     "PT": "Estadi Johan Cruyff",
+     "IT": "Estadi Johan Cruyff",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi",
+     "AR": "استاد يوهان كرويف"
     },
     "specialEventsName": {
-     "EN": "Globall Football Park",
-     "FR": "Globall Football Park",
-     "DE": "Globall Football Park",
-     "ES": "Globall Football Park",
-     "PT": "Globall Football Park",
-     "IT": "Globall Football Park",
-     "RU": "Футбольный парк Глобалль",
-     "ZH": "Globall Football Park",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Estadi Johan Cruyff",
+     "FR": "Estadi Johan Cruyff",
+     "DE": "Estadi Johan Cruyff",
+     "ES": "Estadi Johan Cruyff",
+     "PT": "Estadi Johan Cruyff",
+     "IT": "Estadi Johan Cruyff",
+     "RU": "Estadi Johan Cruyff",
+     "ZH": "Estadi Johan Cruyff",
+     "AR": "استاد يوهان كرويف"
     },
     "sponsorName": {
-     "EN": "Globall Football Park",
-     "FR": "Globall Football Park",
-     "DE": "Globall Football Park",
-     "ES": "Globall Football Park",
-     "PT": "Globall Football Park",
-     "IT": "Globall Football Park",
-     "RU": "Globall Football Park",
-     "ZH": "Globall Football Park",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Estadi Johan Cruyff",
+     "FR": "Estadi Johan Cruyff",
+     "DE": "Estadi Johan Cruyff",
+     "ES": "Estadi Johan Cruyff",
+     "PT": "Estadi Johan Cruyff",
+     "IT": "Estadi Johan Cruyff",
+     "RU": "No",
+     "ZH": "No",
+     "AR": "استاد يوهان كرويف"
     }
    }
   },
@@ -1072,369 +619,325 @@
  },
  {
   "awayTeam": {
-   "associationId": "200082",
-   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/LUX.svg",
-   "bigLogoUrl": "https://img.uefa.com/imgml/flags/700x700/LUX.png",
+   "associationId": "257154",
+   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/AZE.svg",
+   "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2613279.png",
    "confederationType": "UEFA",
-   "countryCode": "LUX",
-   "id": "600082",
+   "countryCode": "AZE",
+   "id": "2613279",
    "idProvider": "FAME",
-   "internationalName": "Luxembourg",
+   "internationalName": "Sabah",
    "isPlaceHolder": false,
-   "logoUrl": "https://img.uefa.com/imgml/flags/70x70/LUX.png",
-   "mediumLogoUrl": "https://img.uefa.com/imgml/flags/240x240/LUX.png",
-   "organizationId": "200082",
-   "teamCode": "LUX",
-   "teamTypeDetail": "NATIONAL_WOMEN_U19",
+   "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2613279.png",
+   "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2613279.png",
+   "organizationId": "250006728",
+   "teamCode": "SAB",
+   "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
    "translations": {
     "countryName": {
-     "EN": "Luxembourg",
-     "FR": "Luxembourg",
-     "DE": "Luxemburg",
-     "ES": "Luxemburgo",
-     "PT": "Luxemburgo",
-     "IT": "Lussemburgo",
-     "RU": "Люксембург",
-     "ZH": "卢森堡",
-     "AR": "لوكسمبورج"
+     "EN": "Azerbaijan",
+     "FR": "Azerbaïdjan",
+     "DE": "Aserbaidschan",
+     "ES": "Azerbaiyán",
+     "PT": "Azerbaijão",
+     "IT": "Azerbaigian",
+     "RU": "Азербайджан",
+     "ZH": "阿赛拜疆",
+     "AR": "أذربيجان"
     },
     "displayName": {
-     "EN": "Luxembourg",
-     "FR": "Luxembourg",
-     "DE": "Luxemburg",
-     "ES": "Luxemburgo",
-     "PT": "Luxemburgo",
-     "IT": "Lussemburgo",
-     "RU": "Люксембург",
-     "ZH": "卢森堡",
-     "AR": "Luxembourg"
+     "EN": "Sabah",
+     "FR": "Sabah",
+     "DE": "Sabah",
+     "ES": "Sabah",
+     "PT": "Sabah",
+     "IT": "Sabah",
+     "RU": "Сабах",
+     "ZH": "Sabah",
+     "AR": "Sabah"
     },
     "displayOfficialName": {
-     "EN": "Luxembourg",
-     "FR": "Luxembourg",
-     "DE": "Luxemburg",
-     "ES": "Luxemburgo",
-     "PT": "Luxemburgo",
-     "IT": "Lussemburgo",
-     "RU": "Люксембург",
-     "ZH": "卢森堡",
-     "AR": "Luxembourg"
-    },
-    "displayTeamCode": {
-     "EN": "LUX",
-     "FR": "LUX",
-     "DE": "LUX",
-     "ES": "LUX",
-     "PT": "LUX",
-     "IT": "LUX",
-     "RU": "LUX",
-     "ZH": "LUX",
-     "AR": "LUX"
+     "EN": "Sabah FC",
+     "FR": "Sabah FC",
+     "DE": "Sabah FC",
+     "ES": "Sabah FC",
+     "PT": "Sabah FC",
+     "IT": "Sabah FC",
+     "RU": "Сабах",
+     "ZH": "Sabah",
+     "AR": "Sabah"
     },
     "shortName": {
-     "EN": "LUX",
-     "FR": "LUX",
-     "DE": "LUX",
-     "ES": "LUX",
-     "PT": "LUX",
-     "IT": "LUX",
-     "RU": "FLF",
-     "ZH": "FLF",
-     "AR": "LUX"
+     "EN": "Sabah",
+     "FR": "Sabah",
+     "DE": "Sabah",
+     "ES": "Sabah",
+     "PT": "Sabah",
+     "IT": "Sabah",
+     "RU": "Sabah",
+     "ZH": "Sabah",
+     "AR": "Sabah"
     }
    },
-   "typeIsNational": true,
-   "typeTeam": "NATIONAL"
+   "typeIsNational": false,
+   "typeTeam": "DOMESTIC"
   },
   "competition": {
    "age": "YOUTH",
-   "code": "WU19",
-   "id": "25",
+   "code": "UYL",
+   "id": "2008",
    "images": {
-    "FULL_LOGO": "https://img.uefa.com/imgml/uefacom/elements/logos/competitions/color/full/25.svg"
+    "FULL_LOGO": "https://img.uefa.com/imgml/uefacom/elements/logos/competitions/color/full/2008.svg"
    },
    "metaData": {
-    "name": "European Women's Under-19 Championship"
+    "name": "UEFA Youth League"
    },
    "region": "CONTINENTAL",
-   "sex": "FEMALE",
+   "sex": "MALE",
    "sportsType": "FOOTBALL",
-   "teamCategory": "NATIONAL",
+   "teamCategory": "CLUB",
    "translations": {
     "name": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     },
     "prequalifyingName": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     },
     "qualifyingName": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     },
     "shortName": {},
     "tournamentName": {
-     "EN": "UEFA European Women's Under-19 Championship",
-     "FR": "Championnat d'Europe féminin des moins de 19 ans de l'UEFA",
-     "DE": "UEFA U19-EM Frauen",
-     "ES": "Campeonato de Europa Femenino Sub-19 de la UEFA",
-     "PT": "Campeonato Europeu Feminino de Sub-19",
-     "IT": "Campionati Europei UEFA Under 19 Femminili",
-     "RU": "Чемпионат Европы среди девушек U19",
-     "ZH": "欧足联女子U-19足球锦标赛",
-     "AR": "بطولة أوروبا للسيدات تحت 19 عاما UEFA"
+     "EN": "UEFA Youth League",
+     "FR": "UEFA Youth League",
+     "DE": "UEFA Youth League",
+     "ES": "UEFA Youth League",
+     "PT": "UEFA Youth League",
+     "IT": "UEFA Youth League",
+     "RU": "Юношеская лига УЕФА",
+     "ZH": "UEFA Youth League",
+     "AR": "دوري أبطال أوروبا للشباب UEFA"
     }
    },
    "type": "CUP"
   },
-  "competitionPhase": "QUALIFYING",
-  "condition": {
-   "pitchCondition": "DAMP",
-   "temperature": -2,
-   "translations": {
-    "pitchConditionName": {
-     "EN": "damp",
-     "FR": "humide",
-     "DE": "feucht",
-     "ES": "mojado",
-     "PT": "húmido",
-     "IT": "umido",
-     "RU": "влажное",
-     "ZH": "潮湿",
-     "AR": "رطوبة"
-    },
-    "weatherConditionName": {
-     "EN": "Foggy",
-     "FR": "brouillard",
-     "DE": "neblig",
-     "ES": "Niebla",
-     "PT": "Nevoeiro",
-     "IT": "Nebbia",
-     "RU": "Туман",
-     "ZH": "有雾",
-     "AR": "ضبابي"
-    }
-   },
-   "weatherCondition": "FOGGY"
-  },
+  "competitionPhase": "TOURNAMENT",
   "group": {
-   "competitionId": "25",
-   "id": "2014236",
-   "league": {
-    "competitionId": "25",
-    "id": "134",
-    "metaData": {
-     "leagueName": "League B",
-     "leagueShortName": "LB"
-    },
-    "order": 2,
-    "phase": "QUALIFYING",
-    "roundId": "2002283",
-    "seasonYear": "2027",
-    "translations": {
-     "name": {
-      "EN": "League B",
-      "FR": "Ligue B",
-      "DE": "Liga B",
-      "ES": "Liga B",
-      "PT": "Liga B",
-      "IT": "Lega B",
-      "RU": "Лига B",
-      "ZH": "League B",
-      "AR": "المستوى الثاني"
-     },
-     "shortName": {
-      "EN": "LB",
-      "FR": "LB",
-      "DE": "LB",
-      "ES": "LB",
-      "PT": "LB",
-      "IT": "LB",
-      "RU": "B",
-      "ZH": "LB",
-      "AR": "ب"
-     }
-    }
-   },
+   "competitionId": "2008",
+   "id": "2014112",
    "metaData": {
-    "groupName": "Group B5",
-    "groupShortName": "GrpB5"
+    "groupName": "League Phase",
+    "groupShortName": "LP"
    },
-   "order": 12,
-   "phase": "QUALIFYING",
-   "roundId": "2002283",
+   "order": 1,
+   "phase": "TOURNAMENT",
+   "roundId": "2002265",
    "seasonYear": "2027",
    "teams": [
-    "600081",
-    "600082",
-    "656556",
-    "600057"
+    "2610782",
+    "2611772",
+    "2606419",
+    "2613279",
+    "2605449",
+    "2607408",
+    "2606417",
+    "2613251",
+    "2605443",
+    "2605444",
+    "2609209",
+    "2602410",
+    "2605447",
+    "2605448",
+    "2605445",
+    "2609007",
+    "2605545",
+    "2609686",
+    "2605462",
+    "2605460",
+    "2613260",
+    "2614479",
+    "2610551",
+    "2606429",
+    "2613242",
+    "2614052",
+    "2605454",
+    "2605532",
+    "2612814",
+    "2607378",
+    "2605453",
+    "2606420",
+    "2605456",
+    "2609631",
+    "2605450",
+    "2606483"
    ],
-   "teamsQualifiedNumber": 1,
+   "teamsQualifiedNumber": 22,
    "translations": {
     "name": {
-     "EN": "Group B5",
-     "FR": "Groupe B5",
-     "DE": "Gruppe B5",
-     "ES": "Grupo B5",
-     "PT": "Grupo B5",
-     "IT": "Gruppo B5",
-     "RU": "Группа B5",
-     "ZH": "Group B5",
-     "AR": "المجموعة B5"
+     "EN": "League Phase",
+     "FR": "League Phase",
+     "DE": "League Phase",
+     "ES": "League Phase",
+     "PT": "League Phase",
+     "IT": "League Phase",
+     "RU": "League Phase",
+     "ZH": "League Phase",
+     "AR": "League Phase"
     },
     "shortName": {
-     "EN": "B5",
-     "FR": "B5",
-     "DE": "B5",
-     "ES": "B5",
-     "PT": "B5",
-     "IT": "B5",
-     "RU": "B5",
-     "ZH": "B5",
-     "AR": "B5"
+     "EN": "LP",
+     "FR": "LP",
+     "DE": "LP",
+     "ES": "LP",
+     "PT": "LP",
+     "IT": "LP",
+     "RU": "LP",
+     "ZH": "LP",
+     "AR": "LP"
     }
    },
    "type": "STANDARD"
   },
   "homeTeam": {
-   "associationId": "200081",
-   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/LIE.svg",
-   "bigLogoUrl": "https://img.uefa.com/imgml/flags/700x700/LIE.png",
+   "associationId": "200122",
+   "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/ESP.svg",
+   "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2607408.png",
    "confederationType": "UEFA",
-   "countryCode": "LIE",
-   "id": "600081",
+   "countryCode": "ESP",
+   "id": "2607408",
    "idProvider": "FAME",
-   "internationalName": "Liechtenstein",
+   "internationalName": "Villarreal",
    "isPlaceHolder": false,
-   "logoUrl": "https://img.uefa.com/imgml/flags/70x70/LIE.png",
-   "mediumLogoUrl": "https://img.uefa.com/imgml/flags/240x240/LIE.png",
-   "organizationId": "200081",
-   "teamCode": "LIE",
-   "teamTypeDetail": "NATIONAL_WOMEN_U19",
+   "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2607408.png",
+   "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2607408.png",
+   "organizationId": "270691",
+   "teamCode": "VIL",
+   "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
    "translations": {
     "countryName": {
-     "EN": "Liechtenstein",
-     "FR": "Liechtenstein",
-     "DE": "Liechtenstein",
-     "ES": "Liechtenstein",
-     "PT": "Liechtenstein",
-     "IT": "Liechtenstein",
-     "RU": "Лихтенштейн",
-     "ZH": "列支敦士登",
-     "AR": "ليختنشتاين"
+     "EN": "Spain",
+     "FR": "Espagne",
+     "DE": "Spanien",
+     "ES": "España",
+     "PT": "Espanha",
+     "IT": "Spagna",
+     "RU": "Испания",
+     "ZH": "西班牙",
+     "AR": "إسبانيا"
     },
     "displayName": {
-     "EN": "Liechtenstein",
-     "FR": "Liechtenstein",
-     "DE": "Liechtenstein",
-     "ES": "Liechtenstein",
-     "PT": "Liechtenstein",
-     "IT": "Liechtenstein",
-     "RU": "Лихтенштейн",
-     "ZH": "列支敦士登",
-     "AR": "Liechtenstein"
+     "EN": "Villarreal",
+     "FR": "Villarreal",
+     "DE": "Villarreal",
+     "ES": "Villarreal",
+     "PT": "Villarreal",
+     "IT": "Villarreal",
+     "RU": "Вильяреал",
+     "ZH": "Villarreal CF Youth",
+     "AR": "Villarreal"
     },
     "displayOfficialName": {
-     "EN": "Liechtenstein",
-     "FR": "Liechtenstein",
-     "DE": "Liechtenstein",
-     "ES": "Liechtenstein",
-     "PT": "Liechtenstein",
-     "IT": "Liechtenstein",
-     "RU": "Лихтенштейн",
-     "ZH": "列支敦士登",
-     "AR": "Liechtenstein"
+     "EN": "Villarreal CF",
+     "FR": "Villarreal CF",
+     "DE": "Villarreal CF",
+     "ES": "Villarreal CF",
+     "PT": "Villarreal CF",
+     "IT": "Villarreal CF",
+     "RU": "Вильяреал",
+     "ZH": "Villarreal CF Youth",
+     "AR": "Villarreal CF"
     },
     "displayTeamCode": {
-     "EN": "LIE",
-     "FR": "LIE",
-     "DE": "LIE",
-     "ES": "LIE",
-     "PT": "LIE",
-     "IT": "LIE",
-     "RU": "LIE",
-     "ZH": "LIE",
-     "AR": "LIE"
+     "EN": "VIL",
+     "FR": "VIL",
+     "DE": "VIL",
+     "ES": "VIL",
+     "PT": "VIL",
+     "IT": "VIL",
+     "RU": "VIL",
+     "ZH": "VIL",
+     "AR": "VIL"
     },
     "shortName": {
-     "EN": "LIE",
-     "FR": "LIE",
-     "DE": "LIE",
-     "ES": "LIE",
-     "PT": "LIE",
-     "IT": "LIE",
-     "RU": "LFV",
-     "ZH": "LFV",
-     "AR": "LIE"
+     "EN": "Villarreal",
+     "FR": "Villarreal",
+     "DE": "Villarreal",
+     "ES": "Villarreal",
+     "PT": "Villarreal",
+     "IT": "Villarreal",
+     "RU": "Вильяреал",
+     "ZH": "Villarreal Youth",
+     "AR": "Villarreal"
     }
    },
-   "typeIsNational": true,
-   "typeTeam": "NATIONAL"
+   "typeIsNational": false,
+   "typeTeam": "DOMESTIC"
   },
-  "id": "2048468",
+  "id": "2049901",
   "kickOffTime": {
-   "date": "2026-12-05",
-   "dateTime": "2026-12-05T11:00:00Z",
+   "date": "2026-12-08",
+   "dateTime": "2026-12-08T11:00:00Z",
    "utcOffsetInHours": 1
   },
-  "lineupStatus": "TACTICAL_AVAILABLE",
+  "lineupStatus": "NOT_AVAILABLE",
   "matchday": {
-   "competitionId": "25",
-   "dateFrom": "2026-10-12T06:00:00+0000",
-   "dateTo": "2026-12-05T22:59:59+0000",
-   "format": "PENALTIES_WITHOUT_EXTRA_TIME",
-   "id": "36706",
-   "longName": "Matchday 3",
-   "name": "MD3",
-   "phase": "QUALIFYING",
-   "roundId": "2002283",
+   "competitionId": "2008",
+   "dateFrom": "2026-12-08T07:00:00+0000",
+   "dateTo": "2026-12-09T22:59:59+0000",
+   "format": "REGULAR",
+   "id": "36668",
+   "longName": "Matchday 6",
+   "name": "MD6",
+   "phase": "TOURNAMENT",
+   "roundId": "2002265",
    "seasonYear": "2027",
-   "sequenceNumber": "3",
+   "sequenceNumber": "6",
    "translations": {
     "longName": {
-     "EN": "Matchday 3",
-     "FR": "Journée 3",
-     "DE": "Spieltag 3",
-     "ES": "Jornada 3",
-     "PT": "Jornada 3",
-     "IT": "Giornata 3",
-     "RU": "Тур 3",
-     "ZH": "比赛日 3",
-     "AR": "الجولة 3"
+     "EN": "Matchday 6",
+     "FR": "Journée 6",
+     "DE": "Spieltag 6",
+     "ES": "Jornada 6",
+     "PT": "Jornada 6",
+     "IT": "Giornata 6",
+     "RU": "Тур 6",
+     "ZH": "比赛日 6",
+     "AR": "الجولة 6"
     },
     "name": {
-     "EN": "MD 3",
-     "FR": "J 3",
-     "DE": "ST 3",
-     "ES": "JOR 3",
-     "PT": "J 3",
-     "IT": "G 3",
-     "RU": "Тур 3",
-     "ZH": "比赛日 3",
-     "AR": "MD 3"
+     "EN": "MD 6",
+     "FR": "J 6",
+     "DE": "ST 6",
+     "ES": "JOR 6",
+     "PT": "J 6",
+     "IT": "G 6",
+     "RU": "Тур 6",
+     "ZH": "比赛日 6",
+     "AR": "MD 6"
     }
    },
    "type": "MATCHDAY"
@@ -1442,472 +945,67 @@
   "referees": [
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250173189.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/266161.jpg"
     },
     "person": {
-     "countryCode": "HUN",
-     "gender": "FEMALE",
-     "id": "250173189",
+     "countryCode": "SCO",
+     "gender": "MALE",
+     "id": "266161",
      "translations": {
       "countryName": {
-       "EN": "Hungary",
-       "FR": "Hongrie",
-       "DE": "Ungarn",
-       "ES": "Hungría",
-       "PT": "Hungria",
-       "IT": "Ungheria",
-       "RU": "Венгрия",
-       "ZH": "匈牙利",
-       "AR": "المجر"
+       "EN": "Scotland",
+       "FR": "Écosse",
+       "DE": "Schottland",
+       "ES": "Escocia",
+       "PT": "Escócia",
+       "IT": "Scozia",
+       "RU": "Шотландия",
+       "ZH": "苏格兰",
+       "AR": "اسكتلندا"
       },
       "firstName": {
-       "EN": "Liza",
-       "FR": "Liza",
-       "DE": "Liza",
-       "ES": "Liza",
-       "PT": "Liza",
-       "IT": "Liza",
-       "RU": "Liza",
-       "ZH": "Liza",
-       "AR": "Liza"
+       "EN": "David",
+       "FR": "David",
+       "DE": "David",
+       "ES": "David",
+       "PT": "David",
+       "IT": "David",
+       "RU": "David",
+       "ZH": "David",
+       "AR": "ديفيد "
       },
       "lastName": {
-       "EN": "Sovány",
-       "FR": "Sovány",
-       "DE": "Sovány",
-       "ES": "Sovány",
-       "PT": "Sovány",
-       "IT": "Sovány",
-       "RU": "Sovány",
-       "ZH": "Sovány",
-       "AR": "Sovány"
+       "EN": "Findlay",
+       "FR": "Findlay",
+       "DE": "Findlay",
+       "ES": "Findlay",
+       "PT": "Findlay",
+       "IT": "Findlay",
+       "RU": "Findlay",
+       "ZH": "Findlay",
+       "AR": "فيندلاي"
       },
       "name": {
-       "EN": "Liza Sovány",
-       "FR": "Liza Sovány",
-       "DE": "Liza Sovány",
-       "ES": "Liza Sovány",
-       "PT": "Liza Sovány",
-       "IT": "Liza Sovány",
-       "RU": "Liza Sovány",
-       "ZH": "Liza Sovány",
-       "AR": "Liza Sovány"
+       "EN": "David Findlay",
+       "FR": "David Findlay",
+       "DE": "David Findlay",
+       "ES": "David Findlay",
+       "PT": "David Findlay",
+       "IT": "David Findlay",
+       "RU": "Дэвид Финдли",
+       "ZH": "大卫·芬德莱",
+       "AR": "ديفيد فيندلاي"
       },
       "shortName": {
-       "EN": "Sovány",
-       "FR": "Sovány",
-       "DE": "Sovány",
-       "ES": "Sovány",
-       "PT": "Sovány",
-       "IT": "Sovány",
-       "RU": "Sovány",
-       "ZH": "Sovány",
-       "AR": "Sovány"
-      }
-     }
-    },
-    "role": "FOURTH_OFFICIAL",
-    "translations": {
-     "roleName": {
-      "EN": "Fourth Official",
-      "FR": "Quatrième officiel ou officielle",
-      "DE": "Vierte Offizielle",
-      "ES": "Cuarta árbitra",
-      "PT": "Quarta Árbitra",
-      "IT": "Quarto ufficiale",
-      "RU": "Четвертый рефери",
-      "ZH": "Fourth official",
-      "AR": "المسؤول الرابع"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/289153.jpg"
-    },
-    "person": {
-     "countryCode": "ITA",
-     "gender": "FEMALE",
-     "id": "289153",
-     "translations": {
-      "countryName": {
-       "EN": "Italy",
-       "FR": "Italie",
-       "DE": "Italien",
-       "ES": "Italia",
-       "PT": "Itália",
-       "IT": "Italia",
-       "RU": "Италия",
-       "ZH": "意大利",
-       "AR": "إيطاليا"
-      },
-      "firstName": {
-       "EN": "Carina Susana",
-       "FR": "Carina Susana",
-       "DE": "Carina Susana",
-       "ES": "Carina Susana",
-       "PT": "Carina Susana",
-       "IT": "Carina Susana",
-       "RU": "Carina Susana",
-       "ZH": "Carina Susana",
-       "AR": "Carina Susana"
-      },
-      "lastName": {
-       "EN": "Vitulano",
-       "FR": "Vitulano",
-       "DE": "Vitulano",
-       "ES": "Vitulano",
-       "PT": "Vitulano",
-       "IT": "Vitulano",
-       "RU": "Vitulano",
-       "ZH": "Vitulano",
-       "AR": "Vitulano"
-      },
-      "name": {
-       "EN": "Carina Vitulano",
-       "FR": "Carina Vitulano",
-       "DE": "Carina Vitulano",
-       "ES": "Carina Vitulano",
-       "PT": "Carina Vitulano",
-       "IT": "Carina Vitulano",
-       "RU": "Карина Витулано",
-       "ZH": "卡里纳·维图拉努",
-       "AR": "Carina Vitulano"
-      },
-      "shortName": {
-       "EN": "Vitulano",
-       "FR": "Vitulano",
-       "DE": "Vitulano",
-       "ES": "Vitulano",
-       "PT": "Vitulano",
-       "IT": "Vitulano",
-       "RU": "Витулано",
-       "ZH": "维图拉努",
-       "AR": "Vitulano"
-      }
-     }
-    },
-    "role": "REFEREE_OBSERVER",
-    "translations": {
-     "roleName": {
-      "EN": "Referee Observer",
-      "FR": "Observateur ou observatrice d'arbitre",
-      "DE": "Schiedsrichterbeobachterin",
-      "ES": "Observadora arbitral",
-      "PT": "Observadora de Arbitragem",
-      "IT": "Osservatrice arbitrale",
-      "RU": "Судейский наблюдатель",
-      "ZH": "Referee observer",
-      "AR": "مراقب الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250103729.jpg"
-    },
-    "person": {
-     "countryCode": "HUN",
-     "gender": "FEMALE",
-     "id": "250103729",
-     "translations": {
-      "countryName": {
-       "EN": "Hungary",
-       "FR": "Hongrie",
-       "DE": "Ungarn",
-       "ES": "Hungría",
-       "PT": "Hungria",
-       "IT": "Ungheria",
-       "RU": "Венгрия",
-       "ZH": "匈牙利",
-       "AR": "المجر"
-      },
-      "firstName": {
-       "EN": "Csilla",
-       "FR": "Csilla",
-       "DE": "Csilla",
-       "ES": "Csilla",
-       "PT": "Csilla",
-       "IT": "Csilla",
-       "RU": "Csilla",
-       "ZH": "Csilla",
-       "AR": "Csilla"
-      },
-      "lastName": {
-       "EN": "Révész",
-       "FR": "Révész",
-       "DE": "Révész",
-       "ES": "Révész",
-       "PT": "Révész",
-       "IT": "Révész",
-       "RU": "Révész",
-       "ZH": "Révész",
-       "AR": "Révész"
-      },
-      "name": {
-       "EN": "Csilla Révész",
-       "FR": "Csilla Révész",
-       "DE": "Csilla Révész",
-       "ES": "Csilla Révész",
-       "PT": "Csilla Révész",
-       "IT": "Csilla Révész",
-       "RU": "Шилла Ревеж",
-       "ZH": "Csilla Révész",
-       "AR": "Csilla Révész"
-      },
-      "shortName": {
-       "EN": "Révész",
-       "FR": "Révész",
-       "DE": "Révész",
-       "ES": "Révész",
-       "PT": "Révész",
-       "IT": "Révész",
-       "RU": "Ревеж",
-       "ZH": "Révész",
-       "AR": "Révész"
-      }
-     }
-    },
-    "role": "ASSISTANT_REFEREE_TWO",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Referee Two",
-      "FR": "2e arbitre assistant(e)",
-      "DE": "Schiedsrichterassistent zwei",
-      "ES": "Árbitro/a Asistente Dos",
-      "PT": "Árbitro(a)-assistente 2",
-      "IT": "Assistente arbitrale due",
-      "RU": "Ассистент рефери 2",
-      "ZH": "Assistant referee two",
-      "AR": "الحكم المساعد الثاني"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250091992.jpg"
-    },
-    "person": {
-     "countryCode": "MDA",
-     "gender": "FEMALE",
-     "id": "250091992",
-     "translations": {
-      "countryName": {
-       "EN": "Moldova",
-       "FR": "Moldavie",
-       "DE": "Moldau",
-       "ES": "Moldavia",
-       "PT": "Moldávia",
-       "IT": "Moldavia",
-       "RU": "Молдова",
-       "ZH": "摩尔多瓦",
-       "AR": "مولدوفا"
-      },
-      "firstName": {
-       "EN": "Ana",
-       "FR": "Ana",
-       "DE": "Ana",
-       "ES": "Ana",
-       "PT": "Ana",
-       "IT": "Ana",
-       "RU": "Ана",
-       "ZH": "Ana",
-       "AR": "Ana"
-      },
-      "lastName": {
-       "EN": "Ciobotaru",
-       "FR": "Ciobotaru",
-       "DE": "Ciobotaru",
-       "ES": "Ciobotaru",
-       "PT": "Ciobotaru",
-       "IT": "Ciobotaru",
-       "RU": "Чоботару",
-       "ZH": "Ciobotaru",
-       "AR": "Ciobotaru"
-      },
-      "name": {
-       "EN": "Ana Ciobotaru",
-       "FR": "Ana Ciobotaru",
-       "DE": "Ana Ciobotaru",
-       "ES": "Ana Ciobotaru",
-       "PT": "Ana Ciobotaru",
-       "IT": "Ana Ciobotaru",
-       "RU": "Ана Чоботару",
-       "ZH": "Ana Ciobotaru",
-       "AR": "Ana Ciobotaru"
-      },
-      "shortName": {
-       "EN": "Ciobotaru",
-       "FR": "Ciobotaru",
-       "DE": "Ciobotaru",
-       "ES": "Ciobotaru",
-       "PT": "Ciobotaru",
-       "IT": "Ciobotaru",
-       "RU": "Чоботару",
-       "ZH": "Ciobotaru",
-       "AR": "Ciobotaru"
-      }
-     }
-    },
-    "role": "ASSISTANT_REFEREE_ONE",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Referees",
-      "FR": "Arbitres assistant(e)s",
-      "DE": "Schiedsrichterassistenten",
-      "ES": "Árbitros/as Asistentes",
-      "PT": "Árbitros(as) assistentes",
-      "IT": "Assistente arbitrale",
-      "RU": "Ассистенты рефери",
-      "ZH": "Assistant referees",
-      "AR": "الحكام المساعدون"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250171397.jpg"
-    },
-    "person": {
-     "countryCode": "MDA",
-     "gender": "FEMALE",
-     "id": "250171397",
-     "translations": {
-      "countryName": {
-       "EN": "Moldova",
-       "FR": "Moldavie",
-       "DE": "Moldau",
-       "ES": "Moldavia",
-       "PT": "Moldávia",
-       "IT": "Moldavia",
-       "RU": "Молдова",
-       "ZH": "摩尔多瓦",
-       "AR": "مولدوفا"
-      },
-      "firstName": {
-       "EN": "Elena",
-       "FR": "Elena",
-       "DE": "Elena",
-       "ES": "Elena",
-       "PT": "Elena",
-       "IT": "Elena",
-       "RU": "Елена",
-       "ZH": "Elena",
-       "AR": "Elena"
-      },
-      "lastName": {
-       "EN": "Gobjila",
-       "FR": "Gobjila",
-       "DE": "Gobjila",
-       "ES": "Gobjila",
-       "PT": "Gobjila",
-       "IT": "Gobjila",
-       "RU": "Гобжилэ",
-       "ZH": "Gobjila",
-       "AR": "Gobjila"
-      },
-      "name": {
-       "EN": "Elena Gobjila",
-       "FR": "Elena Gobjila",
-       "DE": "Elena Gobjila",
-       "ES": "Elena Gobjila",
-       "PT": "Elena Gobjila",
-       "IT": "Elena Gobjila",
-       "RU": "Елена Гобжилэ",
-       "ZH": "Elena Gobjila",
-       "AR": "Elena Gobjila"
-      },
-      "shortName": {
-       "EN": "Gobjila",
-       "FR": "Gobjila",
-       "DE": "Gobjila",
-       "ES": "Gobjila",
-       "PT": "Gobjila",
-       "IT": "Gobjila",
-       "RU": "Гобжилэ",
-       "ZH": "Gobjila",
-       "AR": "Gobjila"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/289153.jpg"
-    },
-    "person": {
-     "countryCode": "ITA",
-     "gender": "FEMALE",
-     "id": "289153",
-     "translations": {
-      "countryName": {
-       "EN": "Italy",
-       "FR": "Italie",
-       "DE": "Italien",
-       "ES": "Italia",
-       "PT": "Itália",
-       "IT": "Italia",
-       "RU": "Италия",
-       "ZH": "意大利",
-       "AR": "إيطاليا"
-      },
-      "firstName": {
-       "EN": "Carina Susana",
-       "FR": "Carina Susana",
-       "DE": "Carina Susana",
-       "ES": "Carina Susana",
-       "PT": "Carina Susana",
-       "IT": "Carina Susana",
-       "RU": "Carina Susana",
-       "ZH": "Carina Susana",
-       "AR": "Carina Susana"
-      },
-      "lastName": {
-       "EN": "Vitulano",
-       "FR": "Vitulano",
-       "DE": "Vitulano",
-       "ES": "Vitulano",
-       "PT": "Vitulano",
-       "IT": "Vitulano",
-       "RU": "Vitulano",
-       "ZH": "Vitulano",
-       "AR": "Vitulano"
-      },
-      "name": {
-       "EN": "Carina Vitulano",
-       "FR": "Carina Vitulano",
-       "DE": "Carina Vitulano",
-       "ES": "Carina Vitulano",
-       "PT": "Carina Vitulano",
-       "IT": "Carina Vitulano",
-       "RU": "Карина Витулано",
-       "ZH": "卡里纳·维图拉努",
-       "AR": "Carina Vitulano"
-      },
-      "shortName": {
-       "EN": "Vitulano",
-       "FR": "Vitulano",
-       "DE": "Vitulano",
-       "ES": "Vitulano",
-       "PT": "Vitulano",
-       "IT": "Vitulano",
-       "RU": "Витулано",
-       "ZH": "维图拉努",
-       "AR": "Vitulano"
+       "EN": "Findlay",
+       "FR": "Findlay",
+       "DE": "Findlay",
+       "ES": "Findlay",
+       "PT": "Findlay",
+       "IT": "Findlay",
+       "RU": "Финдли",
+       "ZH": "芬德莱",
+       "AR": "فيندلاي"
       }
      }
     },
@@ -1916,9 +1014,9 @@
      "roleName": {
       "EN": "UEFA Delegate",
       "FR": "Délégué ou déléguée UEFA",
-      "DE": "UEFA-Delegierte",
-      "ES": "Delegada UEFA",
-      "PT": "Delegada da UEFA",
+      "DE": "UEFA-Delegierter",
+      "ES": "Delegado UEFA",
+      "PT": "Delegado da UEFA",
       "IT": "Delegata UEFA",
       "RU": "Делегат УЕФА",
       "ZH": "UEFA delegate",
@@ -1933,208 +1031,192 @@
    "benchPlayersCount": 9,
    "benchStaffCount": 11,
    "coefficientWinnerBonus": 0.0,
-   "competitionId": "25",
-   "dateFrom": "2026-10-05T06:00:00+0000",
-   "dateTo": "2026-12-05T22:59:59+0000",
+   "competitionId": "2008",
+   "dateFrom": "2026-09-08T06:00:00+0000",
+   "dateTo": "2026-12-09T22:59:59+0000",
    "fieldPlayersCount": 11,
-   "groupCount": 13,
-   "id": "2002283",
+   "groupCount": 1,
+   "id": "2002265",
    "metaData": {
-    "name": "Round 1",
-    "type": "QUALIFYING"
+    "name": "League Phase",
+    "type": "GROUP_STANDINGS"
    },
    "mode": "GROUP",
    "modeDetail": "GROUP",
    "orderInCompetition": 1,
-   "phase": "QUALIFYING",
+   "phase": "TOURNAMENT",
    "seasonYear": "2027",
+   "secondaryType": "GROUP_PHASE",
    "stadiumNameType": "OFFICIAL_NAME",
-   "standingsRankingFormulaId": "628",
    "status": "CURRENT",
    "substitutionCount": 5,
-   "teamCount": 52,
+   "teamCount": 36,
    "teams": [
-    "658836",
-    "658837",
-    "657157",
-    "657154",
-    "657155",
-    "600063",
-    "600020",
-    "600064",
-    "600065",
-    "600066",
-    "600144",
-    "600101",
-    "600147",
-    "600127",
-    "600128",
-    "600008",
-    "657419",
-    "600095",
-    "659205",
-    "600013",
-    "600057",
-    "656370",
-    "600058",
-    "600135",
-    "600039",
-    "600117",
-    "692853",
-    "656558",
-    "656557",
-    "600081",
-    "600082",
-    "600042",
-    "660618",
-    "600043",
-    "600088",
-    "600122",
-    "600002",
-    "600047",
-    "2608651",
-    "600049",
-    "651218",
-    "600109",
-    "665146",
-    "660094",
-    "657166",
-    "656556",
-    "657160",
-    "600033",
-    "600110",
-    "600035",
-    "657163",
-    "600113"
+    "2610782",
+    "2611772",
+    "2606419",
+    "2613279",
+    "2605449",
+    "2607408",
+    "2606417",
+    "2613251",
+    "2605443",
+    "2605444",
+    "2609209",
+    "2602410",
+    "2605447",
+    "2605448",
+    "2605445",
+    "2609007",
+    "2605545",
+    "2609686",
+    "2605462",
+    "2605460",
+    "2613260",
+    "2614479",
+    "2610551",
+    "2606429",
+    "2613242",
+    "2614052",
+    "2605454",
+    "2605532",
+    "2612814",
+    "2607378",
+    "2605453",
+    "2606420",
+    "2605456",
+    "2609631",
+    "2605450",
+    "2606483"
    ],
    "translations": {
     "abbreviation": {
-     "EN": "R1",
-     "FR": "1er tr.",
-     "DE": "R1",
-     "ES": "R1",
-     "PT": "R1",
-     "IT": "1TU",
-     "RU": "P1",
-     "ZH": "R1",
-     "AR": "جولة 1"
+     "EN": "LP",
+     "FR": "Ph. lig.",
+     "DE": "Ligaphase",
+     "ES": "FL",
+     "PT": "FL",
+     "IT": "FC",
+     "RU": "ОЭ",
+     "ZH": "LP",
+     "AR": "LP"
     },
     "name": {
-     "EN": "Round 1",
-     "FR": "Tour 1",
-     "DE": "Runde 1",
-     "ES": "Ronda 1",
-     "PT": "Ronda 1",
-     "IT": "Turno 1",
-     "RU": "Раунд 1",
-     "ZH": "Round 1",
-     "AR": "جولة 1"
+     "EN": "League phase",
+     "FR": "Phase de ligue",
+     "DE": "Ligaphase",
+     "ES": "Fase liga",
+     "PT": "Fase das Ligas",
+     "IT": "Fase campionato",
+     "RU": "Общий этап",
+     "ZH": "League phase",
+     "AR": "مرحلة الدوري"
     },
     "shortName": {
-     "EN": "Round 1",
-     "FR": "Tour 1",
-     "DE": "Runde 1",
-     "ES": "Ronda 1",
-     "PT": "Ronda 1",
-     "IT": "Turno 1",
-     "RU": "Раунд 1",
-     "ZH": "Round 1",
-     "AR": "جولة 1"
+     "EN": "League phase",
+     "FR": "Phase de ligue",
+     "DE": "Ligaphase",
+     "ES": "Fase liga",
+     "PT": "Fase das Ligas",
+     "IT": "Fase campionato",
+     "RU": "Общий этап",
+     "ZH": "League phase",
+     "AR": "مرحلة الدوري"
     }
    }
   },
   "seasonYear": "2027",
-  "sessionNumber": 4,
+  "sessionNumber": 1,
   "stadium": {
-   "address": "Szajkó u. 39.",
-   "capacity": 300,
+   "address": "Camino Miralcamp, s/n ",
+   "capacity": 3637,
    "city": {
-    "countryCode": "HUN",
-    "id": "250000119",
+    "countryCode": "ESP",
+    "id": "3102",
     "translations": {
      "name": {
-      "EN": "Telki",
-      "FR": "Telki",
-      "DE": "Telki",
-      "ES": "Telki",
-      "PT": "Telki",
-      "IT": "Telki",
-      "RU": "Тельки",
-      "ZH": "Telki",
-      "AR": "Telki"
+      "EN": "Villarreal",
+      "FR": "Villarreal",
+      "DE": "Villarreal",
+      "ES": "Villarreal",
+      "PT": "Villarreal",
+      "IT": "Villarreal",
+      "RU": "Вильяреал",
+      "ZH": "比利亚雷亚尔",
+      "AR": "فياريال"
      }
     }
    },
-   "countryCode": "HUN",
+   "countryCode": "ESP",
    "geolocation": {
-    "latitude": 47.548262,
-    "longitude": 18.828421
+    "latitude": 0.0,
+    "longitude": 0.0
    },
-   "id": "250005371",
+   "id": "250004652",
    "images": {
-    "MEDIUM_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/w1/250005371.jpg",
-    "LARGE_ULTRA_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/uw/250005371.jpg"
+    "MEDIUM_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/w1/250004652.jpg",
+    "LARGE_ULTRA_WIDE": "https://img.uefa.com/imgml/stadium/matchinfo/uw/250004652.jpg"
    },
-   "openingDate": "2023-01-01",
+   "openingDate": "2000-01-01",
    "pitch": {
     "length": 105,
-    "width": 68
+    "width": 65
    },
    "translations": {
     "mediaName": {
-     "EN": " Globall Football Park - Centre Pitch 2",
-     "FR": " Globall Football Park - Centre Pitch 2",
-     "DE": " Globall Football Park - Centre Pitch 2",
-     "ES": " Globall Football Park - Centre Pitch 2",
-     "PT": " Globall Football Park - Centre Pitch 2",
-     "IT": " Globall Football Park - Centre Pitch 2",
-     "RU": " Globall Football Park - Centre Pitch 2",
-     "ZH": " Globall Football Park - Centre Pitch 2",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "FR": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "DE": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "ES": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "PT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "IT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "AR": "الملعب المصغر للمدينة الرياضية لنادي فياريال"
     },
     "name": {
-     "EN": " Globall Football Park - Centre Pitch 2",
-     "FR": " Globall Football Park - Centre Pitch 2",
-     "DE": " Globall Football Park - Centre Pitch 2",
-     "ES": " Globall Football Park - Centre Pitch 2",
-     "PT": " Globall Football Park - Centre Pitch 2",
-     "IT": " Globall Football Park - Centre Pitch 2",
-     "RU": " Globall Football Park - Centre Pitch 2",
-     "ZH": " Globall Football Park - Centre Pitch 2",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "FR": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "DE": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "ES": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "PT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "IT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "AR": "الملعب المصغر للمدينة الرياضية لنادي فياريال"
     },
     "officialName": {
-     "EN": " Globall Football Park - Centre Pitch 2",
-     "FR": " Globall Football Park - Centre Pitch 2",
-     "DE": " Globall Football Park - Centre Pitch 2",
-     "ES": " Globall Football Park - Centre Pitch 2",
-     "PT": " Globall Football Park - Centre Pitch 2",
-     "IT": " Globall Football Park - Centre Pitch 2",
-     "RU": " Globall Football Park - Centre Pitch 2",
-     "ZH": " Globall Football Park - Centre Pitch 2",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "FR": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "DE": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "ES": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "PT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "IT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "AR": "الملعب المصغر للمدينة الرياضية لنادي فياريال"
     },
     "specialEventsName": {
-     "EN": " Globall Football Park - Centre Pitch 2",
-     "FR": " Globall Football Park - Centre Pitch 2",
-     "DE": " Globall Football Park - Centre Pitch 2",
-     "ES": " Globall Football Park - Centre Pitch 2",
-     "PT": " Globall Football Park - Centre Pitch 2",
-     "IT": " Globall Football Park - Centre Pitch 2",
-     "RU": " Globall Football Park - Centre Pitch 2",
-     "ZH": " Globall Football Park - Centre Pitch 2",
-     "AR": "جلوبال فوتبول بارك"
+     "EN": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "FR": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "DE": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "ES": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "PT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "IT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "AR": "الملعب المصغر للمدينة الرياضية لنادي فياريال"
     },
     "sponsorName": {
-     "EN": "n/a",
-     "FR": "n/a",
-     "DE": "n/a",
-     "ES": "n/a",
-     "PT": "n/a",
-     "IT": "n/a",
-     "RU": "n/a",
-     "ZH": "n/a",
-     "AR": "n/a"
+     "EN": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "FR": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "DE": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "ES": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "PT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "IT": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "RU": "Мини Эстади",
+     "ZH": "Mini Estadi de la Ciudad Deportiva del Villarreal",
+     "AR": "الملعب المصغر للمدينة الرياضية لنادي فياريال"
     }
    }
   },
