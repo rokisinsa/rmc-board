@@ -139,6 +139,35 @@
    "type": "CUP"
   },
   "competitionPhase": "QUALIFYING",
+  "condition": {
+   "pitchCondition": "EXCELLENT",
+   "temperature": -2,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "excellent",
+     "FR": "impeccable",
+     "DE": "exzellent",
+     "ES": "excelente",
+     "PT": "excelente",
+     "IT": "eccellente",
+     "RU": "превосходное",
+     "ZH": "非常好",
+     "AR": "ممتاز"
+    },
+    "weatherConditionName": {
+     "EN": "Cloudy",
+     "FR": "nuageux",
+     "DE": "bewölkt",
+     "ES": "Nublado",
+     "PT": "Nublado",
+     "IT": "Nuvoloso",
+     "RU": "Облачно",
+     "ZH": "多云",
+     "AR": "غائم"
+    }
+   },
+   "weatherCondition": "CLOUDY"
+  },
   "group": {
    "competitionId": "25",
    "id": "2014236",
@@ -300,7 +329,7 @@
    "dateTime": "2026-12-05T11:00:00Z",
    "utcOffsetInHours": 1
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
   "matchday": {
    "competitionId": "25",
    "dateFrom": "2026-10-12T06:00:00+0000",
@@ -342,82 +371,82 @@
   "referees": [
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/24181.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250082339.jpg"
     },
     "person": {
-     "countryCode": "CRO",
-     "gender": "FEMALE",
-     "id": "24181",
+     "countryCode": "NED",
+     "gender": "MALE",
+     "id": "250082339",
      "translations": {
       "countryName": {
-       "EN": "Croatia",
-       "FR": "Croatie",
-       "DE": "Kroatien",
-       "ES": "Croacia",
-       "PT": "Croácia",
-       "IT": "Croazia",
-       "RU": "Хорватия",
-       "ZH": "克罗地亚",
-       "AR": "كرواتيا"
+       "EN": "Netherlands",
+       "FR": "Pays-Bas",
+       "DE": "Niederlande",
+       "ES": "Holanda",
+       "PT": "Holanda",
+       "IT": "Olanda",
+       "RU": "Нидерланды",
+       "ZH": "荷兰",
+       "AR": "هولندا"
       },
       "firstName": {
-       "EN": "Snjezana",
-       "FR": "Snjezana",
-       "DE": "Snjezana",
-       "ES": "Snjezana",
-       "PT": "Snjezana",
-       "IT": "Snjezana",
-       "RU": "Snjezana",
-       "ZH": "Snjezana",
-       "AR": "Snjezana"
+       "EN": "Tammo",
+       "FR": "Tammo",
+       "DE": "Tammo",
+       "ES": "Tammo",
+       "PT": "Tammo",
+       "IT": "Tammo",
+       "RU": "Tammo",
+       "ZH": "Tammo",
+       "AR": "تامو "
       },
       "lastName": {
-       "EN": "Focic",
-       "FR": "Focic",
-       "DE": "Focic",
-       "ES": "Focic",
-       "PT": "Focic",
-       "IT": "Focic",
-       "RU": "Focic",
-       "ZH": "Focic",
-       "AR": "Focic"
+       "EN": "Beishuizen",
+       "FR": "Beishuizen",
+       "DE": "Beishuizen",
+       "ES": "Beishuizen",
+       "PT": "Beishuizen",
+       "IT": "Beishuizen",
+       "RU": "Beishuizen",
+       "ZH": "Beishuizen",
+       "AR": "بيشوزن"
       },
       "name": {
-       "EN": "Snjezana Focic",
-       "FR": "Snjezana Focic",
-       "DE": "Snjezana Focic",
-       "ES": "Snjezana Focic",
-       "PT": "Snjezana Focic",
-       "IT": "Snjezana Focic",
-       "RU": "Снежана Фочич",
-       "ZH": "斯内詹纳·甫西奇",
-       "AR": "Snjezana Focic"
+       "EN": "Tammo Beishuizen",
+       "FR": "Tammo Beishuizen",
+       "DE": "Tammo Beishuizen",
+       "ES": "Tammo Beishuizen",
+       "PT": "Tammo Beishuizen",
+       "IT": "Tammo Beishuizen",
+       "RU": "Таммо Бейсхейзен",
+       "ZH": "Tammo Beishuizen",
+       "AR": "تامو بيشوزن"
       },
       "shortName": {
-       "EN": "Focic",
-       "FR": "Focic",
-       "DE": "Focic",
-       "ES": "Focic",
-       "PT": "Focic",
-       "IT": "Focic",
-       "RU": "Фочич",
-       "ZH": "甫西奇",
-       "AR": "Focic"
+       "EN": "Beishuizen",
+       "FR": "Beishuizen",
+       "DE": "Beishuizen",
+       "ES": "Beishuizen",
+       "PT": "Beishuizen",
+       "IT": "Beishuizen",
+       "RU": "Бейсхейзен",
+       "ZH": "Beishuizen",
+       "AR": "بيشوزن"
       }
      }
     },
-    "role": "REFEREE_OBSERVER",
+    "role": "UEFA_DELEGATE",
     "translations": {
      "roleName": {
-      "EN": "Referee Observer",
-      "FR": "Observateur ou observatrice d'arbitre",
-      "DE": "Schiedsrichterbeobachterin",
-      "ES": "Observadora arbitral",
-      "PT": "Observadora de Arbitragem",
-      "IT": "Osservatrice arbitrale",
-      "RU": "Судейский наблюдатель",
-      "ZH": "Referee observer",
-      "AR": "مراقب الحكم"
+      "EN": "UEFA Delegate",
+      "FR": "Délégué ou déléguée UEFA",
+      "DE": "UEFA-Delegierter",
+      "ES": "Delegado UEFA",
+      "PT": "Delegado da UEFA",
+      "IT": "Delegata UEFA",
+      "RU": "Делегат УЕФА",
+      "ZH": "UEFA delegate",
+      "AR": "مندوب UEFA"
      }
     }
    },
@@ -504,82 +533,163 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250082339.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250216716.jpg"
     },
     "person": {
-     "countryCode": "NED",
-     "gender": "MALE",
-     "id": "250082339",
+     "countryCode": "UKR",
+     "gender": "FEMALE",
+     "id": "250216716",
      "translations": {
       "countryName": {
-       "EN": "Netherlands",
-       "FR": "Pays-Bas",
-       "DE": "Niederlande",
-       "ES": "Holanda",
-       "PT": "Holanda",
-       "IT": "Olanda",
-       "RU": "Нидерланды",
-       "ZH": "荷兰",
-       "AR": "هولندا"
+       "EN": "Ukraine",
+       "FR": "Ukraine",
+       "DE": "Ukraine",
+       "ES": "Ucrania",
+       "PT": "Ucrânia",
+       "IT": "Ucraina",
+       "RU": "Украина",
+       "ZH": "乌克兰",
+       "AR": "أوكرانيا"
       },
       "firstName": {
-       "EN": "Tammo",
-       "FR": "Tammo",
-       "DE": "Tammo",
-       "ES": "Tammo",
-       "PT": "Tammo",
-       "IT": "Tammo",
-       "RU": "Tammo",
-       "ZH": "Tammo",
-       "AR": "تامو "
+       "EN": "Veronika",
+       "FR": "Veronika",
+       "DE": "Veronika",
+       "ES": "Veronika",
+       "PT": "Veronika",
+       "IT": "Veronika",
+       "RU": "Вероника",
+       "ZH": "Veronika",
+       "AR": "Veronika"
       },
       "lastName": {
-       "EN": "Beishuizen",
-       "FR": "Beishuizen",
-       "DE": "Beishuizen",
-       "ES": "Beishuizen",
-       "PT": "Beishuizen",
-       "IT": "Beishuizen",
-       "RU": "Beishuizen",
-       "ZH": "Beishuizen",
-       "AR": "بيشوزن"
+       "EN": "Vasylchenko",
+       "FR": "Vasylchenko",
+       "DE": "Vasylchenko",
+       "ES": "Vasylchenko",
+       "PT": "Vasylchenko",
+       "IT": "Vasylchenko",
+       "RU": "Васильченко",
+       "ZH": "Vasylchenko",
+       "AR": "Vasylchenko"
       },
       "name": {
-       "EN": "Tammo Beishuizen",
-       "FR": "Tammo Beishuizen",
-       "DE": "Tammo Beishuizen",
-       "ES": "Tammo Beishuizen",
-       "PT": "Tammo Beishuizen",
-       "IT": "Tammo Beishuizen",
-       "RU": "Таммо Бейсхейзен",
-       "ZH": "Tammo Beishuizen",
-       "AR": "تامو بيشوزن"
+       "EN": "Veronika Vasylchenko",
+       "FR": "Veronika Vasylchenko",
+       "DE": "Veronika Vasylchenko",
+       "ES": "Veronika Vasylchenko",
+       "PT": "Veronika Vasylchenko",
+       "IT": "Veronika Vasylchenko",
+       "RU": "Вероника Васильченко",
+       "ZH": "Veronika Vasylchenko",
+       "AR": "Veronika Vasylchenko"
       },
       "shortName": {
-       "EN": "Beishuizen",
-       "FR": "Beishuizen",
-       "DE": "Beishuizen",
-       "ES": "Beishuizen",
-       "PT": "Beishuizen",
-       "IT": "Beishuizen",
-       "RU": "Бейсхейзен",
-       "ZH": "Beishuizen",
-       "AR": "بيشوزن"
+       "EN": "Vasylchenko",
+       "FR": "Vasylchenko",
+       "DE": "Vasylchenko",
+       "ES": "Vasylchenko",
+       "PT": "Vasylchenko",
+       "IT": "Vasylchenko",
+       "RU": "Васильченко",
+       "ZH": "Vasylchenko",
+       "AR": "Vasylchenko"
       }
      }
     },
-    "role": "UEFA_DELEGATE",
+    "role": "REFEREE",
     "translations": {
      "roleName": {
-      "EN": "UEFA Delegate",
-      "FR": "Délégué ou déléguée UEFA",
-      "DE": "UEFA-Delegierter",
-      "ES": "Delegado UEFA",
-      "PT": "Delegado da UEFA",
-      "IT": "Delegata UEFA",
-      "RU": "Делегат УЕФА",
-      "ZH": "UEFA delegate",
-      "AR": "مندوب UEFA"
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/24181.jpg"
+    },
+    "person": {
+     "countryCode": "CRO",
+     "gender": "FEMALE",
+     "id": "24181",
+     "translations": {
+      "countryName": {
+       "EN": "Croatia",
+       "FR": "Croatie",
+       "DE": "Kroatien",
+       "ES": "Croacia",
+       "PT": "Croácia",
+       "IT": "Croazia",
+       "RU": "Хорватия",
+       "ZH": "克罗地亚",
+       "AR": "كرواتيا"
+      },
+      "firstName": {
+       "EN": "Snjezana",
+       "FR": "Snjezana",
+       "DE": "Snjezana",
+       "ES": "Snjezana",
+       "PT": "Snjezana",
+       "IT": "Snjezana",
+       "RU": "Snjezana",
+       "ZH": "Snjezana",
+       "AR": "Snjezana"
+      },
+      "lastName": {
+       "EN": "Focic",
+       "FR": "Focic",
+       "DE": "Focic",
+       "ES": "Focic",
+       "PT": "Focic",
+       "IT": "Focic",
+       "RU": "Focic",
+       "ZH": "Focic",
+       "AR": "Focic"
+      },
+      "name": {
+       "EN": "Snjezana Focic",
+       "FR": "Snjezana Focic",
+       "DE": "Snjezana Focic",
+       "ES": "Snjezana Focic",
+       "PT": "Snjezana Focic",
+       "IT": "Snjezana Focic",
+       "RU": "Снежана Фочич",
+       "ZH": "斯内詹纳·甫西奇",
+       "AR": "Snjezana Focic"
+      },
+      "shortName": {
+       "EN": "Focic",
+       "FR": "Focic",
+       "DE": "Focic",
+       "ES": "Focic",
+       "PT": "Focic",
+       "IT": "Focic",
+       "RU": "Фочич",
+       "ZH": "甫西奇",
+       "AR": "Focic"
+      }
+     }
+    },
+    "role": "REFEREE_OBSERVER",
+    "translations": {
+     "roleName": {
+      "EN": "Referee Observer",
+      "FR": "Observateur ou observatrice d'arbitre",
+      "DE": "Schiedsrichterbeobachterin",
+      "ES": "Observadora arbitral",
+      "PT": "Observadora de Arbitragem",
+      "IT": "Osservatrice arbitrale",
+      "RU": "Судейский наблюдатель",
+      "ZH": "Referee observer",
+      "AR": "مراقب الحكم"
      }
     }
    },
@@ -661,87 +771,6 @@
       "RU": "Ассистент рефери 2",
       "ZH": "Assistant referee two",
       "AR": "الحكم المساعد الثاني"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250216716.jpg"
-    },
-    "person": {
-     "countryCode": "UKR",
-     "gender": "FEMALE",
-     "id": "250216716",
-     "translations": {
-      "countryName": {
-       "EN": "Ukraine",
-       "FR": "Ukraine",
-       "DE": "Ukraine",
-       "ES": "Ucrania",
-       "PT": "Ucrânia",
-       "IT": "Ucraina",
-       "RU": "Украина",
-       "ZH": "乌克兰",
-       "AR": "أوكرانيا"
-      },
-      "firstName": {
-       "EN": "Veronika",
-       "FR": "Veronika",
-       "DE": "Veronika",
-       "ES": "Veronika",
-       "PT": "Veronika",
-       "IT": "Veronika",
-       "RU": "Вероника",
-       "ZH": "Veronika",
-       "AR": "Veronika"
-      },
-      "lastName": {
-       "EN": "Vasylchenko",
-       "FR": "Vasylchenko",
-       "DE": "Vasylchenko",
-       "ES": "Vasylchenko",
-       "PT": "Vasylchenko",
-       "IT": "Vasylchenko",
-       "RU": "Васильченко",
-       "ZH": "Vasylchenko",
-       "AR": "Vasylchenko"
-      },
-      "name": {
-       "EN": "Veronika Vasylchenko",
-       "FR": "Veronika Vasylchenko",
-       "DE": "Veronika Vasylchenko",
-       "ES": "Veronika Vasylchenko",
-       "PT": "Veronika Vasylchenko",
-       "IT": "Veronika Vasylchenko",
-       "RU": "Вероника Васильченко",
-       "ZH": "Veronika Vasylchenko",
-       "AR": "Veronika Vasylchenko"
-      },
-      "shortName": {
-       "EN": "Vasylchenko",
-       "FR": "Vasylchenko",
-       "DE": "Vasylchenko",
-       "ES": "Vasylchenko",
-       "PT": "Vasylchenko",
-       "IT": "Vasylchenko",
-       "RU": "Васильченко",
-       "ZH": "Vasylchenko",
-       "AR": "Vasylchenko"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
      }
     }
    },
@@ -1181,6 +1210,35 @@
    "type": "CUP"
   },
   "competitionPhase": "QUALIFYING",
+  "condition": {
+   "pitchCondition": "DAMP",
+   "temperature": -2,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "damp",
+     "FR": "humide",
+     "DE": "feucht",
+     "ES": "mojado",
+     "PT": "húmido",
+     "IT": "umido",
+     "RU": "влажное",
+     "ZH": "潮湿",
+     "AR": "رطوبة"
+    },
+    "weatherConditionName": {
+     "EN": "Foggy",
+     "FR": "brouillard",
+     "DE": "neblig",
+     "ES": "Niebla",
+     "PT": "Nevoeiro",
+     "IT": "Nebbia",
+     "RU": "Туман",
+     "ZH": "有雾",
+     "AR": "ضبابي"
+    }
+   },
+   "weatherCondition": "FOGGY"
+  },
   "group": {
    "competitionId": "25",
    "id": "2014236",
@@ -1342,7 +1400,7 @@
    "dateTime": "2026-12-05T11:00:00Z",
    "utcOffsetInHours": 1
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
   "matchday": {
    "competitionId": "25",
    "dateFrom": "2026-10-12T06:00:00+0000",
@@ -1382,87 +1440,6 @@
    "type": "MATCHDAY"
   },
   "referees": [
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250171397.jpg"
-    },
-    "person": {
-     "countryCode": "MDA",
-     "gender": "FEMALE",
-     "id": "250171397",
-     "translations": {
-      "countryName": {
-       "EN": "Moldova",
-       "FR": "Moldavie",
-       "DE": "Moldau",
-       "ES": "Moldavia",
-       "PT": "Moldávia",
-       "IT": "Moldavia",
-       "RU": "Молдова",
-       "ZH": "摩尔多瓦",
-       "AR": "مولدوفا"
-      },
-      "firstName": {
-       "EN": "Elena",
-       "FR": "Elena",
-       "DE": "Elena",
-       "ES": "Elena",
-       "PT": "Elena",
-       "IT": "Elena",
-       "RU": "Елена",
-       "ZH": "Elena",
-       "AR": "Elena"
-      },
-      "lastName": {
-       "EN": "Gobjila",
-       "FR": "Gobjila",
-       "DE": "Gobjila",
-       "ES": "Gobjila",
-       "PT": "Gobjila",
-       "IT": "Gobjila",
-       "RU": "Гобжилэ",
-       "ZH": "Gobjila",
-       "AR": "Gobjila"
-      },
-      "name": {
-       "EN": "Elena Gobjila",
-       "FR": "Elena Gobjila",
-       "DE": "Elena Gobjila",
-       "ES": "Elena Gobjila",
-       "PT": "Elena Gobjila",
-       "IT": "Elena Gobjila",
-       "RU": "Елена Гобжилэ",
-       "ZH": "Elena Gobjila",
-       "AR": "Elena Gobjila"
-      },
-      "shortName": {
-       "EN": "Gobjila",
-       "FR": "Gobjila",
-       "DE": "Gobjila",
-       "ES": "Gobjila",
-       "PT": "Gobjila",
-       "IT": "Gobjila",
-       "RU": "Гобжилэ",
-       "ZH": "Gobjila",
-       "AR": "Gobjila"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
-   },
    {
     "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250173189.jpg"
@@ -1627,6 +1604,87 @@
    },
    {
     "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250103729.jpg"
+    },
+    "person": {
+     "countryCode": "HUN",
+     "gender": "FEMALE",
+     "id": "250103729",
+     "translations": {
+      "countryName": {
+       "EN": "Hungary",
+       "FR": "Hongrie",
+       "DE": "Ungarn",
+       "ES": "Hungría",
+       "PT": "Hungria",
+       "IT": "Ungheria",
+       "RU": "Венгрия",
+       "ZH": "匈牙利",
+       "AR": "المجر"
+      },
+      "firstName": {
+       "EN": "Csilla",
+       "FR": "Csilla",
+       "DE": "Csilla",
+       "ES": "Csilla",
+       "PT": "Csilla",
+       "IT": "Csilla",
+       "RU": "Csilla",
+       "ZH": "Csilla",
+       "AR": "Csilla"
+      },
+      "lastName": {
+       "EN": "Révész",
+       "FR": "Révész",
+       "DE": "Révész",
+       "ES": "Révész",
+       "PT": "Révész",
+       "IT": "Révész",
+       "RU": "Révész",
+       "ZH": "Révész",
+       "AR": "Révész"
+      },
+      "name": {
+       "EN": "Csilla Révész",
+       "FR": "Csilla Révész",
+       "DE": "Csilla Révész",
+       "ES": "Csilla Révész",
+       "PT": "Csilla Révész",
+       "IT": "Csilla Révész",
+       "RU": "Шилла Ревеж",
+       "ZH": "Csilla Révész",
+       "AR": "Csilla Révész"
+      },
+      "shortName": {
+       "EN": "Révész",
+       "FR": "Révész",
+       "DE": "Révész",
+       "ES": "Révész",
+       "PT": "Révész",
+       "IT": "Révész",
+       "RU": "Ревеж",
+       "ZH": "Révész",
+       "AR": "Révész"
+      }
+     }
+    },
+    "role": "ASSISTANT_REFEREE_TWO",
+    "translations": {
+     "roleName": {
+      "EN": "Assistant Referee Two",
+      "FR": "2e arbitre assistant(e)",
+      "DE": "Schiedsrichterassistent zwei",
+      "ES": "Árbitro/a Asistente Dos",
+      "PT": "Árbitro(a)-assistente 2",
+      "IT": "Assistente arbitrale due",
+      "RU": "Ассистент рефери 2",
+      "ZH": "Assistant referee two",
+      "AR": "الحكم المساعد الثاني"
+     }
+    }
+   },
+   {
+    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250091992.jpg"
     },
     "person": {
@@ -1708,82 +1766,82 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250103729.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250171397.jpg"
     },
     "person": {
-     "countryCode": "HUN",
+     "countryCode": "MDA",
      "gender": "FEMALE",
-     "id": "250103729",
+     "id": "250171397",
      "translations": {
       "countryName": {
-       "EN": "Hungary",
-       "FR": "Hongrie",
-       "DE": "Ungarn",
-       "ES": "Hungría",
-       "PT": "Hungria",
-       "IT": "Ungheria",
-       "RU": "Венгрия",
-       "ZH": "匈牙利",
-       "AR": "المجر"
+       "EN": "Moldova",
+       "FR": "Moldavie",
+       "DE": "Moldau",
+       "ES": "Moldavia",
+       "PT": "Moldávia",
+       "IT": "Moldavia",
+       "RU": "Молдова",
+       "ZH": "摩尔多瓦",
+       "AR": "مولدوفا"
       },
       "firstName": {
-       "EN": "Csilla",
-       "FR": "Csilla",
-       "DE": "Csilla",
-       "ES": "Csilla",
-       "PT": "Csilla",
-       "IT": "Csilla",
-       "RU": "Csilla",
-       "ZH": "Csilla",
-       "AR": "Csilla"
+       "EN": "Elena",
+       "FR": "Elena",
+       "DE": "Elena",
+       "ES": "Elena",
+       "PT": "Elena",
+       "IT": "Elena",
+       "RU": "Елена",
+       "ZH": "Elena",
+       "AR": "Elena"
       },
       "lastName": {
-       "EN": "Révész",
-       "FR": "Révész",
-       "DE": "Révész",
-       "ES": "Révész",
-       "PT": "Révész",
-       "IT": "Révész",
-       "RU": "Révész",
-       "ZH": "Révész",
-       "AR": "Révész"
+       "EN": "Gobjila",
+       "FR": "Gobjila",
+       "DE": "Gobjila",
+       "ES": "Gobjila",
+       "PT": "Gobjila",
+       "IT": "Gobjila",
+       "RU": "Гобжилэ",
+       "ZH": "Gobjila",
+       "AR": "Gobjila"
       },
       "name": {
-       "EN": "Csilla Révész",
-       "FR": "Csilla Révész",
-       "DE": "Csilla Révész",
-       "ES": "Csilla Révész",
-       "PT": "Csilla Révész",
-       "IT": "Csilla Révész",
-       "RU": "Шилла Ревеж",
-       "ZH": "Csilla Révész",
-       "AR": "Csilla Révész"
+       "EN": "Elena Gobjila",
+       "FR": "Elena Gobjila",
+       "DE": "Elena Gobjila",
+       "ES": "Elena Gobjila",
+       "PT": "Elena Gobjila",
+       "IT": "Elena Gobjila",
+       "RU": "Елена Гобжилэ",
+       "ZH": "Elena Gobjila",
+       "AR": "Elena Gobjila"
       },
       "shortName": {
-       "EN": "Révész",
-       "FR": "Révész",
-       "DE": "Révész",
-       "ES": "Révész",
-       "PT": "Révész",
-       "IT": "Révész",
-       "RU": "Ревеж",
-       "ZH": "Révész",
-       "AR": "Révész"
+       "EN": "Gobjila",
+       "FR": "Gobjila",
+       "DE": "Gobjila",
+       "ES": "Gobjila",
+       "PT": "Gobjila",
+       "IT": "Gobjila",
+       "RU": "Гобжилэ",
+       "ZH": "Gobjila",
+       "AR": "Gobjila"
       }
      }
     },
-    "role": "ASSISTANT_REFEREE_TWO",
+    "role": "REFEREE",
     "translations": {
      "roleName": {
-      "EN": "Assistant Referee Two",
-      "FR": "2e arbitre assistant(e)",
-      "DE": "Schiedsrichterassistent zwei",
-      "ES": "Árbitro/a Asistente Dos",
-      "PT": "Árbitro(a)-assistente 2",
-      "IT": "Assistente arbitrale due",
-      "RU": "Ассистент рефери 2",
-      "ZH": "Assistant referee two",
-      "AR": "الحكم المساعد الثاني"
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
      }
     }
    },

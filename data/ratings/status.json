@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-05T06:26:54+09:00",
+ "taken_at": "2026-12-05T19:32:14+09:00",
  "sources": {
   "eloratings": {
    "ok": true,
@@ -17,9 +17,9 @@
    "error": null
   },
   "hltv": {
-   "ok": true,
-   "n": 233,
-   "error": null
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous": true
   },
   "vrs": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "vlr": {
    "ok": true,
-   "n": 128,
+   "n": 129,
    "error": null
   },
   "world_rugby": {
