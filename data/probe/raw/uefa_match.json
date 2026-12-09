@@ -140,6 +140,36 @@
    "type": "CUP"
   },
   "competitionPhase": "TOURNAMENT",
+  "condition": {
+   "pitchCondition": "WET",
+   "temperature": -2,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "wet",
+     "FR": "très humide",
+     "DE": "nass",
+     "ES": "húmedo",
+     "PT": "molhado",
+     "IT": "umido",
+     "RU": "сырое",
+     "ZH": "潮湿",
+     "AR": "أرضية مبتلة"
+    },
+    "weatherConditionName": {
+     "EN": "Cloudy",
+     "FR": "nuageux",
+     "DE": "bewölkt",
+     "ES": "Nublado",
+     "PT": "Nublado",
+     "IT": "Nuvoloso",
+     "RU": "Облачно",
+     "ZH": "多云",
+     "AR": "غائم"
+    }
+   },
+   "weatherCondition": "CLOUDY"
+  },
+  "fullTimeAt": "2026-12-09T11:04:33.923Z",
   "homeTeam": {
    "associationId": "265146",
    "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/KAZ.svg",
@@ -239,7 +269,8 @@
     }
    }
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
+  "matchAttendance": 100,
   "matchday": {
    "competitionId": "2008",
    "dateFrom": "2026-12-08T07:00:00+0000",
@@ -278,169 +309,1143 @@
    },
    "type": "SECOND_LEG"
   },
+  "playerEvents": {
+   "penaltyScorers": [
+    {
+     "id": "9d6444c4-b16c-464d-893f-27f0309d5115",
+     "penaltyType": "MISSED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-10-20",
+      "clubId": "2614665",
+      "clubJerseyNumber": "25",
+      "clubShirtName": "Fejgl",
+      "countryCode": "CZE",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "MALE",
+      "id": "250225891",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250225891.jpg",
+      "internationalName": "Matěj Fejgl",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalShirtName": "Fejgl",
+      "translations": {
+       "countryName": {
+        "EN": "Czechia",
+        "FR": "Tchéquie",
+        "DE": "Tschechien",
+        "ES": "Chequia",
+        "PT": "Chéquia",
+        "IT": "Cechia",
+        "RU": "Чехия",
+        "ZH": "捷克语",
+        "AR": "جمهورية التشيك"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "firstName": {
+        "EN": "Matěj",
+        "FR": "Matěj",
+        "DE": "Matěj",
+        "ES": "Matěj",
+        "PT": "Matěj",
+        "IT": "Matěj",
+        "RU": "Матей",
+        "ZH": "Matěj",
+        "AR": "Matěj"
+       },
+       "lastName": {
+        "EN": "Fejgl",
+        "FR": "Fejgl",
+        "DE": "Fejgl",
+        "ES": "Fejgl",
+        "PT": "Fejgl",
+        "IT": "Fejgl",
+        "RU": "Фейгл",
+        "ZH": "Fejgl",
+        "AR": "Fejgl"
+       },
+       "name": {
+        "EN": "Matěj Fejgl",
+        "FR": "Matěj Fejgl",
+        "DE": "Matěj Fejgl",
+        "ES": "Matěj Fejgl",
+        "PT": "Matěj Fejgl",
+        "IT": "Matěj Fejgl",
+        "RU": "Матей Фейгл",
+        "ZH": "Matěj Fejgl",
+        "AR": "Matěj Fejgl"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "shortName": {
+        "EN": "Fejgl",
+        "FR": "Fejgl",
+        "DE": "Fejgl",
+        "ES": "Fejgl",
+        "PT": "Fejgl",
+        "IT": "Fejgl",
+        "RU": "Фейгл",
+        "ZH": "Fejgl",
+        "AR": "Fejgl"
+       }
+      }
+     },
+     "teamId": "2614665",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "76bfeddd-ca9f-4c3a-a381-291c1ebd1657",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-04-02",
+      "clubId": "79970",
+      "clubJerseyNumber": "73",
+      "clubShirtName": "Kalikulov",
+      "countryCode": "KAZ",
+      "fieldPosition": "DEFENDER",
+      "gender": "MALE",
+      "id": "250201510",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250201510.jpg",
+      "internationalName": "Akezhan Kalikulov",
+      "nationalFieldPosition": "DEFENDER",
+      "nationalJerseyNumber": "2",
+      "nationalShirtName": "Kalikulov",
+      "nationalTeamId": "365146",
+      "translations": {
+       "countryName": {
+        "EN": "Kazakhstan",
+        "FR": "Kazakhstan",
+        "DE": "Kasachstan",
+        "ES": "Kazajstán",
+        "PT": "Cazaquistão",
+        "IT": "Kazakistan",
+        "RU": "Казахстан",
+        "ZH": "哈萨克斯坦",
+        "AR": "كازاخستان"
+       },
+       "fieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "firstName": {
+        "EN": "Akezhan",
+        "FR": "Akezhan",
+        "DE": "Akezhan",
+        "ES": "Akezhan",
+        "PT": "Akezhan",
+        "IT": "Akezhan",
+        "RU": "Акежан",
+        "ZH": "阿克詹",
+        "AR": "أكيزهان "
+       },
+       "lastName": {
+        "EN": "Kalikulov",
+        "FR": "Kalikulov",
+        "DE": "Kalikulov",
+        "ES": "Kalikulov",
+        "PT": "Kalikulov",
+        "IT": "Kalikulov",
+        "RU": "Каликулов",
+        "ZH": "卡利库洛夫",
+        "AR": "كاليكولوف"
+       },
+       "name": {
+        "EN": "Akezhan Kalikulov",
+        "FR": "Akezhan Kalikulov",
+        "DE": "Akezhan Kalikulov",
+        "ES": "Akezhan Kalikulov",
+        "PT": "Akezhan Kalikulov",
+        "IT": "Akezhan Kalikulov",
+        "RU": "Акежан Каликулов",
+        "ZH": "阿克詹·卡利库洛夫",
+        "AR": "أكيزهان كاليكولوف"
+       },
+       "nationalFieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "shortName": {
+        "EN": "Kalikulov",
+        "FR": "Kalikulov",
+        "DE": "Kalikulov",
+        "ES": "Kalikulov",
+        "PT": "Kalikulov",
+        "IT": "Kalikulov",
+        "RU": "Каликулов",
+        "ZH": "卡利库洛夫",
+        "AR": "كاليكولوف"
+       }
+      }
+     },
+     "teamId": "2608296",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "7db4799e-4153-4f82-994a-bf84b1974914",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "19",
+      "birthDate": "2007-06-25",
+      "clubId": "59878",
+      "clubJerseyNumber": "21",
+      "clubShirtName": "Ponikelský",
+      "countryCode": "CZE",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "MALE",
+      "id": "250222014",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250222014.jpg",
+      "internationalName": "Štěpán Ponikelský",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalShirtName": "Ponikelský",
+      "translations": {
+       "countryName": {
+        "EN": "Czechia",
+        "FR": "Tchéquie",
+        "DE": "Tschechien",
+        "ES": "Chequia",
+        "PT": "Chéquia",
+        "IT": "Cechia",
+        "RU": "Чехия",
+        "ZH": "捷克语",
+        "AR": "جمهورية التشيك"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "firstName": {
+        "EN": "Štěpán",
+        "FR": "Štěpán",
+        "DE": "Štěpán",
+        "ES": "Štěpán",
+        "PT": "Štěpán",
+        "IT": "Štěpán",
+        "RU": "Штепан",
+        "ZH": "Štěpán",
+        "AR": "Štěpán"
+       },
+       "lastName": {
+        "EN": "Ponikelský",
+        "FR": "Ponikelský",
+        "DE": "Ponikelský",
+        "ES": "Ponikelský",
+        "PT": "Ponikelský",
+        "IT": "Ponikelský",
+        "RU": "Поникелски",
+        "ZH": "Ponikelský",
+        "AR": "Ponikelský"
+       },
+       "name": {
+        "EN": "Štěpán Ponikelský",
+        "FR": "Štěpán Ponikelský",
+        "DE": "Štěpán Ponikelský",
+        "ES": "Štěpán Ponikelský",
+        "PT": "Štěpán Ponikelský",
+        "IT": "Štěpán Ponikelský",
+        "RU": "Штепан Поникелски",
+        "ZH": "Štěpán Ponikelský",
+        "AR": "Štěpán Ponikelský"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "shortName": {
+        "EN": "Ponikelský",
+        "FR": "Ponikelský",
+        "DE": "Ponikelský",
+        "ES": "Ponikelský",
+        "PT": "Ponikelský",
+        "IT": "Ponikelský",
+        "RU": "Поникелски",
+        "ZH": "Ponikelský",
+        "AR": "Ponikelský"
+       }
+      }
+     },
+     "teamId": "2614665",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "edc4ea20-6359-4dfd-b759-15bd21a5c7a1",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-08-23",
+      "clubId": "79970",
+      "clubJerseyNumber": "26",
+      "clubShirtName": "Toleukhan",
+      "countryCode": "KAZ",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "MALE",
+      "id": "250203533",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250203533.jpg",
+      "internationalName": "Abylay Toleukhan",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "10",
+      "nationalShirtName": "Toleukhan",
+      "nationalTeamId": "365146",
+      "translations": {
+       "countryName": {
+        "EN": "Kazakhstan",
+        "FR": "Kazakhstan",
+        "DE": "Kasachstan",
+        "ES": "Kazajstán",
+        "PT": "Cazaquistão",
+        "IT": "Kazakistan",
+        "RU": "Казахстан",
+        "ZH": "哈萨克斯坦",
+        "AR": "كازاخستان"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "firstName": {
+        "EN": "Abylay",
+        "FR": "Abylay",
+        "DE": "Abylay",
+        "ES": "Abylay",
+        "PT": "Abylay",
+        "IT": "Abylay",
+        "RU": "Абылай",
+        "ZH": "阿比莱伊",
+        "AR": "أبيلاي "
+       },
+       "lastName": {
+        "EN": "Toleukhan",
+        "FR": "Toleukhan",
+        "DE": "Toleukhan",
+        "ES": "Toleukhan",
+        "PT": "Toleukhan",
+        "IT": "Toleukhan",
+        "RU": "Толеухан",
+        "ZH": "托卢汗",
+        "AR": "توليوخان"
+       },
+       "name": {
+        "EN": "Abylay Toleukhan",
+        "FR": "Abylay Toleukhan",
+        "DE": "Abylay Toleukhan",
+        "ES": "Abylay Toleukhan",
+        "PT": "Abylay Toleukhan",
+        "IT": "Abylay Toleukhan",
+        "RU": "Абылай Толеухан",
+        "ZH": "阿比莱伊·托卢汗",
+        "AR": "أبيلاي توليوخان"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Toleukhan",
+        "FR": "Toleukhan",
+        "DE": "Toleukhan",
+        "ES": "Toleukhan",
+        "PT": "Toleukhan",
+        "IT": "Toleukhan",
+        "RU": "Толеухан",
+        "ZH": "托卢汗",
+        "AR": "توليوخان"
+       }
+      }
+     },
+     "teamId": "2608296",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "2b273000-3baa-4fd7-90f1-fbf2fc514878",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "19",
+      "birthDate": "2007-03-20",
+      "clubId": "2614665",
+      "clubJerseyNumber": "17",
+      "clubShirtName": "Hronek",
+      "countryCode": "CZE",
+      "detailedFieldPosition": "UNKNOWN",
+      "fieldPosition": "DEFENDER",
+      "gender": "MALE",
+      "id": "250225893",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250225893.jpg",
+      "internationalName": "Alexandr Hronek",
+      "nationalFieldPosition": "DEFENDER",
+      "nationalShirtName": "Hronek",
+      "translations": {
+       "countryName": {
+        "EN": "Czechia",
+        "FR": "Tchéquie",
+        "DE": "Tschechien",
+        "ES": "Chequia",
+        "PT": "Chéquia",
+        "IT": "Cechia",
+        "RU": "Чехия",
+        "ZH": "捷克语",
+        "AR": "جمهورية التشيك"
+       },
+       "fieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "firstName": {
+        "EN": "Alexandr",
+        "FR": "Alexandr",
+        "DE": "Alexandr",
+        "ES": "Alexandr",
+        "PT": "Alexandr",
+        "IT": "Alexandr",
+        "RU": "Александр",
+        "ZH": "Alexandr",
+        "AR": "Alexandr"
+       },
+       "lastName": {
+        "EN": "Hronek",
+        "FR": "Hronek",
+        "DE": "Hronek",
+        "ES": "Hronek",
+        "PT": "Hronek",
+        "IT": "Hronek",
+        "RU": "Гронек",
+        "ZH": "Hronek",
+        "AR": "Hronek"
+       },
+       "name": {
+        "EN": "Alexandr Hronek",
+        "FR": "Alexandr Hronek",
+        "DE": "Alexandr Hronek",
+        "ES": "Alexandr Hronek",
+        "PT": "Alexandr Hronek",
+        "IT": "Alexandr Hronek",
+        "RU": "Александр Гронек",
+        "ZH": "Alexandr Hronek",
+        "AR": "Alexandr Hronek"
+       },
+       "nationalFieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "shortName": {
+        "EN": "Hronek",
+        "FR": "Hronek",
+        "DE": "Hronek",
+        "ES": "Hronek",
+        "PT": "Hronek",
+        "IT": "Hronek",
+        "RU": "Гронек",
+        "ZH": "Hronek",
+        "AR": "Hronek"
+       }
+      }
+     },
+     "teamId": "2614665",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "14e7c96b-8e1a-4cf2-93f2-3d7f2c4a6df0",
+     "penaltyType": "MISSED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-01-30",
+      "clubId": "2608296",
+      "clubJerseyNumber": "75",
+      "clubShirtName": "Kenesbekov",
+      "countryCode": "KAZ",
+      "fieldPosition": "DEFENDER",
+      "gender": "MALE",
+      "id": "250201509",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250201509.jpg",
+      "internationalName": "Raimbek Kenesbekov",
+      "nationalFieldPosition": "DEFENDER",
+      "nationalJerseyNumber": "6",
+      "nationalShirtName": "Kenesbekov",
+      "nationalTeamId": "365146",
+      "translations": {
+       "countryName": {
+        "EN": "Kazakhstan",
+        "FR": "Kazakhstan",
+        "DE": "Kasachstan",
+        "ES": "Kazajstán",
+        "PT": "Cazaquistão",
+        "IT": "Kazakistan",
+        "RU": "Казахстан",
+        "ZH": "哈萨克斯坦",
+        "AR": "كازاخستان"
+       },
+       "fieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "firstName": {
+        "EN": "Raimbek",
+        "FR": "Raimbek",
+        "DE": "Raimbek",
+        "ES": "Raimbek",
+        "PT": "Raimbek",
+        "IT": "Raimbek",
+        "RU": "Раимбек",
+        "ZH": "Raimbek",
+        "AR": "Raimbek"
+       },
+       "lastName": {
+        "EN": "Kenesbekov",
+        "FR": "Kenesbekov",
+        "DE": "Kenesbekov",
+        "ES": "Kenesbekov",
+        "PT": "Kenesbekov",
+        "IT": "Kenesbekov",
+        "RU": "Кенесбеков",
+        "ZH": "Kenesbekov",
+        "AR": "Kenesbekov"
+       },
+       "name": {
+        "EN": "Raimbek Kenesbekov",
+        "FR": "Raimbek Kenesbekov",
+        "DE": "Raimbek Kenesbekov",
+        "ES": "Raimbek Kenesbekov",
+        "PT": "Raimbek Kenesbekov",
+        "IT": "Raimbek Kenesbekov",
+        "RU": "Раимбек Кенесбеков",
+        "ZH": "Raimbek Kenesbekov",
+        "AR": "Raimbek Kenesbekov"
+       },
+       "nationalFieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "shortName": {
+        "EN": "Kenesbekov",
+        "FR": "Kenesbekov",
+        "DE": "Kenesbekov",
+        "ES": "Kenesbekov",
+        "PT": "Kenesbekov",
+        "IT": "Kenesbekov",
+        "RU": "Кенесбеков",
+        "ZH": "Kenesbekov",
+        "AR": "Kenesbekov"
+       }
+      }
+     },
+     "teamId": "2608296",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "f0895957-8165-45a6-ae7e-7551ec9f7cf1",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "17",
+      "birthDate": "2009-08-26",
+      "clubId": "2614665",
+      "clubJerseyNumber": "24",
+      "clubShirtName": "Cvejn",
+      "countryCode": "CZE",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250215147",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250215147.jpg",
+      "internationalName": "Dominik Cvejn",
+      "nationalFieldPosition": "DEFENDER",
+      "nationalJerseyNumber": "8",
+      "nationalShirtName": "Cvejn",
+      "nationalTeamId": "458837",
+      "translations": {
+       "countryName": {
+        "EN": "Czechia",
+        "FR": "Tchéquie",
+        "DE": "Tschechien",
+        "ES": "Chequia",
+        "PT": "Chéquia",
+        "IT": "Cechia",
+        "RU": "Чехия",
+        "ZH": "捷克语",
+        "AR": "جمهورية التشيك"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Dominik",
+        "FR": "Dominik",
+        "DE": "Dominik",
+        "ES": "Dominik",
+        "PT": "Dominik",
+        "IT": "Dominik",
+        "RU": "Доминик",
+        "ZH": "Dominik",
+        "AR": "Dominik"
+       },
+       "lastName": {
+        "EN": "Cvejn",
+        "FR": "Cvejn",
+        "DE": "Cvejn",
+        "ES": "Cvejn",
+        "PT": "Cvejn",
+        "IT": "Cvejn",
+        "RU": "Цвейн",
+        "ZH": "Cvejn",
+        "AR": "Cvejn"
+       },
+       "name": {
+        "EN": "Dominik Cvejn",
+        "FR": "Dominik Cvejn",
+        "DE": "Dominik Cvejn",
+        "ES": "Dominik Cvejn",
+        "PT": "Dominik Cvejn",
+        "IT": "Dominik Cvejn",
+        "RU": "Доминик Цвейн",
+        "ZH": "Dominik Cvejn",
+        "AR": "Dominik Cvejn"
+       },
+       "nationalFieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "shortName": {
+        "EN": "Cvejn",
+        "FR": "Cvejn",
+        "DE": "Cvejn",
+        "ES": "Cvejn",
+        "PT": "Cvejn",
+        "IT": "Cvejn",
+        "RU": "Цвейн",
+        "ZH": "Cvejn",
+        "AR": "Cvejn"
+       }
+      }
+     },
+     "teamId": "2614665",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "1c293d5c-5f28-4945-9e02-aefdb0ac8fce",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-02-27",
+      "clubId": "2608296",
+      "clubJerseyNumber": "87",
+      "clubShirtName": "Yerkin",
+      "countryCode": "KAZ",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "MALE",
+      "id": "250206598",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250206598.jpg",
+      "internationalName": "Nurzhan Yerkin",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalJerseyNumber": "18",
+      "nationalShirtName": "Yerkin",
+      "nationalTeamId": "465146",
+      "translations": {
+       "countryName": {
+        "EN": "Kazakhstan",
+        "FR": "Kazakhstan",
+        "DE": "Kasachstan",
+        "ES": "Kazajstán",
+        "PT": "Cazaquistão",
+        "IT": "Kazakistan",
+        "RU": "Казахстан",
+        "ZH": "哈萨克斯坦",
+        "AR": "كازاخستان"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "firstName": {
+        "EN": "Nurzhan",
+        "FR": "Nurzhan",
+        "DE": "Nurzhan",
+        "ES": "Nurzhan",
+        "PT": "Nurzhan",
+        "IT": "Nurzhan",
+        "RU": "Нуржан",
+        "ZH": "Nurzhan",
+        "AR": "Nurzhan"
+       },
+       "lastName": {
+        "EN": "Yerkin",
+        "FR": "Yerkin",
+        "DE": "Yerkin",
+        "ES": "Yerkin",
+        "PT": "Yerkin",
+        "IT": "Yerkin",
+        "RU": "Еркин",
+        "ZH": "Yerkin",
+        "AR": "Yerkin"
+       },
+       "name": {
+        "EN": "Nurzhan Yerkin",
+        "FR": "Nurzhan Yerkin",
+        "DE": "Nurzhan Yerkin",
+        "ES": "Nurzhan Yerkin",
+        "PT": "Nurzhan Yerkin",
+        "IT": "Nurzhan Yerkin",
+        "RU": "Нуржан Еркин",
+        "ZH": "Nurzhan Yerkin",
+        "AR": "Nurzhan Yerkin"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "shortName": {
+        "EN": "Yerkin",
+        "FR": "Yerkin",
+        "DE": "Yerkin",
+        "ES": "Yerkin",
+        "PT": "Yerkin",
+        "IT": "Yerkin",
+        "RU": "Еркин",
+        "ZH": "Yerkin",
+        "AR": "Yerkin"
+       }
+      }
+     },
+     "teamId": "2608296",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "f1d83647-0112-4e12-b26f-0a3924c73910",
+     "penaltyType": "SCORED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-02-14",
+      "clubId": "2614665",
+      "clubJerseyNumber": "16",
+      "clubShirtName": "Poděbradský",
+      "countryCode": "CZE",
+      "fieldPosition": "DEFENDER",
+      "gender": "MALE",
+      "id": "250225913",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250225913.jpg",
+      "internationalName": "Tomáš Poděbradský",
+      "nationalFieldPosition": "DEFENDER",
+      "nationalShirtName": "Poděbradský",
+      "translations": {
+       "countryName": {
+        "EN": "Czechia",
+        "FR": "Tchéquie",
+        "DE": "Tschechien",
+        "ES": "Chequia",
+        "PT": "Chéquia",
+        "IT": "Cechia",
+        "RU": "Чехия",
+        "ZH": "捷克语",
+        "AR": "جمهورية التشيك"
+       },
+       "fieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "firstName": {
+        "EN": "Tomáš",
+        "FR": "Tomáš",
+        "DE": "Tomáš",
+        "ES": "Tomáš",
+        "PT": "Tomáš",
+        "IT": "Tomáš",
+        "RU": "Томаш",
+        "ZH": "Tomáš",
+        "AR": "Tomáš"
+       },
+       "lastName": {
+        "EN": "Poděbradský",
+        "FR": "Poděbradský",
+        "DE": "Poděbradský",
+        "ES": "Poděbradský",
+        "PT": "Poděbradský",
+        "IT": "Poděbradský",
+        "RU": "Подебрадски",
+        "ZH": "Poděbradský",
+        "AR": "Poděbradský"
+       },
+       "name": {
+        "EN": "Tomáš Poděbradský",
+        "FR": "Tomáš Poděbradský",
+        "DE": "Tomáš Poděbradský",
+        "ES": "Tomáš Poděbradský",
+        "PT": "Tomáš Poděbradský",
+        "IT": "Tomáš Poděbradský",
+        "RU": "Томаш Подебрадски",
+        "ZH": "Tomáš Poděbradský",
+        "AR": "Tomáš Poděbradský"
+       },
+       "nationalFieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "shortName": {
+        "EN": "Poděbradský",
+        "FR": "Poděbradský",
+        "DE": "Poděbradský",
+        "ES": "Poděbradský",
+        "PT": "Poděbradský",
+        "IT": "Poděbradský",
+        "RU": "Подебрадски",
+        "ZH": "Poděbradský",
+        "AR": "Poděbradský"
+       }
+      }
+     },
+     "teamId": "2614665",
+     "teamIdProvider": "FAME"
+    },
+    {
+     "id": "c3a854fd-667c-40fb-9f7a-68acadb8b921",
+     "penaltyType": "MISSED",
+     "phase": "PENALTY",
+     "player": {
+      "age": "19",
+      "birthDate": "2007-01-02",
+      "clubId": "79970",
+      "clubJerseyNumber": "21",
+      "clubShirtName": "Bazarbayev",
+      "countryCode": "KAZ",
+      "fieldPosition": "DEFENDER",
+      "gender": "MALE",
+      "id": "250201520",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250201520.jpg",
+      "internationalName": "Amirbek Bazarbayev",
+      "nationalFieldPosition": "DEFENDER",
+      "nationalJerseyNumber": "4",
+      "nationalShirtName": "Bazarbayev",
+      "nationalTeamId": "365146",
+      "translations": {
+       "countryName": {
+        "EN": "Kazakhstan",
+        "FR": "Kazakhstan",
+        "DE": "Kasachstan",
+        "ES": "Kazajstán",
+        "PT": "Cazaquistão",
+        "IT": "Kazakistan",
+        "RU": "Казахстан",
+        "ZH": "哈萨克斯坦",
+        "AR": "كازاخستان"
+       },
+       "fieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "firstName": {
+        "EN": "Amirbek",
+        "FR": "Amirbek",
+        "DE": "Amirbek",
+        "ES": "Amirbek",
+        "PT": "Amirbek",
+        "IT": "Amirbek",
+        "RU": "Амирбек",
+        "ZH": "阿米尔贝克",
+        "AR": "أميربيك "
+       },
+       "lastName": {
+        "EN": "Bazarbayev",
+        "FR": "Bazarbayev",
+        "DE": "Bazarbayev",
+        "ES": "Bazarbayev",
+        "PT": "Bazarbayev",
+        "IT": "Bazarbayev",
+        "RU": "Базарбаев",
+        "ZH": "巴扎尔巴耶夫",
+        "AR": "بازارباييف"
+       },
+       "name": {
+        "EN": "Amirbek Bazarbayev",
+        "FR": "Amirbek Bazarbayev",
+        "DE": "Amirbek Bazarbayev",
+        "ES": "Amirbek Bazarbayev",
+        "PT": "Amirbek Bazarbayev",
+        "IT": "Amirbek Bazarbayev",
+        "RU": "Амирбек Базарбаев",
+        "ZH": "阿米尔贝克·巴扎尔巴耶夫",
+        "AR": "أميربيك بازارباييف"
+       },
+       "nationalFieldPosition": {
+        "EN": "Defender",
+        "FR": "Défenseur",
+        "DE": "Verteidiger",
+        "ES": "Defensa",
+        "PT": "Defesa",
+        "IT": "Difensore",
+        "RU": "Защитник",
+        "ZH": "后卫",
+        "AR": "مدافع"
+       },
+       "shortName": {
+        "EN": "Bazarbayev",
+        "FR": "Bazarbayev",
+        "DE": "Bazarbayev",
+        "ES": "Bazarbayev",
+        "PT": "Bazarbayev",
+        "IT": "Bazarbayev",
+        "RU": "Базарбаев",
+        "ZH": "巴扎尔巴耶夫",
+        "AR": "بازارباييف"
+       }
+      }
+     },
+     "teamId": "2608296",
+     "teamIdProvider": "FAME"
+    }
+   ],
+   "scorers": [
+    {
+     "goalType": "SCORED",
+     "id": "4523e997-6cdf-4da9-b2f3-8e91382e3a45",
+     "phase": "SECOND_HALF",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-04-04",
+      "clubId": "2608296",
+      "clubJerseyNumber": "76",
+      "clubShirtName": "Kerimkhan",
+      "countryCode": "KAZ",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250220460",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250220460.jpg",
+      "internationalName": "Yermukhammad Kerimkhan",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalJerseyNumber": "17",
+      "nationalShirtName": "Kerimkhan",
+      "nationalTeamId": "365146",
+      "translations": {
+       "countryName": {
+        "EN": "Kazakhstan",
+        "FR": "Kazakhstan",
+        "DE": "Kasachstan",
+        "ES": "Kazajstán",
+        "PT": "Cazaquistão",
+        "IT": "Kazakistan",
+        "RU": "Казахстан",
+        "ZH": "哈萨克斯坦",
+        "AR": "كازاخستان"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Yermukhammad",
+        "FR": "Yermukhammad",
+        "DE": "Yermukhammad",
+        "ES": "Yermukhammad",
+        "PT": "Yermukhammad",
+        "IT": "Yermukhammad",
+        "RU": "Ермухаммад",
+        "ZH": "Yermukhammad",
+        "AR": "Yermukhammad"
+       },
+       "lastName": {
+        "EN": "Kerimkhan",
+        "FR": "Kerimkhan",
+        "DE": "Kerimkhan",
+        "ES": "Kerimkhan",
+        "PT": "Kerimkhan",
+        "IT": "Kerimkhan",
+        "RU": "Керимхан",
+        "ZH": "Kerimkhan",
+        "AR": "Kerimkhan"
+       },
+       "name": {
+        "EN": "Yermukhammad Kerimkhan",
+        "FR": "Yermukhammad Kerimkhan",
+        "DE": "Yermukhammad Kerimkhan",
+        "ES": "Yermukhammad Kerimkhan",
+        "PT": "Yermukhammad Kerimkhan",
+        "IT": "Yermukhammad Kerimkhan",
+        "RU": "Ермухаммад Керимхан",
+        "ZH": "Yermukhammad Kerimkhan",
+        "AR": "Yermukhammad Kerimkhan"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "shortName": {
+        "EN": "Kerimkhan",
+        "FR": "Kerimkhan",
+        "DE": "Kerimkhan",
+        "ES": "Kerimkhan",
+        "PT": "Kerimkhan",
+        "IT": "Kerimkhan",
+        "RU": "Керимхан",
+        "ZH": "Kerimkhan",
+        "AR": "Kerimkhan"
+       }
+      }
+     },
+     "teamId": "2608296",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 59,
+      "second": 23
+     }
+    }
+   ]
+  },
   "referees": [
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250196053.jpg"
-    },
-    "person": {
-     "countryCode": "ISR",
-     "gender": "MALE",
-     "id": "250196053",
-     "translations": {
-      "countryName": {
-       "EN": "Israel",
-       "FR": "Israël",
-       "DE": "Israel",
-       "ES": "Israel",
-       "PT": "Israel",
-       "IT": "Israele",
-       "RU": "Израиль",
-       "ZH": "以色列",
-       "AR": "إسرائيل"
-      },
-      "firstName": {
-       "EN": "Gal",
-       "FR": "Gal",
-       "DE": "Gal",
-       "ES": "Gal",
-       "PT": "Gal",
-       "IT": "Gal",
-       "RU": "Галь",
-       "ZH": "Gal",
-       "AR": "جال "
-      },
-      "lastName": {
-       "EN": "Levi",
-       "FR": "Levi",
-       "DE": "Levi",
-       "ES": "Levi",
-       "PT": "Levi",
-       "IT": "Levi",
-       "RU": "Леви",
-       "ZH": "Levi",
-       "AR": "ليفي"
-      },
-      "name": {
-       "EN": "Gal Levi",
-       "FR": "Gal Levi",
-       "DE": "Gal Levi",
-       "ES": "Gal Levi",
-       "PT": "Gal Levi",
-       "IT": "Gal Levi",
-       "RU": "Галь Леви",
-       "ZH": "Gal Levi",
-       "AR": "جال ليفي"
-      },
-      "shortName": {
-       "EN": "Levi",
-       "FR": "Levi",
-       "DE": "Levi",
-       "ES": "Levi",
-       "PT": "Levi",
-       "IT": "Levi",
-       "RU": "Леви",
-       "ZH": "Levi",
-       "AR": "ليفي"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichter",
-      "ES": "Árbitro",
-      "PT": "Árbitro",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Árbitro",
-      "AR": "الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/281404.jpg"
-    },
-    "person": {
-     "countryCode": "GEO",
-     "gender": "MALE",
-     "id": "281404",
-     "translations": {
-      "countryName": {
-       "EN": "Georgia",
-       "FR": "Géorgie",
-       "DE": "Georgien",
-       "ES": "Georgia",
-       "PT": "Geórgia",
-       "IT": "Georgia",
-       "RU": "Грузия",
-       "ZH": "格鲁吉亚",
-       "AR": "جورجيا"
-      },
-      "firstName": {
-       "EN": "George",
-       "FR": "George",
-       "DE": "George",
-       "ES": "George",
-       "PT": "George",
-       "IT": "George",
-       "RU": "George",
-       "ZH": "George",
-       "AR": "George"
-      },
-      "lastName": {
-       "EN": "Vadachkoria",
-       "FR": "Vadachkoria",
-       "DE": "Vadachkoria",
-       "ES": "Vadachkoria",
-       "PT": "Vadachkoria",
-       "IT": "Vadachkoria",
-       "RU": "Vadachkoria",
-       "ZH": "Vadachkoria",
-       "AR": "Vadachkoria"
-      },
-      "name": {
-       "EN": "Georgi Vadachkoria",
-       "FR": "Georgi Vadachkoria",
-       "DE": "Georgi Vadachkoria",
-       "ES": "Georgi Vadachkoria",
-       "PT": "Georgi Vadachkoria",
-       "IT": "Georgi Vadachkoria",
-       "RU": "Георгий Вадачкория",
-       "ZH": "乔治·瓦达奇科里亚",
-       "AR": "Georgi Vadachkoria"
-      },
-      "shortName": {
-       "EN": "Vadachkoria",
-       "FR": "Vadachkoria",
-       "DE": "Vadachkoria",
-       "ES": "Vadachkoria",
-       "PT": "Vadachkoria",
-       "IT": "Vadachkoria",
-       "RU": "Вадачкория",
-       "ZH": "瓦达奇科里亚",
-       "AR": "Vadachkoria"
-      }
-     }
-    },
-    "role": "REFEREE_OBSERVER",
-    "translations": {
-     "roleName": {
-      "EN": "Referee observer",
-      "FR": "Observateur d'arbitres",
-      "DE": "Referee observer",
-      "ES": "Observador arbitral",
-      "PT": "Observador de árbitro",
-      "IT": "Referee observer",
-      "RU": "Судейский наблюдатель",
-      "ZH": "Referee observer",
-      "AR": "مراقب الحكام"
-     }
-    }
-   },
    {
     "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250187571.jpg"
@@ -524,6 +1529,87 @@
    },
    {
     "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250196053.jpg"
+    },
+    "person": {
+     "countryCode": "ISR",
+     "gender": "MALE",
+     "id": "250196053",
+     "translations": {
+      "countryName": {
+       "EN": "Israel",
+       "FR": "Israël",
+       "DE": "Israel",
+       "ES": "Israel",
+       "PT": "Israel",
+       "IT": "Israele",
+       "RU": "Израиль",
+       "ZH": "以色列",
+       "AR": "إسرائيل"
+      },
+      "firstName": {
+       "EN": "Gal",
+       "FR": "Gal",
+       "DE": "Gal",
+       "ES": "Gal",
+       "PT": "Gal",
+       "IT": "Gal",
+       "RU": "Галь",
+       "ZH": "Gal",
+       "AR": "جال "
+      },
+      "lastName": {
+       "EN": "Levi",
+       "FR": "Levi",
+       "DE": "Levi",
+       "ES": "Levi",
+       "PT": "Levi",
+       "IT": "Levi",
+       "RU": "Леви",
+       "ZH": "Levi",
+       "AR": "ليفي"
+      },
+      "name": {
+       "EN": "Gal Levi",
+       "FR": "Gal Levi",
+       "DE": "Gal Levi",
+       "ES": "Gal Levi",
+       "PT": "Gal Levi",
+       "IT": "Gal Levi",
+       "RU": "Галь Леви",
+       "ZH": "Gal Levi",
+       "AR": "جال ليفي"
+      },
+      "shortName": {
+       "EN": "Levi",
+       "FR": "Levi",
+       "DE": "Levi",
+       "ES": "Levi",
+       "PT": "Levi",
+       "IT": "Levi",
+       "RU": "Леви",
+       "ZH": "Levi",
+       "AR": "ليفي"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichter",
+      "ES": "Árbitro",
+      "PT": "Árbitro",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Árbitro",
+      "AR": "الحكم"
+     }
+    }
+   },
+   {
+    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250216436.jpg"
     },
     "person": {
@@ -600,6 +1686,87 @@
       "RU": "Ассистент рефери 2",
       "ZH": "Árbitro-assistente 2",
       "AR": "مساعد الحكم الثاني"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/281404.jpg"
+    },
+    "person": {
+     "countryCode": "GEO",
+     "gender": "MALE",
+     "id": "281404",
+     "translations": {
+      "countryName": {
+       "EN": "Georgia",
+       "FR": "Géorgie",
+       "DE": "Georgien",
+       "ES": "Georgia",
+       "PT": "Geórgia",
+       "IT": "Georgia",
+       "RU": "Грузия",
+       "ZH": "格鲁吉亚",
+       "AR": "جورجيا"
+      },
+      "firstName": {
+       "EN": "George",
+       "FR": "George",
+       "DE": "George",
+       "ES": "George",
+       "PT": "George",
+       "IT": "George",
+       "RU": "George",
+       "ZH": "George",
+       "AR": "George"
+      },
+      "lastName": {
+       "EN": "Vadachkoria",
+       "FR": "Vadachkoria",
+       "DE": "Vadachkoria",
+       "ES": "Vadachkoria",
+       "PT": "Vadachkoria",
+       "IT": "Vadachkoria",
+       "RU": "Vadachkoria",
+       "ZH": "Vadachkoria",
+       "AR": "Vadachkoria"
+      },
+      "name": {
+       "EN": "Georgi Vadachkoria",
+       "FR": "Georgi Vadachkoria",
+       "DE": "Georgi Vadachkoria",
+       "ES": "Georgi Vadachkoria",
+       "PT": "Georgi Vadachkoria",
+       "IT": "Georgi Vadachkoria",
+       "RU": "Георгий Вадачкория",
+       "ZH": "乔治·瓦达奇科里亚",
+       "AR": "Georgi Vadachkoria"
+      },
+      "shortName": {
+       "EN": "Vadachkoria",
+       "FR": "Vadachkoria",
+       "DE": "Vadachkoria",
+       "ES": "Vadachkoria",
+       "PT": "Vadachkoria",
+       "IT": "Vadachkoria",
+       "RU": "Вадачкория",
+       "ZH": "瓦达奇科里亚",
+       "AR": "Vadachkoria"
+      }
+     }
+    },
+    "role": "REFEREE_OBSERVER",
+    "translations": {
+     "roleName": {
+      "EN": "Referee observer",
+      "FR": "Observateur d'arbitres",
+      "DE": "Referee observer",
+      "ES": "Observador arbitral",
+      "PT": "Observador de árbitro",
+      "IT": "Referee observer",
+      "RU": "Судейский наблюдатель",
+      "ZH": "Referee observer",
+      "AR": "مراقب الحكام"
      }
     }
    },
@@ -925,6 +2092,10 @@
      "utcOffsetInHours": 1
     },
     "score": {
+     "aggregate": {
+      "away": 1,
+      "home": 1
+     },
      "regular": {
       "away": 0,
       "home": 1
@@ -937,6 +2108,108 @@
     "status": "FINISHED",
     "type": "FIRST_LEG",
     "winner": {
+     "aggregate": {
+      "reason": "WIN_ON_PENALTIES",
+      "team": {
+       "associationId": "258837",
+       "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/CZE.svg",
+       "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2614665.png",
+       "confederationType": "UEFA",
+       "countryCode": "CZE",
+       "id": "2614665",
+       "idProvider": "FAME",
+       "internationalName": "Hradec Králové",
+       "isPlaceHolder": false,
+       "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2614665.png",
+       "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2614665.png",
+       "organizationId": "259878",
+       "teamCode": "HRA",
+       "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
+       "translations": {
+        "countryName": {
+         "EN": "Czechia",
+         "FR": "Tchéquie",
+         "DE": "Tschechien",
+         "ES": "Chequia",
+         "PT": "Chéquia",
+         "IT": "Cechia",
+         "RU": "Чехия",
+         "ZH": "捷克语",
+         "AR": "جمهورية التشيك"
+        },
+        "displayName": {
+         "EN": "Hradec Králové",
+         "FR": "Hradec Králové",
+         "DE": "Hradec Králové",
+         "ES": "Hradec Králové",
+         "PT": "Hradec Králové",
+         "IT": "Hradec Králové",
+         "RU": "Градец-Кралове",
+         "ZH": "FC Hradec Králové",
+         "AR": "FC Hradec Králové"
+        },
+        "displayOfficialName": {
+         "EN": "FC Hradec Králové",
+         "FR": "FC Hradec Králové",
+         "DE": "FC Hradec Králové",
+         "ES": "FC Hradec Králové",
+         "PT": "FC Hradec Králové",
+         "IT": "FC Hradec Králové",
+         "RU": "Градец-Кралове",
+         "ZH": "FC Hradec Králové",
+         "AR": "FC Hradec Králové"
+        },
+        "displayTeamCode": {
+         "EN": "HRA",
+         "FR": "HRA",
+         "DE": "HRA",
+         "ES": "HRA",
+         "PT": "HRA",
+         "IT": "HRA",
+         "RU": "HRA",
+         "ZH": "HRA",
+         "AR": "HRA"
+        },
+        "shortName": {
+         "EN": "Hradec Králové",
+         "FR": "Hradec Králové",
+         "DE": "Hradec Králové",
+         "ES": "Hradec Králové",
+         "PT": "Hradec Králové",
+         "IT": "Hradec Králové",
+         "RU": "Градец-Кралове",
+         "ZH": "Hradec Králové",
+         "AR": "Hradec Králové"
+        }
+       },
+       "typeIsNational": false,
+       "typeTeam": "DOMESTIC"
+      },
+      "translations": {
+       "reasonText": {
+        "EN": "Hradec Králové win on penalties",
+        "RU": "Градец-Кралове побеждает по пенальти",
+        "AR": " فاز FC Hradec Králové بركلات الترجيح",
+        "ES": "Hradec Králové gana en los penaltis",
+        "IT": "Hradec Králové vince ai rigori",
+        "FR": "Hradec Králové: victoire aux tirs au but",
+        "ZH": "FC Hradec Králové 点球大战取胜",
+        "DE": "Hradec Králové gewinnt im Elfmeterschießen",
+        "PT": "Hradec Králové vence nos penalties"
+       },
+       "reasonTextAbbr": {
+        "EN": "Hradec Králové ap",
+        "RU": "Градец-Кралове побеждает по пенальти",
+        "AR": "تأهل FC Hradec Králové",
+        "ES": "Hradec Králové gana en penaltis",
+        "IT": "Hradec Králové dcr",
+        "FR": "Hradec Králové: victoire aux t.a.b.\n",
+        "ZH": "FC Hradec Králové ap",
+        "DE": "Hradec Králové i.E.",
+        "PT": "Hradec Králové ap"
+       }
+      }
+     },
      "match": {
       "reason": "WIN_REGULAR",
       "team": {
@@ -1017,25 +2290,25 @@
       "translations": {
        "reasonText": {
         "EN": "Hradec Králové won the first leg",
-        "ES": "Hradec Králové ganó en la ida",
-        "ZH": "FC Hradec Králové 凭借首回合比赛结果晋级",
-        "PT": "Hradec Králové venceu a primeira mão",
         "RU": "Градец-Кралове выигрывает первый матч",
+        "AR": "FC Hradec Králové فاز في مباراة الذهاب",
+        "ES": "Hradec Králové ganó en la ida",
         "IT": "Hradec Králové ha vinto l'andata",
         "FR": "Hradec Králové a gagné l'aller",
+        "ZH": "FC Hradec Králové 凭借首回合比赛结果晋级",
         "DE": "Hradec Králové gewann das Hinspiel",
-        "AR": "FC Hradec Králové فاز في مباراة الذهاب"
+        "PT": "Hradec Králové venceu a primeira mão"
        },
        "reasonTextAbbr": {
         "EN": "Hradec Králové won",
-        "ES": "Ganó Hradec Králové",
-        "ZH": "FC Hradec Králové 获胜",
-        "PT": "Hradec Králové venceu",
         "RU": "Градец-Кралове побеждает",
+        "AR": "FC Hradec Králové فاز",
+        "ES": "Ganó Hradec Králové",
         "IT": "Hradec Králové ha vinto",
         "FR": "Hradec Králové: vainqueur",
+        "ZH": "FC Hradec Králové 获胜",
         "DE": "Hradec Králové gewinnt",
-        "AR": "FC Hradec Králové فاز"
+        "PT": "Hradec Králové venceu"
        }
       }
      }
@@ -1123,6 +2396,24 @@
      "ZH": "Champions path R3",
      "AR": "Champions path R3"
     }
+   }
+  },
+  "score": {
+   "aggregate": {
+    "away": 1,
+    "home": 1
+   },
+   "penalty": {
+    "away": 4,
+    "home": 3
+   },
+   "regular": {
+    "away": 0,
+    "home": 1
+   },
+   "total": {
+    "away": 0,
+    "home": 1
    }
   },
   "seasonYear": "2027",
@@ -1219,8 +2510,190 @@
     }
    }
   },
-  "status": "UPCOMING",
-  "type": "SECOND_LEG"
+  "status": "FINISHED",
+  "type": "SECOND_LEG",
+  "winner": {
+   "aggregate": {
+    "reason": "WIN_ON_PENALTIES",
+    "team": {
+     "associationId": "258837",
+     "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/CZE.svg",
+     "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2614665.png",
+     "confederationType": "UEFA",
+     "countryCode": "CZE",
+     "id": "2614665",
+     "idProvider": "FAME",
+     "internationalName": "Hradec Králové",
+     "isPlaceHolder": false,
+     "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2614665.png",
+     "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2614665.png",
+     "organizationId": "259878",
+     "teamCode": "HRA",
+     "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
+     "translations": {
+      "countryName": {
+       "EN": "Czechia",
+       "FR": "Tchéquie",
+       "DE": "Tschechien",
+       "ES": "Chequia",
+       "PT": "Chéquia",
+       "IT": "Cechia",
+       "RU": "Чехия",
+       "ZH": "捷克语",
+       "AR": "جمهورية التشيك"
+      },
+      "displayName": {
+       "EN": "Hradec Králové",
+       "FR": "Hradec Králové",
+       "DE": "Hradec Králové",
+       "ES": "Hradec Králové",
+       "PT": "Hradec Králové",
+       "IT": "Hradec Králové",
+       "RU": "Градец-Кралове",
+       "ZH": "FC Hradec Králové",
+       "AR": "FC Hradec Králové"
+      },
+      "displayOfficialName": {
+       "EN": "FC Hradec Králové",
+       "FR": "FC Hradec Králové",
+       "DE": "FC Hradec Králové",
+       "ES": "FC Hradec Králové",
+       "PT": "FC Hradec Králové",
+       "IT": "FC Hradec Králové",
+       "RU": "Градец-Кралове",
+       "ZH": "FC Hradec Králové",
+       "AR": "FC Hradec Králové"
+      },
+      "displayTeamCode": {
+       "EN": "HRA",
+       "FR": "HRA",
+       "DE": "HRA",
+       "ES": "HRA",
+       "PT": "HRA",
+       "IT": "HRA",
+       "RU": "HRA",
+       "ZH": "HRA",
+       "AR": "HRA"
+      },
+      "shortName": {
+       "EN": "Hradec Králové",
+       "FR": "Hradec Králové",
+       "DE": "Hradec Králové",
+       "ES": "Hradec Králové",
+       "PT": "Hradec Králové",
+       "IT": "Hradec Králové",
+       "RU": "Градец-Кралове",
+       "ZH": "Hradec Králové",
+       "AR": "Hradec Králové"
+      }
+     },
+     "typeIsNational": false,
+     "typeTeam": "DOMESTIC"
+    },
+    "translations": {
+     "reasonText": {
+      "EN": "Hradec Králové win on penalties",
+      "RU": "Градец-Кралове побеждает по пенальти",
+      "AR": " فاز FC Hradec Králové بركلات الترجيح",
+      "ES": "Hradec Králové gana en los penaltis",
+      "IT": "Hradec Králové vince ai rigori",
+      "FR": "Hradec Králové: victoire aux tirs au but",
+      "ZH": "FC Hradec Králové 点球大战取胜",
+      "DE": "Hradec Králové gewinnt im Elfmeterschießen",
+      "PT": "Hradec Králové vence nos penalties"
+     },
+     "reasonTextAbbr": {
+      "EN": "Hradec Králové ap",
+      "RU": "Градец-Кралове побеждает по пенальти",
+      "AR": "تأهل FC Hradec Králové",
+      "ES": "Hradec Králové gana en penaltis",
+      "IT": "Hradec Králové dcr",
+      "FR": "Hradec Králové: victoire aux t.a.b.\n",
+      "ZH": "FC Hradec Králové ap",
+      "DE": "Hradec Králové i.E.",
+      "PT": "Hradec Králové ap"
+     }
+    }
+   },
+   "match": {
+    "reason": "WIN_REGULAR",
+    "team": {
+     "associationId": "265146",
+     "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/KAZ.svg",
+     "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2608296.png",
+     "confederationType": "UEFA",
+     "countryCode": "KAZ",
+     "id": "2608296",
+     "idProvider": "FAME",
+     "internationalName": "Kairat Almaty",
+     "isPlaceHolder": false,
+     "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2608296.png",
+     "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2608296.png",
+     "organizationId": "279970",
+     "teamCode": "KAI",
+     "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
+     "translations": {
+      "countryName": {
+       "EN": "Kazakhstan",
+       "FR": "Kazakhstan",
+       "DE": "Kasachstan",
+       "ES": "Kazajstán",
+       "PT": "Cazaquistão",
+       "IT": "Kazakistan",
+       "RU": "Казахстан",
+       "ZH": "哈萨克斯坦",
+       "AR": "كازاخستان"
+      },
+      "displayName": {
+       "EN": "Kairat Almaty",
+       "FR": "Kairat Almaty",
+       "DE": "Kairat Almaty",
+       "ES": "Kairat Almaty",
+       "PT": "Kairat Almaty",
+       "IT": "Kairat Almaty",
+       "RU": "Кайрат",
+       "ZH": "FC Kairat Almaty Youth",
+       "AR": "Kairat Almaty"
+      },
+      "displayOfficialName": {
+       "EN": "FC Kairat Almaty",
+       "FR": "FC Kairat Almaty",
+       "DE": "FC Kairat Almaty",
+       "ES": "FC Kairat Almaty",
+       "PT": "FC Kairat Almaty",
+       "IT": "FC Kairat Almaty",
+       "RU": "Кайрат",
+       "ZH": "FC Kairat Almaty Youth",
+       "AR": "Kairat Almaty"
+      },
+      "displayTeamCode": {
+       "EN": "KAI",
+       "FR": "KAI",
+       "DE": "KAI",
+       "ES": "KAI",
+       "PT": "KAI",
+       "IT": "KAI",
+       "RU": "KAI",
+       "ZH": "KAI",
+       "AR": "KAI"
+      },
+      "shortName": {
+       "EN": "Kairat Almaty",
+       "FR": "Kairat Almaty",
+       "DE": "Kairat Almaty",
+       "ES": "Kairat Almaty",
+       "PT": "Kairat Almaty",
+       "IT": "Kairat Almaty",
+       "RU": "Кайрат",
+       "ZH": "Kairat",
+       "AR": "Kairat"
+      }
+     },
+     "typeIsNational": false,
+     "typeTeam": "DOMESTIC"
+    }
+   }
+  }
  },
  {
   "awayTeam": {
@@ -1363,6 +2836,36 @@
    "type": "CUP"
   },
   "competitionPhase": "TOURNAMENT",
+  "condition": {
+   "pitchCondition": "SNOW_COVERED",
+   "temperature": 1,
+   "translations": {
+    "pitchConditionName": {
+     "EN": "Snow covered",
+     "FR": "enneigée",
+     "DE": "Schneebedeckt",
+     "ES": "Nevado",
+     "PT": "Coberto de neve",
+     "IT": "Innevato",
+     "RU": "Заснеженное",
+     "ZH": "Snow covered",
+     "AR": "مغطى بالثلوج"
+    },
+    "weatherConditionName": {
+     "EN": "Cloudy",
+     "FR": "nuageux",
+     "DE": "bewölkt",
+     "ES": "Nublado",
+     "PT": "Nublado",
+     "IT": "Nuvoloso",
+     "RU": "Облачно",
+     "ZH": "多云",
+     "AR": "غائم"
+    }
+   },
+   "weatherCondition": "CLOUDY"
+  },
+  "fullTimeAt": "2026-12-09T11:48:06.234Z",
   "homeTeam": {
    "associationId": "256558",
    "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/LVA.svg",
@@ -1451,7 +2954,8 @@
     }
    }
   },
-  "lineupStatus": "NOT_AVAILABLE",
+  "lineupStatus": "TACTICAL_AVAILABLE",
+  "matchAttendance": 145,
   "matchday": {
    "competitionId": "2008",
    "dateFrom": "2026-12-08T07:00:00+0000",
@@ -1489,6 +2993,758 @@
     }
    },
    "type": "SECOND_LEG"
+  },
+  "playerEvents": {
+   "scorers": [
+    {
+     "goalType": "SCORED",
+     "id": "b81067d9-31be-4986-85d4-de1db813aa0e",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "19",
+      "birthDate": "2007-05-28",
+      "clubId": "2605556",
+      "clubJerseyNumber": "11",
+      "clubShirtName": "Kováčik",
+      "countryCode": "SVK",
+      "detailedFieldPosition": "UNKNOWN",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250185331",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250185331.jpg",
+      "internationalName": "Samuel Kováčik",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "11",
+      "nationalShirtName": "Kováčik",
+      "nationalTeamId": "358836",
+      "translations": {
+       "countryName": {
+        "EN": "Slovakia",
+        "FR": "Slovaquie",
+        "DE": "Slowakei",
+        "ES": "Eslovaquia",
+        "PT": "Eslováquia",
+        "IT": "Slovacchia",
+        "RU": "Словакия",
+        "ZH": "斯洛伐克",
+        "AR": "سلوفاكيا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Samuel",
+        "FR": "Samuel",
+        "DE": "Samuel",
+        "ES": "Samuel",
+        "PT": "Samuel",
+        "IT": "Samuel",
+        "RU": "Самуэл",
+        "ZH": "Samuel",
+        "AR": "Samuel"
+       },
+       "lastName": {
+        "EN": "Kováčik",
+        "FR": "Kováčik",
+        "DE": "Kováčik",
+        "ES": "Kováčik",
+        "PT": "Kováčik",
+        "IT": "Kováčik",
+        "RU": "Ковачик",
+        "ZH": "Kováčik",
+        "AR": "Kováčik"
+       },
+       "name": {
+        "EN": "Samuel Kováčik",
+        "FR": "Samuel Kováčik",
+        "DE": "Samuel Kováčik",
+        "ES": "Samuel Kováčik",
+        "PT": "Samuel Kováčik",
+        "IT": "Samuel Kováčik",
+        "RU": "Самуэл Ковачик",
+        "ZH": "Samuel Kováčik",
+        "AR": "Samuel Kováčik"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Kováčik",
+        "FR": "Kováčik",
+        "DE": "Kováčik",
+        "ES": "Kováčik",
+        "PT": "Kováčik",
+        "IT": "Kováčik",
+        "RU": "Ковачик",
+        "ZH": "Kováčik",
+        "AR": "Kováčik"
+       }
+      }
+     },
+     "teamId": "2605556",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 2,
+      "second": 3
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "4716f74b-a4bc-4fc2-b024-c23d1e2b3e1e",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "17",
+      "birthDate": "2009-04-13",
+      "clubId": "2605556",
+      "clubJerseyNumber": "9",
+      "clubShirtName": "Piasta",
+      "countryCode": "POL",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250202279",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250202279.jpg",
+      "internationalName": "Szymon Piasta",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "15",
+      "nationalShirtName": "Piasta",
+      "nationalTeamId": "400109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Szymon",
+        "FR": "Szymon",
+        "DE": "Szymon",
+        "ES": "Szymon",
+        "PT": "Szymon",
+        "IT": "Szymon",
+        "RU": "Шимон",
+        "ZH": "Szymon",
+        "AR": "Szymon"
+       },
+       "lastName": {
+        "EN": "Piasta",
+        "FR": "Piasta",
+        "DE": "Piasta",
+        "ES": "Piasta",
+        "PT": "Piasta",
+        "IT": "Piasta",
+        "RU": "Пяста",
+        "ZH": "Piasta",
+        "AR": "Piasta"
+       },
+       "name": {
+        "EN": "Szymon Piasta",
+        "FR": "Szymon Piasta",
+        "DE": "Szymon Piasta",
+        "ES": "Szymon Piasta",
+        "PT": "Szymon Piasta",
+        "IT": "Szymon Piasta",
+        "RU": "Шимон Пяста",
+        "ZH": "Szymon Piasta",
+        "AR": "Szymon Piasta"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Piasta",
+        "FR": "Piasta",
+        "DE": "Piasta",
+        "ES": "Piasta",
+        "PT": "Piasta",
+        "IT": "Piasta",
+        "RU": "Пяста",
+        "ZH": "Piasta",
+        "AR": "Piasta"
+       }
+      }
+     },
+     "teamId": "2605556",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 13,
+      "second": 7
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "53171c24-460b-44d4-885b-93457e47a400",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "17",
+      "birthDate": "2009-04-13",
+      "clubId": "2605556",
+      "clubJerseyNumber": "9",
+      "clubShirtName": "Piasta",
+      "countryCode": "POL",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250202279",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250202279.jpg",
+      "internationalName": "Szymon Piasta",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "15",
+      "nationalShirtName": "Piasta",
+      "nationalTeamId": "400109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Szymon",
+        "FR": "Szymon",
+        "DE": "Szymon",
+        "ES": "Szymon",
+        "PT": "Szymon",
+        "IT": "Szymon",
+        "RU": "Шимон",
+        "ZH": "Szymon",
+        "AR": "Szymon"
+       },
+       "lastName": {
+        "EN": "Piasta",
+        "FR": "Piasta",
+        "DE": "Piasta",
+        "ES": "Piasta",
+        "PT": "Piasta",
+        "IT": "Piasta",
+        "RU": "Пяста",
+        "ZH": "Piasta",
+        "AR": "Piasta"
+       },
+       "name": {
+        "EN": "Szymon Piasta",
+        "FR": "Szymon Piasta",
+        "DE": "Szymon Piasta",
+        "ES": "Szymon Piasta",
+        "PT": "Szymon Piasta",
+        "IT": "Szymon Piasta",
+        "RU": "Шимон Пяста",
+        "ZH": "Szymon Piasta",
+        "AR": "Szymon Piasta"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Piasta",
+        "FR": "Piasta",
+        "DE": "Piasta",
+        "ES": "Piasta",
+        "PT": "Piasta",
+        "IT": "Piasta",
+        "RU": "Пяста",
+        "ZH": "Piasta",
+        "AR": "Piasta"
+       }
+      }
+     },
+     "teamId": "2605556",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 20,
+      "second": 20
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "21fdcf10-e5a7-400d-bd1b-3372c3091d6b",
+     "phase": "FIRST_HALF",
+     "player": {
+      "age": "17",
+      "birthDate": "2009-04-14",
+      "clubId": "2605556",
+      "clubJerseyNumber": "6",
+      "clubShirtName": "Gliwa",
+      "countryCode": "POL",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "MALE",
+      "id": "250214142",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250214142.jpg",
+      "internationalName": "Jakub Gliwa",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalShirtName": "Gliwa",
+      "nationalTeamId": "400109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "firstName": {
+        "EN": "Jakub",
+        "FR": "Jakub",
+        "DE": "Jakub",
+        "ES": "Jakub",
+        "PT": "Jakub",
+        "IT": "Jakub",
+        "RU": "Якуб",
+        "ZH": "Jakub",
+        "AR": "Jakub"
+       },
+       "lastName": {
+        "EN": "Gliwa",
+        "FR": "Gliwa",
+        "DE": "Gliwa",
+        "ES": "Gliwa",
+        "PT": "Gliwa",
+        "IT": "Gliwa",
+        "RU": "Глива",
+        "ZH": "Gliwa",
+        "AR": "Gliwa"
+       },
+       "name": {
+        "EN": "Jakub Gliwa",
+        "FR": "Jakub Gliwa",
+        "DE": "Jakub Gliwa",
+        "ES": "Jakub Gliwa",
+        "PT": "Jakub Gliwa",
+        "IT": "Jakub Gliwa",
+        "RU": "Якуб Глива",
+        "ZH": "Jakub Gliwa",
+        "AR": "Jakub Gliwa"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "shortName": {
+        "EN": "Gliwa",
+        "FR": "Gliwa",
+        "DE": "Gliwa",
+        "ES": "Gliwa",
+        "PT": "Gliwa",
+        "IT": "Gliwa",
+        "RU": "Глива",
+        "ZH": "Gliwa",
+        "AR": "Gliwa"
+       }
+      }
+     },
+     "teamId": "2605556",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 40,
+      "second": 22
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "ed7cb457-0f35-4a06-9cf4-1cf1c3c86a1d",
+     "phase": "SECOND_HALF",
+     "player": {
+      "age": "17",
+      "birthDate": "2009-04-13",
+      "clubId": "2605556",
+      "clubJerseyNumber": "9",
+      "clubShirtName": "Piasta",
+      "countryCode": "POL",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250202279",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250202279.jpg",
+      "internationalName": "Szymon Piasta",
+      "nationalFieldPosition": "FORWARD",
+      "nationalJerseyNumber": "15",
+      "nationalShirtName": "Piasta",
+      "nationalTeamId": "400109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Szymon",
+        "FR": "Szymon",
+        "DE": "Szymon",
+        "ES": "Szymon",
+        "PT": "Szymon",
+        "IT": "Szymon",
+        "RU": "Шимон",
+        "ZH": "Szymon",
+        "AR": "Szymon"
+       },
+       "lastName": {
+        "EN": "Piasta",
+        "FR": "Piasta",
+        "DE": "Piasta",
+        "ES": "Piasta",
+        "PT": "Piasta",
+        "IT": "Piasta",
+        "RU": "Пяста",
+        "ZH": "Piasta",
+        "AR": "Piasta"
+       },
+       "name": {
+        "EN": "Szymon Piasta",
+        "FR": "Szymon Piasta",
+        "DE": "Szymon Piasta",
+        "ES": "Szymon Piasta",
+        "PT": "Szymon Piasta",
+        "IT": "Szymon Piasta",
+        "RU": "Шимон Пяста",
+        "ZH": "Szymon Piasta",
+        "AR": "Szymon Piasta"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Piasta",
+        "FR": "Piasta",
+        "DE": "Piasta",
+        "ES": "Piasta",
+        "PT": "Piasta",
+        "IT": "Piasta",
+        "RU": "Пяста",
+        "ZH": "Piasta",
+        "AR": "Piasta"
+       }
+      }
+     },
+     "teamId": "2605556",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 56,
+      "second": 33
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "f4edbda4-e944-4ed5-bab1-39e69bbeb62e",
+     "phase": "SECOND_HALF",
+     "player": {
+      "age": "18",
+      "birthDate": "2008-05-17",
+      "clubId": "2614459",
+      "clubJerseyNumber": "20",
+      "clubShirtName": "",
+      "countryCode": "LVA",
+      "fieldPosition": "FORWARD",
+      "gender": "MALE",
+      "id": "250224537",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250224537.jpg",
+      "internationalName": "Iļja Streļcovs",
+      "nationalFieldPosition": "FORWARD",
+      "nationalShirtName": "",
+      "translations": {
+       "countryName": {
+        "EN": "Latvia",
+        "FR": "Lettonie",
+        "DE": "Lettland",
+        "ES": "Letonia",
+        "PT": "Letónia",
+        "IT": "Lettonia",
+        "RU": "Латвия",
+        "ZH": "拉脱维亚",
+        "AR": "لاتفيا"
+       },
+       "fieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "firstName": {
+        "EN": "Iļja",
+        "FR": "Iļja",
+        "DE": "Iļja",
+        "ES": "Iļja",
+        "PT": "Iļja",
+        "IT": "Iļja",
+        "RU": "Илья",
+        "ZH": "Iļja",
+        "AR": "Iļja"
+       },
+       "lastName": {
+        "EN": "Streļcovs",
+        "FR": "Streļcovs",
+        "DE": "Streļcovs",
+        "ES": "Streļcovs",
+        "PT": "Streļcovs",
+        "IT": "Streļcovs",
+        "RU": "Стрельцов",
+        "ZH": "Streļcovs",
+        "AR": "Streļcovs"
+       },
+       "name": {
+        "EN": "Iļja Streļcovs",
+        "FR": "Iļja Streļcovs",
+        "DE": "Iļja Streļcovs",
+        "ES": "Iļja Streļcovs",
+        "PT": "Iļja Streļcovs",
+        "IT": "Iļja Streļcovs",
+        "RU": "Илья Стрельцов",
+        "ZH": "Iļja Streļcovs",
+        "AR": "Iļja Streļcovs"
+       },
+       "nationalFieldPosition": {
+        "EN": "Forward",
+        "FR": "Attaquant",
+        "DE": "Stürmer",
+        "ES": "Delantero",
+        "PT": "Avançado",
+        "IT": "Attaccante",
+        "RU": "Нападающий",
+        "ZH": "前锋",
+        "AR": "مهاجم"
+       },
+       "shortName": {
+        "EN": "Streļcovs",
+        "FR": "Streļcovs",
+        "DE": "Streļcovs",
+        "ES": "Streļcovs",
+        "PT": "Streļcovs",
+        "IT": "Streļcovs",
+        "RU": "Стрельцов",
+        "ZH": "Streļcovs",
+        "AR": "Streļcovs"
+       }
+      }
+     },
+     "teamId": "2614459",
+     "teamIdProvider": "FAME",
+     "time": {
+      "minute": 67,
+      "second": 19
+     }
+    },
+    {
+     "goalType": "SCORED",
+     "id": "fc9c4925-ba89-41e4-81e5-db7d06e666ee",
+     "phase": "SECOND_HALF",
+     "player": {
+      "age": "16",
+      "birthDate": "2010-01-20",
+      "clubId": "2605556",
+      "clubJerseyNumber": "13",
+      "clubShirtName": "Brzeziński",
+      "countryCode": "POL",
+      "fieldPosition": "MIDFIELDER",
+      "gender": "MALE",
+      "id": "250214137",
+      "imageUrl": "https://img.uefa.com/imgml/TP/players/2008/2027/324x324/250214137.jpg",
+      "internationalName": "Igor Brzeziński",
+      "nationalFieldPosition": "MIDFIELDER",
+      "nationalJerseyNumber": "11",
+      "nationalShirtName": "Brzeziński",
+      "nationalTeamId": "400109",
+      "translations": {
+       "countryName": {
+        "EN": "Poland",
+        "FR": "Pologne",
+        "DE": "Polen",
+        "ES": "Polonia",
+        "PT": "Polónia",
+        "IT": "Polonia",
+        "RU": "Польша",
+        "ZH": "波兰",
+        "AR": "بولندا"
+       },
+       "fieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "firstName": {
+        "EN": "Igor",
+        "FR": "Igor",
+        "DE": "Igor",
+        "ES": "Igor",
+        "PT": "Igor",
+        "IT": "Igor",
+        "RU": "Игор",
+        "ZH": "Igor",
+        "AR": "Igor"
+       },
+       "lastName": {
+        "EN": "Brzeziński",
+        "FR": "Brzeziński",
+        "DE": "Brzeziński",
+        "ES": "Brzeziński",
+        "PT": "Brzeziński",
+        "IT": "Brzeziński",
+        "RU": "Бжезиньски",
+        "ZH": "Brzeziński",
+        "AR": "Brzeziński"
+       },
+       "name": {
+        "EN": "Igor Brzeziński",
+        "FR": "Igor Brzeziński",
+        "DE": "Igor Brzeziński",
+        "ES": "Igor Brzeziński",
+        "PT": "Igor Brzeziński",
+        "IT": "Igor Brzeziński",
+        "RU": "Игор Бжезиньски",
+        "ZH": "Igor Brzeziński",
+        "AR": "Igor Brzeziński"
+       },
+       "nationalFieldPosition": {
+        "EN": "Midfielder",
+        "FR": "Milieu",
+        "DE": "Mittelfeldspieler",
+        "ES": "Centrocampista",
+        "PT": "Médio",
+        "IT": "Centrocampista",
+        "RU": "Полузащитник",
+        "ZH": "中场球员",
+        "AR": "لاعب وسط"
+       },
+       "shortName": {
+        "EN": "Brzeziński",
+        "FR": "Brzeziński",
+        "DE": "Brzeziński",
+        "ES": "Brzeziński",
+        "PT": "Brzeziński",
+        "IT": "Brzeziński",
+        "RU": "Бжезиньски",
+        "ZH": "Brzeziński",
+        "AR": "Brzeziński"
+       }
+      }
+     },
+     "teamId": "2605556",
+     "teamIdProvider": "FAME",
+     "time": {
+      "injuryMinute": 2,
+      "minute": 90,
+      "second": 55
+     }
+    }
+   ]
   },
   "referees": [
    {
@@ -1736,82 +3992,82 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250096622.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250186025.jpg"
     },
     "person": {
-     "countryCode": "UKR",
+     "countryCode": "LVA",
      "gender": "MALE",
-     "id": "250096622",
+     "id": "250186025",
      "translations": {
       "countryName": {
-       "EN": "Ukraine",
-       "FR": "Ukraine",
-       "DE": "Ukraine",
-       "ES": "Ucrania",
-       "PT": "Ucrânia",
-       "IT": "Ucraina",
-       "RU": "Украина",
-       "ZH": "乌克兰",
-       "AR": "أوكرانيا"
+       "EN": "Latvia",
+       "FR": "Lettonie",
+       "DE": "Lettland",
+       "ES": "Letonia",
+       "PT": "Letónia",
+       "IT": "Lettonia",
+       "RU": "Латвия",
+       "ZH": "拉脱维亚",
+       "AR": "لاتفيا"
       },
       "firstName": {
-       "EN": "Andriy",
-       "FR": "Andriy",
-       "DE": "Andriy",
-       "ES": "Andriy",
-       "PT": "Andriy",
-       "IT": "Andriy",
-       "RU": "Andriy",
-       "ZH": "Andriy",
-       "AR": "Andriy"
+       "EN": "Vasilijs",
+       "FR": "Vasilijs",
+       "DE": "Vasilijs",
+       "ES": "Vasilijs",
+       "PT": "Vasilijs",
+       "IT": "Vasilijs",
+       "RU": "Василий",
+       "ZH": "Vasilijs",
+       "AR": "Vasilijs"
       },
       "lastName": {
-       "EN": "Taran",
-       "FR": "Taran",
-       "DE": "Taran",
-       "ES": "Taran",
-       "PT": "Taran",
-       "IT": "Taran",
-       "RU": "Taran",
-       "ZH": "Taran",
-       "AR": "Taran"
+       "EN": "Mordatenko",
+       "FR": "Mordatenko",
+       "DE": "Mordatenko",
+       "ES": "Mordatenko",
+       "PT": "Mordatenko",
+       "IT": "Mordatenko",
+       "RU": "Мордатенко",
+       "ZH": "Mordatenko",
+       "AR": "Mordatenko"
       },
       "name": {
-       "EN": "Andriy Taran",
-       "FR": "Andriy Taran",
-       "DE": "Andriy Taran",
-       "ES": "Andriy Taran",
-       "PT": "Andriy Taran",
-       "IT": "Andriy Taran",
-       "RU": "Andriy Taran",
-       "ZH": "Andriy Taran",
-       "AR": "Andriy Taran"
+       "EN": "Vasilijs Mordatenko",
+       "FR": "Vasilijs Mordatenko",
+       "DE": "Vasilijs Mordatenko",
+       "ES": "Vasilijs Mordatenko",
+       "PT": "Vasilijs Mordatenko",
+       "IT": "Vasilijs Mordatenko",
+       "RU": "Василий Мордатенко",
+       "ZH": "Vasilijs Mordatenko",
+       "AR": "Vasilijs Mordatenko"
       },
       "shortName": {
-       "EN": "Taran",
-       "FR": "Taran",
-       "DE": "Taran",
-       "ES": "Taran",
-       "PT": "Taran",
-       "IT": "Taran",
-       "RU": "Taran",
-       "ZH": "Taran",
-       "AR": "Taran"
+       "EN": "Mordatenko",
+       "FR": "Mordatenko",
+       "DE": "Mordatenko",
+       "ES": "Mordatenko",
+       "PT": "Mordatenko",
+       "IT": "Mordatenko",
+       "RU": "Мордатенко",
+       "ZH": "Mordatenko",
+       "AR": "Mordatenko"
       }
      }
     },
-    "role": "UEFA_DELEGATE",
+    "role": "FOURTH_OFFICIAL",
     "translations": {
      "roleName": {
-      "EN": "UEFA Delegate",
-      "FR": "Délégué ou déléguée UEFA",
-      "DE": "UEFA-Delegierter",
-      "ES": "Delegado UEFA",
-      "PT": "Delegado da UEFA",
-      "IT": "Delegata UEFA",
-      "RU": "Делегат УЕФА",
-      "ZH": "UEFA delegate",
-      "AR": "مندوب UEFA"
+      "EN": "Fourth official",
+      "FR": "Quatrième arbitre",
+      "DE": "Vierter Offizieller",
+      "ES": "Cuarto árbitro",
+      "PT": "Quarto árbitro",
+      "IT": "Quarto uomo",
+      "RU": "Четвертый рефери",
+      "ZH": "Quarto árbitro",
+      "AR": "الحكم الرابع"
      }
     }
    },
@@ -1898,82 +4154,82 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250186025.jpg"
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250096622.jpg"
     },
     "person": {
-     "countryCode": "LVA",
+     "countryCode": "UKR",
      "gender": "MALE",
-     "id": "250186025",
+     "id": "250096622",
      "translations": {
       "countryName": {
-       "EN": "Latvia",
-       "FR": "Lettonie",
-       "DE": "Lettland",
-       "ES": "Letonia",
-       "PT": "Letónia",
-       "IT": "Lettonia",
-       "RU": "Латвия",
-       "ZH": "拉脱维亚",
-       "AR": "لاتفيا"
+       "EN": "Ukraine",
+       "FR": "Ukraine",
+       "DE": "Ukraine",
+       "ES": "Ucrania",
+       "PT": "Ucrânia",
+       "IT": "Ucraina",
+       "RU": "Украина",
+       "ZH": "乌克兰",
+       "AR": "أوكرانيا"
       },
       "firstName": {
-       "EN": "Vasilijs",
-       "FR": "Vasilijs",
-       "DE": "Vasilijs",
-       "ES": "Vasilijs",
-       "PT": "Vasilijs",
-       "IT": "Vasilijs",
-       "RU": "Василий",
-       "ZH": "Vasilijs",
-       "AR": "Vasilijs"
+       "EN": "Andriy",
+       "FR": "Andriy",
+       "DE": "Andriy",
+       "ES": "Andriy",
+       "PT": "Andriy",
+       "IT": "Andriy",
+       "RU": "Andriy",
+       "ZH": "Andriy",
+       "AR": "Andriy"
       },
       "lastName": {
-       "EN": "Mordatenko",
-       "FR": "Mordatenko",
-       "DE": "Mordatenko",
-       "ES": "Mordatenko",
-       "PT": "Mordatenko",
-       "IT": "Mordatenko",
-       "RU": "Мордатенко",
-       "ZH": "Mordatenko",
-       "AR": "Mordatenko"
+       "EN": "Taran",
+       "FR": "Taran",
+       "DE": "Taran",
+       "ES": "Taran",
+       "PT": "Taran",
+       "IT": "Taran",
+       "RU": "Taran",
+       "ZH": "Taran",
+       "AR": "Taran"
       },
       "name": {
-       "EN": "Vasilijs Mordatenko",
-       "FR": "Vasilijs Mordatenko",
-       "DE": "Vasilijs Mordatenko",
-       "ES": "Vasilijs Mordatenko",
-       "PT": "Vasilijs Mordatenko",
-       "IT": "Vasilijs Mordatenko",
-       "RU": "Василий Мордатенко",
-       "ZH": "Vasilijs Mordatenko",
-       "AR": "Vasilijs Mordatenko"
+       "EN": "Andriy Taran",
+       "FR": "Andriy Taran",
+       "DE": "Andriy Taran",
+       "ES": "Andriy Taran",
+       "PT": "Andriy Taran",
+       "IT": "Andriy Taran",
+       "RU": "Andriy Taran",
+       "ZH": "Andriy Taran",
+       "AR": "Andriy Taran"
       },
       "shortName": {
-       "EN": "Mordatenko",
-       "FR": "Mordatenko",
-       "DE": "Mordatenko",
-       "ES": "Mordatenko",
-       "PT": "Mordatenko",
-       "IT": "Mordatenko",
-       "RU": "Мордатенко",
-       "ZH": "Mordatenko",
-       "AR": "Mordatenko"
+       "EN": "Taran",
+       "FR": "Taran",
+       "DE": "Taran",
+       "ES": "Taran",
+       "PT": "Taran",
+       "IT": "Taran",
+       "RU": "Taran",
+       "ZH": "Taran",
+       "AR": "Taran"
       }
      }
     },
-    "role": "FOURTH_OFFICIAL",
+    "role": "UEFA_DELEGATE",
     "translations": {
      "roleName": {
-      "EN": "Fourth official",
-      "FR": "Quatrième arbitre",
-      "DE": "Vierter Offizieller",
-      "ES": "Cuarto árbitro",
-      "PT": "Quarto árbitro",
-      "IT": "Quarto uomo",
-      "RU": "Четвертый рефери",
-      "ZH": "Quarto árbitro",
-      "AR": "الحكم الرابع"
+      "EN": "UEFA Delegate",
+      "FR": "Délégué ou déléguée UEFA",
+      "DE": "UEFA-Delegierter",
+      "ES": "Delegado UEFA",
+      "PT": "Delegado da UEFA",
+      "IT": "Delegata UEFA",
+      "RU": "Делегат УЕФА",
+      "ZH": "UEFA delegate",
+      "AR": "مندوب UEFA"
      }
     }
    }
@@ -2126,6 +4382,10 @@
      "utcOffsetInHours": 1
     },
     "score": {
+     "aggregate": {
+      "away": 1,
+      "home": 7
+     },
      "regular": {
       "away": 0,
       "home": 1
@@ -2138,6 +4398,97 @@
     "status": "FINISHED",
     "type": "FIRST_LEG",
     "winner": {
+     "aggregate": {
+      "reason": "WIN_ON_AGGREGATE",
+      "team": {
+       "associationId": "200109",
+       "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/POL.svg",
+       "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2605556.png",
+       "confederationType": "UEFA",
+       "countryCode": "POL",
+       "id": "2605556",
+       "idProvider": "FAME",
+       "internationalName": "Legia Warszawa",
+       "isPlaceHolder": false,
+       "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2605556.png",
+       "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2605556.png",
+       "organizationId": "250146",
+       "teamCode": "LEG",
+       "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
+       "translations": {
+        "countryName": {
+         "EN": "Poland",
+         "FR": "Pologne",
+         "DE": "Polen",
+         "ES": "Polonia",
+         "PT": "Polónia",
+         "IT": "Polonia",
+         "RU": "Польша",
+         "ZH": "波兰",
+         "AR": "بولندا"
+        },
+        "displayName": {
+         "EN": "Legia Warszawa",
+         "FR": "Legia Warszawa",
+         "DE": "Legia Warszawa",
+         "ES": "Legia Warszawa",
+         "PT": "Legia Warszawa",
+         "IT": "Legia Warszawa",
+         "RU": "Легия",
+         "ZH": "Legia Warszawa SA Youth",
+         "AR": "Legia Warszawa"
+        },
+        "displayOfficialName": {
+         "EN": "Legia Warszawa",
+         "FR": "Legia Warszawa",
+         "DE": "Legia Warszawa",
+         "ES": "Legia Warszawa",
+         "PT": "Legia Warszawa",
+         "IT": "Legia Warszawa",
+         "RU": "Легия",
+         "ZH": "Legia Warszawa SA Youth",
+         "AR": "Legia Warszawa"
+        },
+        "displayTeamCode": {
+         "EN": "LEG",
+         "FR": "LEG",
+         "DE": "LEG",
+         "ES": "LEG",
+         "PT": "LEG",
+         "IT": "LEG",
+         "RU": "LEG",
+         "ZH": "LEG",
+         "AR": "LEG"
+        },
+        "shortName": {
+         "EN": "Legia Warszawa",
+         "FR": "Legia Warszawa",
+         "DE": "Legia Warszawa",
+         "ES": "Legia Warszawa",
+         "PT": "Legia Warszawa",
+         "IT": "Legia Warszawa",
+         "RU": "Легия",
+         "ZH": "Legia Youth",
+         "AR": "Legia"
+        }
+       },
+       "typeIsNational": false,
+       "typeTeam": "DOMESTIC"
+      },
+      "translations": {
+       "reasonTextAbbr": {
+        "EN": "Legia Warszawa win",
+        "RU": "Легия побеждает",
+        "AR": " فاز Legia Warszawa بمجموع المباراتين  ",
+        "ES": "Gana Legia Warszawa",
+        "IT": "Legia Warszawa vince",
+        "FR": "Legia Warszawa: vainqueur",
+        "ZH": "Legia Warszawa SA Youth 总比分取胜",
+        "DE": "Legia Warszawa gewinnt",
+        "PT": "Legia Warszawa vence"
+       }
+      }
+     },
      "match": {
       "reason": "WIN_REGULAR",
       "team": {
@@ -2218,25 +4569,25 @@
       "translations": {
        "reasonText": {
         "EN": "Legia Warszawa won the first leg",
-        "ES": "Legia Warszawa ganó en la ida",
-        "ZH": "Legia Warszawa SA Youth 凭借首回合比赛结果晋级",
-        "PT": "Legia Warszawa venceu a primeira mão",
         "RU": "Легия выигрывает первый матч",
+        "AR": "Legia Warszawa فاز في مباراة الذهاب",
+        "ES": "Legia Warszawa ganó en la ida",
         "IT": "Legia Warszawa ha vinto l'andata",
         "FR": "Legia Warszawa a gagné l'aller",
+        "ZH": "Legia Warszawa SA Youth 凭借首回合比赛结果晋级",
         "DE": "Legia Warszawa gewann das Hinspiel",
-        "AR": "Legia Warszawa فاز في مباراة الذهاب"
+        "PT": "Legia Warszawa venceu a primeira mão"
        },
        "reasonTextAbbr": {
         "EN": "Legia Warszawa won",
-        "ES": "Ganó Legia Warszawa",
-        "ZH": "Legia Warszawa SA Youth 获胜",
-        "PT": "Legia Warszawa venceu",
         "RU": "Легия побеждает",
+        "AR": "Legia Warszawa فاز",
+        "ES": "Ganó Legia Warszawa",
         "IT": "Legia Warszawa ha vinto",
         "FR": "Legia Warszawa: vainqueur",
+        "ZH": "Legia Warszawa SA Youth 获胜",
         "DE": "Legia Warszawa gewinnt",
-        "AR": "Legia Warszawa فاز"
+        "PT": "Legia Warszawa venceu"
        }
       }
      }
@@ -2324,6 +4675,20 @@
      "ZH": "Champions path R3",
      "AR": "Champions path R3"
     }
+   }
+  },
+  "score": {
+   "aggregate": {
+    "away": 7,
+    "home": 1
+   },
+   "regular": {
+    "away": 6,
+    "home": 1
+   },
+   "total": {
+    "away": 6,
+    "home": 1
    }
   },
   "seasonYear": "2027",
@@ -2421,7 +4786,178 @@
     }
    }
   },
-  "status": "UPCOMING",
-  "type": "SECOND_LEG"
+  "status": "FINISHED",
+  "type": "SECOND_LEG",
+  "winner": {
+   "aggregate": {
+    "reason": "WIN_ON_AGGREGATE",
+    "team": {
+     "associationId": "200109",
+     "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/POL.svg",
+     "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2605556.png",
+     "confederationType": "UEFA",
+     "countryCode": "POL",
+     "id": "2605556",
+     "idProvider": "FAME",
+     "internationalName": "Legia Warszawa",
+     "isPlaceHolder": false,
+     "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2605556.png",
+     "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2605556.png",
+     "organizationId": "250146",
+     "teamCode": "LEG",
+     "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
+     "translations": {
+      "countryName": {
+       "EN": "Poland",
+       "FR": "Pologne",
+       "DE": "Polen",
+       "ES": "Polonia",
+       "PT": "Polónia",
+       "IT": "Polonia",
+       "RU": "Польша",
+       "ZH": "波兰",
+       "AR": "بولندا"
+      },
+      "displayName": {
+       "EN": "Legia Warszawa",
+       "FR": "Legia Warszawa",
+       "DE": "Legia Warszawa",
+       "ES": "Legia Warszawa",
+       "PT": "Legia Warszawa",
+       "IT": "Legia Warszawa",
+       "RU": "Легия",
+       "ZH": "Legia Warszawa SA Youth",
+       "AR": "Legia Warszawa"
+      },
+      "displayOfficialName": {
+       "EN": "Legia Warszawa",
+       "FR": "Legia Warszawa",
+       "DE": "Legia Warszawa",
+       "ES": "Legia Warszawa",
+       "PT": "Legia Warszawa",
+       "IT": "Legia Warszawa",
+       "RU": "Легия",
+       "ZH": "Legia Warszawa SA Youth",
+       "AR": "Legia Warszawa"
+      },
+      "displayTeamCode": {
+       "EN": "LEG",
+       "FR": "LEG",
+       "DE": "LEG",
+       "ES": "LEG",
+       "PT": "LEG",
+       "IT": "LEG",
+       "RU": "LEG",
+       "ZH": "LEG",
+       "AR": "LEG"
+      },
+      "shortName": {
+       "EN": "Legia Warszawa",
+       "FR": "Legia Warszawa",
+       "DE": "Legia Warszawa",
+       "ES": "Legia Warszawa",
+       "PT": "Legia Warszawa",
+       "IT": "Legia Warszawa",
+       "RU": "Легия",
+       "ZH": "Legia Youth",
+       "AR": "Legia"
+      }
+     },
+     "typeIsNational": false,
+     "typeTeam": "DOMESTIC"
+    },
+    "translations": {
+     "reasonTextAbbr": {
+      "EN": "Legia Warszawa win",
+      "RU": "Легия побеждает",
+      "AR": " فاز Legia Warszawa بمجموع المباراتين  ",
+      "ES": "Gana Legia Warszawa",
+      "IT": "Legia Warszawa vince",
+      "FR": "Legia Warszawa: vainqueur",
+      "ZH": "Legia Warszawa SA Youth 总比分取胜",
+      "DE": "Legia Warszawa gewinnt",
+      "PT": "Legia Warszawa vence"
+     }
+    }
+   },
+   "match": {
+    "reason": "WIN_REGULAR",
+    "team": {
+     "associationId": "200109",
+     "associationLogoUrl": "https://img.uefa.com/imgml/uefacom/elements/logos/ma/POL.svg",
+     "bigLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/700x700/2605556.png",
+     "confederationType": "UEFA",
+     "countryCode": "POL",
+     "id": "2605556",
+     "idProvider": "FAME",
+     "internationalName": "Legia Warszawa",
+     "isPlaceHolder": false,
+     "logoUrl": "https://img.uefa.com/imgml/TP/teams/logos/70x70/2605556.png",
+     "mediumLogoUrl": "https://img.uefa.com/imgml/TP/teams/logos/240x240/2605556.png",
+     "organizationId": "250146",
+     "teamCode": "LEG",
+     "teamTypeDetail": "DOMESTIC_MEN_TEAM_YOUTH",
+     "translations": {
+      "countryName": {
+       "EN": "Poland",
+       "FR": "Pologne",
+       "DE": "Polen",
+       "ES": "Polonia",
+       "PT": "Polónia",
+       "IT": "Polonia",
+       "RU": "Польша",
+       "ZH": "波兰",
+       "AR": "بولندا"
+      },
+      "displayName": {
+       "EN": "Legia Warszawa",
+       "FR": "Legia Warszawa",
+       "DE": "Legia Warszawa",
+       "ES": "Legia Warszawa",
+       "PT": "Legia Warszawa",
+       "IT": "Legia Warszawa",
+       "RU": "Легия",
+       "ZH": "Legia Warszawa SA Youth",
+       "AR": "Legia Warszawa"
+      },
+      "displayOfficialName": {
+       "EN": "Legia Warszawa",
+       "FR": "Legia Warszawa",
+       "DE": "Legia Warszawa",
+       "ES": "Legia Warszawa",
+       "PT": "Legia Warszawa",
+       "IT": "Legia Warszawa",
+       "RU": "Легия",
+       "ZH": "Legia Warszawa SA Youth",
+       "AR": "Legia Warszawa"
+      },
+      "displayTeamCode": {
+       "EN": "LEG",
+       "FR": "LEG",
+       "DE": "LEG",
+       "ES": "LEG",
+       "PT": "LEG",
+       "IT": "LEG",
+       "RU": "LEG",
+       "ZH": "LEG",
+       "AR": "LEG"
+      },
+      "shortName": {
+       "EN": "Legia Warszawa",
+       "FR": "Legia Warszawa",
+       "DE": "Legia Warszawa",
+       "ES": "Legia Warszawa",
+       "PT": "Legia Warszawa",
+       "IT": "Legia Warszawa",
+       "RU": "Легия",
+       "ZH": "Legia Youth",
+       "AR": "Legia"
+      }
+     },
+     "typeIsNational": false,
+     "typeTeam": "DOMESTIC"
+    }
+   }
+  }
  }
 ]
