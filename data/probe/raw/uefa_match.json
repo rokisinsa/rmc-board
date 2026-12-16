@@ -320,87 +320,6 @@
   "referees": [
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250011096.jpg"
-    },
-    "person": {
-     "countryCode": "POR",
-     "gender": "MALE",
-     "id": "250011096",
-     "translations": {
-      "countryName": {
-       "EN": "Portugal",
-       "FR": "Portugal",
-       "DE": "Portugal",
-       "ES": "Portugal",
-       "PT": "Portugal",
-       "IT": "Portogallo",
-       "RU": "Португалия",
-       "ZH": "葡萄牙",
-       "AR": "البرتغال"
-      },
-      "firstName": {
-       "EN": "Bruno Alexandre",
-       "FR": "Bruno Alexandre",
-       "DE": "Bruno Alexandre",
-       "ES": "Bruno Alexandre",
-       "PT": "Bruno Alexandre",
-       "IT": "Bruno Alexandre",
-       "RU": "Bruno Alexandre",
-       "ZH": "Bruno Alexandre",
-       "AR": "Bruno Alexandre"
-      },
-      "lastName": {
-       "EN": "Silva Esteves",
-       "FR": "Silva Esteves",
-       "DE": "Silva Esteves",
-       "ES": "Silva Esteves",
-       "PT": "Silva Esteves",
-       "IT": "Silva Esteves",
-       "RU": "Silva Esteves",
-       "ZH": "Silva Esteves",
-       "AR": "Silva Esteves"
-      },
-      "name": {
-       "EN": "Bruno Esteves",
-       "FR": "Bruno Esteves",
-       "DE": "Bruno Esteves",
-       "ES": "Bruno Esteves",
-       "PT": "Bruno Esteves",
-       "IT": "Bruno Esteves",
-       "RU": "Бруну Эстевеш",
-       "ZH": "布鲁诺·亚历山大·席尔瓦·伊斯特维斯",
-       "AR": "Bruno Esteves"
-      },
-      "shortName": {
-       "EN": "Bruno Esteves",
-       "FR": "Bruno Esteves",
-       "DE": "Bruno Esteves",
-       "ES": "Bruno Esteves",
-       "PT": "Bruno Esteves",
-       "IT": "Bruno Esteves",
-       "RU": "Бруну Эстевеш",
-       "ZH": "席尔瓦·伊斯特维斯",
-       "AR": "Bruno Esteves"
-      }
-     }
-    },
-    "role": "ASSISTANT_VIDEO_ASSISTANT_REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Video Assistant Referee",
-      "FR": "Assistant de l'Arbitre Assistant Vidéo",
-      "DE": "Erster Assistent des Videoassistenten",
-      "ES": "Asistente del Árbitro Asistente de Vídeo",
-      "PT": "Assistente de Vídeo Árbitro Assistente",
-      "IT": "Assistente Video Assistant Referee",
-      "RU": "Ассистент видеопомощника рефери",
-      "ZH": "Assistente de Vídeo Árbitro Assistente",
-      "AR": "مساعد حكم الفيديو المساعد"
-     }
-    }
-   },
-   {
-    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250073637.jpg"
     },
     "person": {
@@ -477,6 +396,249 @@
       "RU": "Ассистент рефери 2",
       "ZH": "Assistant referee two",
       "AR": "الحكم المساعد الثاني"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250005809.jpg"
+    },
+    "person": {
+     "countryCode": "ISL",
+     "gender": "FEMALE",
+     "id": "250005809",
+     "translations": {
+      "countryName": {
+       "EN": "Iceland",
+       "FR": "Islande",
+       "DE": "Island",
+       "ES": "Islandia",
+       "PT": "Islândia",
+       "IT": "Islanda",
+       "RU": "Исландия",
+       "ZH": "冰岛",
+       "AR": "أيسلندا"
+      },
+      "firstName": {
+       "EN": "Bryndís",
+       "FR": "Bryndís",
+       "DE": "Bryndís",
+       "ES": "Bryndís",
+       "PT": "Bryndís",
+       "IT": "Bryndís",
+       "RU": "Bryndís",
+       "ZH": "Bryndís",
+       "AR": "Bryndís"
+      },
+      "lastName": {
+       "EN": "Sigurðardóttir",
+       "FR": "Sigurðardóttir",
+       "DE": "Sigurðardóttir",
+       "ES": "Sigurðardóttir",
+       "PT": "Sigurðardóttir",
+       "IT": "Sigurðardóttir",
+       "RU": "Sigurðardóttir",
+       "ZH": "Sigurðardóttir",
+       "AR": "Sigurðardóttir"
+      },
+      "name": {
+       "EN": "Bryndís Sigurðardóttir",
+       "FR": "Bryndís Sigurðardóttir",
+       "DE": "Bryndís Sigurðardóttir",
+       "ES": "Bryndís Sigurðardóttir",
+       "PT": "Bryndís Sigurðardóttir",
+       "IT": "Bryndís Sigurðardóttir",
+       "RU": "Бриндис Сигурдардоттир",
+       "ZH": "Bryndís Sigurðardóttir",
+       "AR": "Bryndís Sigurðardóttir"
+      },
+      "shortName": {
+       "EN": "Sigurðardóttir",
+       "FR": "Sigurðardóttir",
+       "DE": "Sigurðardóttir",
+       "ES": "Sigurðardóttir",
+       "PT": "Sigurðardóttir",
+       "IT": "Sigurðardóttir",
+       "RU": "Сигурдардоттир",
+       "ZH": "Sigurðardóttir",
+       "AR": "Sigurðardóttir"
+      }
+     }
+    },
+    "role": "UEFA_DELEGATE",
+    "translations": {
+     "roleName": {
+      "EN": "UEFA Delegate",
+      "FR": "Délégué ou déléguée UEFA",
+      "DE": "UEFA-Delegierte",
+      "ES": "Delegada UEFA",
+      "PT": "Delegada da UEFA",
+      "IT": "Delegata UEFA",
+      "RU": "Делегат УЕФА",
+      "ZH": "UEFA delegate",
+      "AR": "مندوب UEFA"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/1904907.jpg"
+    },
+    "person": {
+     "countryCode": "LTU",
+     "gender": "FEMALE",
+     "id": "1904907",
+     "translations": {
+      "countryName": {
+       "EN": "Lithuania",
+       "FR": "Lituanie",
+       "DE": "Litauen",
+       "ES": "Lituania",
+       "PT": "Lituânia",
+       "IT": "Lituania",
+       "RU": "Литва",
+       "ZH": "立陶宛",
+       "AR": "ليتوانيا"
+      },
+      "firstName": {
+       "EN": "Rasa",
+       "FR": "Rasa",
+       "DE": "Rasa",
+       "ES": "Rasa",
+       "PT": "Rasa",
+       "IT": "Rasa",
+       "RU": "Rasa",
+       "ZH": "Rasa",
+       "AR": "Rasa"
+      },
+      "lastName": {
+       "EN": "Grigonė",
+       "FR": "Grigonė",
+       "DE": "Grigonė",
+       "ES": "Grigonė",
+       "PT": "Grigonė",
+       "IT": "Grigonė",
+       "RU": "Григоне",
+       "ZH": "Imanalijeva",
+       "AR": "Grigonė"
+      },
+      "name": {
+       "EN": "Rasa Grigonė",
+       "FR": "Rasa Grigonė",
+       "DE": "Rasa Grigonė",
+       "ES": "Rasa Grigonė",
+       "PT": "Rasa Grigonė",
+       "IT": "Rasa Grigonė",
+       "RU": "Раса Григоне",
+       "ZH": "Rasa Imanalijeva",
+       "AR": "Rasa Grigonė"
+      },
+      "shortName": {
+       "EN": "Grigonė",
+       "FR": "Grigonė",
+       "DE": "Grigonė",
+       "ES": "Grigonė",
+       "PT": "Grigonė",
+       "IT": "Grigonė",
+       "RU": "Григоне",
+       "ZH": "Imanalijeva",
+       "AR": "Grigonė"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
+     }
+    }
+   },
+   {
+    "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250011096.jpg"
+    },
+    "person": {
+     "countryCode": "POR",
+     "gender": "MALE",
+     "id": "250011096",
+     "translations": {
+      "countryName": {
+       "EN": "Portugal",
+       "FR": "Portugal",
+       "DE": "Portugal",
+       "ES": "Portugal",
+       "PT": "Portugal",
+       "IT": "Portogallo",
+       "RU": "Португалия",
+       "ZH": "葡萄牙",
+       "AR": "البرتغال"
+      },
+      "firstName": {
+       "EN": "Bruno Alexandre",
+       "FR": "Bruno Alexandre",
+       "DE": "Bruno Alexandre",
+       "ES": "Bruno Alexandre",
+       "PT": "Bruno Alexandre",
+       "IT": "Bruno Alexandre",
+       "RU": "Bruno Alexandre",
+       "ZH": "Bruno Alexandre",
+       "AR": "Bruno Alexandre"
+      },
+      "lastName": {
+       "EN": "Silva Esteves",
+       "FR": "Silva Esteves",
+       "DE": "Silva Esteves",
+       "ES": "Silva Esteves",
+       "PT": "Silva Esteves",
+       "IT": "Silva Esteves",
+       "RU": "Silva Esteves",
+       "ZH": "Silva Esteves",
+       "AR": "Silva Esteves"
+      },
+      "name": {
+       "EN": "Bruno Esteves",
+       "FR": "Bruno Esteves",
+       "DE": "Bruno Esteves",
+       "ES": "Bruno Esteves",
+       "PT": "Bruno Esteves",
+       "IT": "Bruno Esteves",
+       "RU": "Бруну Эстевеш",
+       "ZH": "布鲁诺·亚历山大·席尔瓦·伊斯特维斯",
+       "AR": "Bruno Esteves"
+      },
+      "shortName": {
+       "EN": "Bruno Esteves",
+       "FR": "Bruno Esteves",
+       "DE": "Bruno Esteves",
+       "ES": "Bruno Esteves",
+       "PT": "Bruno Esteves",
+       "IT": "Bruno Esteves",
+       "RU": "Бруну Эстевеш",
+       "ZH": "席尔瓦·伊斯特维斯",
+       "AR": "Bruno Esteves"
+      }
+     }
+    },
+    "role": "ASSISTANT_VIDEO_ASSISTANT_REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Assistant Video Assistant Referee",
+      "FR": "Assistant de l'Arbitre Assistant Vidéo",
+      "DE": "Erster Assistent des Videoassistenten",
+      "ES": "Asistente del Árbitro Asistente de Vídeo",
+      "PT": "Assistente de Vídeo Árbitro Assistente",
+      "IT": "Assistente Video Assistant Referee",
+      "RU": "Ассистент видеопомощника рефери",
+      "ZH": "Assistente de Vídeo Árbitro Assistente",
+      "AR": "مساعد حكم الفيديو المساعد"
      }
     }
    },
@@ -725,168 +887,6 @@
    },
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/1904907.jpg"
-    },
-    "person": {
-     "countryCode": "LTU",
-     "gender": "FEMALE",
-     "id": "1904907",
-     "translations": {
-      "countryName": {
-       "EN": "Lithuania",
-       "FR": "Lituanie",
-       "DE": "Litauen",
-       "ES": "Lituania",
-       "PT": "Lituânia",
-       "IT": "Lituania",
-       "RU": "Литва",
-       "ZH": "立陶宛",
-       "AR": "ليتوانيا"
-      },
-      "firstName": {
-       "EN": "Rasa",
-       "FR": "Rasa",
-       "DE": "Rasa",
-       "ES": "Rasa",
-       "PT": "Rasa",
-       "IT": "Rasa",
-       "RU": "Rasa",
-       "ZH": "Rasa",
-       "AR": "Rasa"
-      },
-      "lastName": {
-       "EN": "Grigonė",
-       "FR": "Grigonė",
-       "DE": "Grigonė",
-       "ES": "Grigonė",
-       "PT": "Grigonė",
-       "IT": "Grigonė",
-       "RU": "Григоне",
-       "ZH": "Imanalijeva",
-       "AR": "Grigonė"
-      },
-      "name": {
-       "EN": "Rasa Grigonė",
-       "FR": "Rasa Grigonė",
-       "DE": "Rasa Grigonė",
-       "ES": "Rasa Grigonė",
-       "PT": "Rasa Grigonė",
-       "IT": "Rasa Grigonė",
-       "RU": "Раса Григоне",
-       "ZH": "Rasa Imanalijeva",
-       "AR": "Rasa Grigonė"
-      },
-      "shortName": {
-       "EN": "Grigonė",
-       "FR": "Grigonė",
-       "DE": "Grigonė",
-       "ES": "Grigonė",
-       "PT": "Grigonė",
-       "IT": "Grigonė",
-       "RU": "Григоне",
-       "ZH": "Imanalijeva",
-       "AR": "Grigonė"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250005809.jpg"
-    },
-    "person": {
-     "countryCode": "ISL",
-     "gender": "FEMALE",
-     "id": "250005809",
-     "translations": {
-      "countryName": {
-       "EN": "Iceland",
-       "FR": "Islande",
-       "DE": "Island",
-       "ES": "Islandia",
-       "PT": "Islândia",
-       "IT": "Islanda",
-       "RU": "Исландия",
-       "ZH": "冰岛",
-       "AR": "أيسلندا"
-      },
-      "firstName": {
-       "EN": "Bryndís",
-       "FR": "Bryndís",
-       "DE": "Bryndís",
-       "ES": "Bryndís",
-       "PT": "Bryndís",
-       "IT": "Bryndís",
-       "RU": "Bryndís",
-       "ZH": "Bryndís",
-       "AR": "Bryndís"
-      },
-      "lastName": {
-       "EN": "Sigurðardóttir",
-       "FR": "Sigurðardóttir",
-       "DE": "Sigurðardóttir",
-       "ES": "Sigurðardóttir",
-       "PT": "Sigurðardóttir",
-       "IT": "Sigurðardóttir",
-       "RU": "Sigurðardóttir",
-       "ZH": "Sigurðardóttir",
-       "AR": "Sigurðardóttir"
-      },
-      "name": {
-       "EN": "Bryndís Sigurðardóttir",
-       "FR": "Bryndís Sigurðardóttir",
-       "DE": "Bryndís Sigurðardóttir",
-       "ES": "Bryndís Sigurðardóttir",
-       "PT": "Bryndís Sigurðardóttir",
-       "IT": "Bryndís Sigurðardóttir",
-       "RU": "Бриндис Сигурдардоттир",
-       "ZH": "Bryndís Sigurðardóttir",
-       "AR": "Bryndís Sigurðardóttir"
-      },
-      "shortName": {
-       "EN": "Sigurðardóttir",
-       "FR": "Sigurðardóttir",
-       "DE": "Sigurðardóttir",
-       "ES": "Sigurðardóttir",
-       "PT": "Sigurðardóttir",
-       "IT": "Sigurðardóttir",
-       "RU": "Сигурдардоттир",
-       "ZH": "Sigurðardóttir",
-       "AR": "Sigurðardóttir"
-      }
-     }
-    },
-    "role": "UEFA_DELEGATE",
-    "translations": {
-     "roleName": {
-      "EN": "UEFA Delegate",
-      "FR": "Délégué ou déléguée UEFA",
-      "DE": "UEFA-Delegierte",
-      "ES": "Delegada UEFA",
-      "PT": "Delegada da UEFA",
-      "IT": "Delegata UEFA",
-      "RU": "Делегат УЕФА",
-      "ZH": "UEFA delegate",
-      "AR": "مندوب UEFA"
-     }
-    }
-   },
-   {
-    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250122632.jpg"
     },
     "person": {
@@ -990,7 +990,7 @@
    "seasonYear": "2027",
    "stadiumNameType": "OFFICIAL_NAME",
    "standingsRankingFormulaId": "611",
-   "status": "CURRENT",
+   "status": "FINISHED",
    "substitutionCount": 5,
    "teamCount": 18,
    "teams": [
@@ -1468,87 +1468,6 @@
   "referees": [
    {
     "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250192071.jpg"
-    },
-    "person": {
-     "countryCode": "FRA",
-     "gender": "FEMALE",
-     "id": "250192071",
-     "translations": {
-      "countryName": {
-       "EN": "France",
-       "FR": "France",
-       "DE": "Frankreich",
-       "ES": "Francia",
-       "PT": "França",
-       "IT": "Francia",
-       "RU": "Франция",
-       "ZH": "法国",
-       "AR": "فرنسا"
-      },
-      "firstName": {
-       "EN": "Elisa",
-       "FR": "Elisa",
-       "DE": "Elisa",
-       "ES": "Elisa",
-       "PT": "Elisa",
-       "IT": "Elisa",
-       "RU": "Элиза",
-       "ZH": "Elisa",
-       "AR": "إليسا "
-      },
-      "lastName": {
-       "EN": "Daupeux",
-       "FR": "Daupeux",
-       "DE": "Daupeux",
-       "ES": "Daupeux",
-       "PT": "Daupeux",
-       "IT": "Daupeux",
-       "RU": "Допе",
-       "ZH": "DAUPEUX",
-       "AR": "دوبو"
-      },
-      "name": {
-       "EN": "Elisa Daupeux",
-       "FR": "Elisa Daupeux",
-       "DE": "Elisa Daupeux",
-       "ES": "Elisa Daupeux",
-       "PT": "Elisa Daupeux",
-       "IT": "Elisa Daupeux",
-       "RU": "Элиза Допе",
-       "ZH": "Elisa DAUPEUX",
-       "AR": "إليسا دوبو"
-      },
-      "shortName": {
-       "EN": "Daupeux",
-       "FR": "Daupeux",
-       "DE": "Daupeux",
-       "ES": "Daupeux",
-       "PT": "Daupeux",
-       "IT": "Daupeux",
-       "RU": "Допе",
-       "ZH": "DAUPEUX",
-       "AR": "دوبو"
-      }
-     }
-    },
-    "role": "ASSISTANT_VIDEO_ASSISTANT_REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Assistant Video Assistant Referee",
-      "FR": "Assistant(e) de l'Arbitre Assistant(e) Vidéo",
-      "DE": "Erste Assistentin des Videoassistenten",
-      "ES": "Asistente del Árbitro/a Asistente de Vídeo",
-      "PT": "Assistente de Vídeo-Árbitra assistente",
-      "IT": "Assistente Video Assistant Referee",
-      "RU": "Ассистент видеопомощника рефери",
-      "ZH": "Assistant Video Assistant Referee",
-      "AR": "مساعد حكم الفيديو المساعد"
-     }
-    }
-   },
-   {
-    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250138874.jpg"
     },
     "person": {
@@ -1625,87 +1544,6 @@
       "RU": "Четвертый рефери",
       "ZH": "Fourth official",
       "AR": "المسؤول الرابع"
-     }
-    }
-   },
-   {
-    "images": {
-     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250137017.jpg"
-    },
-    "person": {
-     "countryCode": "ITA",
-     "gender": "FEMALE",
-     "id": "250137017",
-     "translations": {
-      "countryName": {
-       "EN": "Italy",
-       "FR": "Italie",
-       "DE": "Italien",
-       "ES": "Italia",
-       "PT": "Itália",
-       "IT": "Italia",
-       "RU": "Италия",
-       "ZH": "意大利",
-       "AR": "إيطاليا"
-      },
-      "firstName": {
-       "EN": "Silvia",
-       "FR": "Silvia",
-       "DE": "Silvia",
-       "ES": "Silvia",
-       "PT": "Silvia",
-       "IT": "Silvia",
-       "RU": "Silvia",
-       "ZH": "Silvia",
-       "AR": "Silvia"
-      },
-      "lastName": {
-       "EN": "Gasperotti",
-       "FR": "Gasperotti",
-       "DE": "Gasperotti",
-       "ES": "Gasperotti",
-       "PT": "Gasperotti",
-       "IT": "Gasperotti",
-       "RU": "Gasperotti",
-       "ZH": "Gasperotti",
-       "AR": "Gasperotti"
-      },
-      "name": {
-       "EN": "Silvia Gasperotti",
-       "FR": "Silvia Gasperotti",
-       "DE": "Silvia Gasperotti",
-       "ES": "Silvia Gasperotti",
-       "PT": "Silvia Gasperotti",
-       "IT": "Silvia Gasperotti",
-       "RU": "Сильвия Гасперотти",
-       "ZH": "Silvia Gasperotti",
-       "AR": "Silvia Gasperotti"
-      },
-      "shortName": {
-       "EN": "Gasperotti",
-       "FR": "Gasperotti",
-       "DE": "Gasperotti",
-       "ES": "Gasperotti",
-       "PT": "Gasperotti",
-       "IT": "Gasperotti",
-       "RU": "Гасперотти",
-       "ZH": "Gasperotti",
-       "AR": "Gasperotti"
-      }
-     }
-    },
-    "role": "REFEREE",
-    "translations": {
-     "roleName": {
-      "EN": "Referee",
-      "FR": "Arbitre",
-      "DE": "Schiedsrichterin",
-      "ES": "Árbitra",
-      "PT": "Árbitra",
-      "IT": "Arbitro",
-      "RU": "Рефери",
-      "ZH": "Referee",
-      "AR": "الحكم"
      }
     }
    },
@@ -1873,6 +1711,87 @@
    },
    {
     "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250192071.jpg"
+    },
+    "person": {
+     "countryCode": "FRA",
+     "gender": "FEMALE",
+     "id": "250192071",
+     "translations": {
+      "countryName": {
+       "EN": "France",
+       "FR": "France",
+       "DE": "Frankreich",
+       "ES": "Francia",
+       "PT": "França",
+       "IT": "Francia",
+       "RU": "Франция",
+       "ZH": "法国",
+       "AR": "فرنسا"
+      },
+      "firstName": {
+       "EN": "Elisa",
+       "FR": "Elisa",
+       "DE": "Elisa",
+       "ES": "Elisa",
+       "PT": "Elisa",
+       "IT": "Elisa",
+       "RU": "Элиза",
+       "ZH": "Elisa",
+       "AR": "إليسا "
+      },
+      "lastName": {
+       "EN": "Daupeux",
+       "FR": "Daupeux",
+       "DE": "Daupeux",
+       "ES": "Daupeux",
+       "PT": "Daupeux",
+       "IT": "Daupeux",
+       "RU": "Допе",
+       "ZH": "DAUPEUX",
+       "AR": "دوبو"
+      },
+      "name": {
+       "EN": "Elisa Daupeux",
+       "FR": "Elisa Daupeux",
+       "DE": "Elisa Daupeux",
+       "ES": "Elisa Daupeux",
+       "PT": "Elisa Daupeux",
+       "IT": "Elisa Daupeux",
+       "RU": "Элиза Допе",
+       "ZH": "Elisa DAUPEUX",
+       "AR": "إليسا دوبو"
+      },
+      "shortName": {
+       "EN": "Daupeux",
+       "FR": "Daupeux",
+       "DE": "Daupeux",
+       "ES": "Daupeux",
+       "PT": "Daupeux",
+       "IT": "Daupeux",
+       "RU": "Допе",
+       "ZH": "DAUPEUX",
+       "AR": "دوبو"
+      }
+     }
+    },
+    "role": "ASSISTANT_VIDEO_ASSISTANT_REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Assistant Video Assistant Referee",
+      "FR": "Assistant(e) de l'Arbitre Assistant(e) Vidéo",
+      "DE": "Erste Assistentin des Videoassistenten",
+      "ES": "Asistente del Árbitro/a Asistente de Vídeo",
+      "PT": "Assistente de Vídeo-Árbitra assistente",
+      "IT": "Assistente Video Assistant Referee",
+      "RU": "Ассистент видеопомощника рефери",
+      "ZH": "Assistant Video Assistant Referee",
+      "AR": "مساعد حكم الفيديو المساعد"
+     }
+    }
+   },
+   {
+    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250134219.jpg"
     },
     "person": {
@@ -2035,6 +1954,87 @@
    },
    {
     "images": {
+     "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/250137017.jpg"
+    },
+    "person": {
+     "countryCode": "ITA",
+     "gender": "FEMALE",
+     "id": "250137017",
+     "translations": {
+      "countryName": {
+       "EN": "Italy",
+       "FR": "Italie",
+       "DE": "Italien",
+       "ES": "Italia",
+       "PT": "Itália",
+       "IT": "Italia",
+       "RU": "Италия",
+       "ZH": "意大利",
+       "AR": "إيطاليا"
+      },
+      "firstName": {
+       "EN": "Silvia",
+       "FR": "Silvia",
+       "DE": "Silvia",
+       "ES": "Silvia",
+       "PT": "Silvia",
+       "IT": "Silvia",
+       "RU": "Silvia",
+       "ZH": "Silvia",
+       "AR": "Silvia"
+      },
+      "lastName": {
+       "EN": "Gasperotti",
+       "FR": "Gasperotti",
+       "DE": "Gasperotti",
+       "ES": "Gasperotti",
+       "PT": "Gasperotti",
+       "IT": "Gasperotti",
+       "RU": "Gasperotti",
+       "ZH": "Gasperotti",
+       "AR": "Gasperotti"
+      },
+      "name": {
+       "EN": "Silvia Gasperotti",
+       "FR": "Silvia Gasperotti",
+       "DE": "Silvia Gasperotti",
+       "ES": "Silvia Gasperotti",
+       "PT": "Silvia Gasperotti",
+       "IT": "Silvia Gasperotti",
+       "RU": "Сильвия Гасперотти",
+       "ZH": "Silvia Gasperotti",
+       "AR": "Silvia Gasperotti"
+      },
+      "shortName": {
+       "EN": "Gasperotti",
+       "FR": "Gasperotti",
+       "DE": "Gasperotti",
+       "ES": "Gasperotti",
+       "PT": "Gasperotti",
+       "IT": "Gasperotti",
+       "RU": "Гасперотти",
+       "ZH": "Gasperotti",
+       "AR": "Gasperotti"
+      }
+     }
+    },
+    "role": "REFEREE",
+    "translations": {
+     "roleName": {
+      "EN": "Referee",
+      "FR": "Arbitre",
+      "DE": "Schiedsrichterin",
+      "ES": "Árbitra",
+      "PT": "Árbitra",
+      "IT": "Arbitro",
+      "RU": "Рефери",
+      "ZH": "Referee",
+      "AR": "الحكم"
+     }
+    }
+   },
+   {
+    "images": {
      "SMALL_SQUARE": "https://img.uefa.com/imgml/referees/75x75/280808.jpg"
     },
     "person": {
@@ -2138,7 +2138,7 @@
    "seasonYear": "2027",
    "stadiumNameType": "OFFICIAL_NAME",
    "standingsRankingFormulaId": "611",
-   "status": "CURRENT",
+   "status": "FINISHED",
    "substitutionCount": 5,
    "teamCount": 18,
    "teams": [
