@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-18T17:01:32+09:00",
+ "taken_at": "2026-12-18T23:55:05+09:00",
  "sources": {
   "eloratings": {
    "ok": true,
@@ -7,14 +7,14 @@
    "error": null
   },
   "tennisabstract_atp": {
-   "ok": true,
-   "n": 575,
-   "error": null
+   "ok": false,
+   "error": "解析結果が0件（ページ構造の変化の可能性）",
+   "kept_previous": true
   },
   "tennisabstract_wta": {
-   "ok": true,
-   "n": 568,
-   "error": null
+   "ok": false,
+   "error": "解析結果が0件（ページ構造の変化の可能性）",
+   "kept_previous": true
   },
   "hltv": {
    "ok": true,
