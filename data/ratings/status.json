@@ -1,10 +1,10 @@
 {
- "taken_at": "2026-12-26T04:15:51+09:00",
+ "taken_at": "2026-12-26T08:52:34+09:00",
  "sources": {
   "eloratings": {
-   "ok": true,
-   "n": 316,
-   "error": null
+   "ok": false,
+   "error": "解析結果が0件（ページ構造の変化の可能性）",
+   "kept_previous": true
   },
   "tennisabstract_atp": {
    "ok": false,
@@ -17,14 +17,14 @@
    "kept_previous": true
   },
   "hltv": {
-   "ok": true,
-   "n": 223,
-   "error": null
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "kept_previous": true
   },
   "vrs": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
-   "kept_previous": true
+   "ok": true,
+   "n": 328,
+   "error": null
   },
   "vlr": {
    "ok": true,
