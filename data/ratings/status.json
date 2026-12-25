@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-25T17:53:18+09:00",
+ "taken_at": "2026-12-26T04:15:51+09:00",
  "sources": {
   "eloratings": {
    "ok": true,
@@ -22,9 +22,9 @@
    "error": null
   },
   "vrs": {
-   "ok": true,
-   "n": 328,
-   "error": null
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+   "kept_previous": true
   },
   "vlr": {
    "ok": true,
