@@ -1,10 +1,10 @@
 {
- "taken_at": "2027-01-01T05:29:10+09:00",
+ "taken_at": "2027-01-01T18:38:24+09:00",
  "sources": {
   "eloratings": {
-   "ok": false,
-   "error": "解析結果が0件（ページ構造の変化の可能性）",
-   "kept_previous": true
+   "ok": true,
+   "n": 316,
+   "error": null
   },
   "tennisabstract_atp": {
    "ok": false,
@@ -17,9 +17,9 @@
    "kept_previous": true
   },
   "hltv": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "kept_previous": true
+   "ok": true,
+   "n": 224,
+   "error": null
   },
   "vrs": {
    "ok": true,
@@ -32,9 +32,9 @@
    "error": null
   },
   "world_rugby": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 401: Unauthorized",
-   "kept_previous": true
+   "ok": true,
+   "n": 186,
+   "error": null
   }
  }
 }
